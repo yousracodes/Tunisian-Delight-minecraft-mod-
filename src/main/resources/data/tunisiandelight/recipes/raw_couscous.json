@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    { "item": "minecraft:wheat" },
+    { "item": "minecraft:wheat" },
+    { "item": "minecraft:bowl" }
+  ],
+  "result": {
+    "item": "tunisiandelight:raw_couscous",
+    "count": 2
+  }
+}

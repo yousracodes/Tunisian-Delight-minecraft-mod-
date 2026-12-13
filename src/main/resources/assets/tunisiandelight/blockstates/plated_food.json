@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "tunisiandelight:block/plated_food" },
+    "facing=east":  { "model": "tunisiandelight:block/plated_food", "y": 90 },
+    "facing=south": { "model": "tunisiandelight:block/plated_food", "y": 180 },
+    "facing=west":  { "model": "tunisiandelight:block/plated_food", "y": 270 }
+  }
+}

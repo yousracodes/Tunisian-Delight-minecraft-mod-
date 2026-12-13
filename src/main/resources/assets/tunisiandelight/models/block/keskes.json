@@ -1,0 +1,95 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "metal": "tunisiandelight:block/keskes_metal",
+    "grate": "tunisiandelight:block/keskes_perforated",
+    "particle": "tunisiandelight:block/keskes_metal"
+  },
+  "elements": [
+    {
+      "name": "lower_collar",
+      "from": [3, 0, 3],
+      "to": [13, 2, 13],
+      "faces": {
+        "north": {"texture": "#metal"},
+        "south": {"texture": "#metal"},
+        "west": {"texture": "#metal"},
+        "east": {"texture": "#metal"},
+        "up": {"texture": "#grate"},
+        "down": {"texture": "#grate"}
+      }
+    },
+    {
+      "name": "wall_north",
+      "from": [2, 2, 2],
+      "to": [14, 11, 3.2],
+      "faces": {
+        "north": {"texture": "#metal"},
+        "south": {"texture": "#metal"},
+        "west": {"texture": "#metal"},
+        "east": {"texture": "#metal"},
+        "up": {"texture": "#metal"},
+        "down": {"texture": "#metal"}
+      }
+    },
+    {
+      "name": "wall_south",
+      "from": [2, 2, 12.8],
+      "to": [14, 11, 14],
+      "faces": {
+        "north": {"texture": "#metal"},
+        "south": {"texture": "#metal"},
+        "west": {"texture": "#metal"},
+        "east": {"texture": "#metal"},
+        "up": {"texture": "#metal"},
+        "down": {"texture": "#metal"}
+      }
+    },
+    {
+      "name": "wall_west",
+      "from": [2, 2, 3.2],
+      "to": [3.2, 11, 12.8],
+      "faces": {
+        "west": {"texture": "#metal"},
+        "east": {"texture": "#metal"},
+        "up": {"texture": "#metal"},
+        "down": {"texture": "#metal"}
+      }
+    },
+    {
+      "name": "wall_east",
+      "from": [12.8, 2, 3.2],
+      "to": [14, 11, 12.8],
+      "faces": {
+        "west": {"texture": "#metal"},
+        "east": {"texture": "#metal"},
+        "up": {"texture": "#metal"},
+        "down": {"texture": "#metal"}
+      }
+    },
+    {
+      "name": "handle_west",
+      "from": [0.5, 7, 6],
+      "to": [2, 9, 10],
+      "faces": {
+        "north": {"texture": "#metal"},
+        "south": {"texture": "#metal"},
+        "west": {"texture": "#metal"},
+        "up": {"texture": "#metal"},
+        "down": {"texture": "#metal"}
+      }
+    },
+    {
+      "name": "handle_east",
+      "from": [14, 7, 6],
+      "to": [15.5, 9, 10],
+      "faces": {
+        "north": {"texture": "#metal"},
+        "south": {"texture": "#metal"},
+        "east": {"texture": "#metal"},
+        "up": {"texture": "#metal"},
+        "down": {"texture": "#metal"}
+      }
+    }
+  ]
+}

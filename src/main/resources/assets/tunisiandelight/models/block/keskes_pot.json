@@ -1,0 +1,140 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "pot": "tunisiandelight:block/keskes_pot_side",
+    "inner": "tunisiandelight:block/keskes_pot_inner",
+    "metal": "tunisiandelight:block/keskes_metal",
+    "particle": "tunisiandelight:block/keskes_pot_side"
+  },
+  "elements": [
+    {
+      "name": "pot_bottom",
+      "from": [2, 0, 2],
+      "to": [14, 2, 14],
+      "faces": {
+        "north": {"texture": "#pot"},
+        "south": {"texture": "#pot"},
+        "west": {"texture": "#pot"},
+        "east": {"texture": "#pot"},
+        "up": {"texture": "#inner"},
+        "down": {"texture": "#inner"}
+      }
+    },
+    {
+      "name": "wall_north",
+      "from": [2, 2, 2],
+      "to": [14, 13, 3.5],
+      "faces": {
+        "north": {"texture": "#pot"},
+        "south": {"texture": "#inner"},
+        "west": {"texture": "#pot"},
+        "east": {"texture": "#pot"},
+        "up": {"texture": "#metal"}
+      }
+    },
+    {
+      "name": "wall_south",
+      "from": [2, 2, 12.5],
+      "to": [14, 13, 14],
+      "faces": {
+        "north": {"texture": "#inner"},
+        "south": {"texture": "#pot"},
+        "west": {"texture": "#pot"},
+        "east": {"texture": "#pot"},
+        "up": {"texture": "#metal"}
+      }
+    },
+    {
+      "name": "wall_west",
+      "from": [2, 2, 3.5],
+      "to": [3.5, 13, 12.5],
+      "faces": {
+        "west": {"texture": "#pot"},
+        "east": {"texture": "#inner"},
+        "up": {"texture": "#metal"}
+      }
+    },
+    {
+      "name": "wall_east",
+      "from": [12.5, 2, 3.5],
+      "to": [14, 13, 12.5],
+      "faces": {
+        "west": {"texture": "#inner"},
+        "east": {"texture": "#pot"},
+        "up": {"texture": "#metal"}
+      }
+    },
+    {
+      "name": "rim_north",
+      "from": [1.5, 12.5, 1.5],
+      "to": [14.5, 14, 3],
+      "faces": {
+        "north": {"texture": "#metal"},
+        "south": {"texture": "#metal"},
+        "west": {"texture": "#metal"},
+        "east": {"texture": "#metal"},
+        "up": {"texture": "#metal"},
+        "down": {"texture": "#metal"}
+      }
+    },
+    {
+      "name": "rim_south",
+      "from": [1.5, 12.5, 13],
+      "to": [14.5, 14, 14.5],
+      "faces": {
+        "north": {"texture": "#metal"},
+        "south": {"texture": "#metal"},
+        "west": {"texture": "#metal"},
+        "east": {"texture": "#metal"},
+        "up": {"texture": "#metal"},
+        "down": {"texture": "#metal"}
+      }
+    },
+    {
+      "name": "rim_west",
+      "from": [1.5, 12.5, 3],
+      "to": [3, 14, 13],
+      "faces": {
+        "west": {"texture": "#metal"},
+        "east": {"texture": "#metal"},
+        "up": {"texture": "#metal"},
+        "down": {"texture": "#metal"}
+      }
+    },
+    {
+      "name": "rim_east",
+      "from": [13, 12.5, 3],
+      "to": [14.5, 14, 13],
+      "faces": {
+        "west": {"texture": "#metal"},
+        "east": {"texture": "#metal"},
+        "up": {"texture": "#metal"},
+        "down": {"texture": "#metal"}
+      }
+    },
+    {
+      "name": "handle_west",
+      "from": [0.5, 9, 6],
+      "to": [2, 11, 10],
+      "faces": {
+        "north": {"texture": "#metal"},
+        "south": {"texture": "#metal"},
+        "west": {"texture": "#metal"},
+        "up": {"texture": "#metal"},
+        "down": {"texture": "#metal"}
+      }
+    },
+    {
+      "name": "handle_east",
+      "from": [14, 9, 6],
+      "to": [15.5, 11, 10],
+      "faces": {
+        "north": {"texture": "#metal"},
+        "south": {"texture": "#metal"},
+        "east": {"texture": "#metal"},
+        "up": {"texture": "#metal"},
+        "down": {"texture": "#metal"}
+      }
+    }
+  ]
+}

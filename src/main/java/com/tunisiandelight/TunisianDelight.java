@@ -1,6 +1,7 @@
 package com.tunisiandelight;
 
 import com.mojang.logging.LogUtils;
+import com.tunisiandelight.registry.ModBlockEntities;
 import com.tunisiandelight.registry.ModBlocks;
 import com.tunisiandelight.registry.ModCreativeTabs;
 import com.tunisiandelight.registry.ModItems;
@@ -20,6 +21,7 @@ public class TunisianDelight {
         IEventBus modEventBus = FMLJavaModLoadingContext.get().getModEventBus();
 
         ModBlocks.register(modEventBus);
+        ModBlockEntities.register(modEventBus);
         ModItems.register(modEventBus);
         ModCreativeTabs.register(modEventBus);
 

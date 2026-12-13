@@ -1,3 +1,33 @@
 {
-  "creativetab.tunisiandelight": "Tunisian Delight"
+  "creativetab.tunisiandelight": "Tunisian Delight",
+
+  "block.tunisiandelight.tabouna_oven": "Tabouna Oven",
+  "block.tunisiandelight.keskes_pot": "Keskes Pot (Maqfoul)",
+  "block.tunisiandelight.keskes": "Keskes Steamer",
+  "block.tunisiandelight.tunisian_tajine": "Tunisian Tajine",
+  "block.tunisiandelight.plated_food": "Plated Tunisian Dish",
+
+  "item.tunisiandelight.wooden_spoon": "Wooden Spoon",
+  "item.tunisiandelight.bread_paddle": "Bread Paddle",
+  "item.tunisiandelight.raw_couscous": "Raw Couscous",
+  "item.tunisiandelight.malsouka": "Malsouka Dough Sheet",
+  "item.tunisiandelight.raw_makroudh": "Raw Makroudh",
+  "item.tunisiandelight.raw_yoyo": "Raw Yoyo",
+  "item.tunisiandelight.khobz_tabouna": "Khobz Tabouna",
+  "item.tunisiandelight.mlawi": "Mlawi",
+  "item.tunisiandelight.egg_brik": "Egg Brik",
+  "item.tunisiandelight.tunisian_tajine": "Tunisian Tajine",
+  "item.tunisiandelight.tunisian_tajine_slice": "Tunisian Tajine Slice",
+  "item.tunisiandelight.lamb_couscous": "Lamb Couscous",
+  "item.tunisiandelight.chicken_couscous": "Chicken Couscous",
+  "item.tunisiandelight.fish_couscous": "Fish Couscous",
+  "item.tunisiandelight.vegetable_couscous": "Vegetable Couscous",
+  "item.tunisiandelight.mloukhia": "Mloukhia",
+  "item.tunisiandelight.ommek_houria": "Ommek Houria",
+  "item.tunisiandelight.slata_mechouia": "Slata Mechouia",
+  "item.tunisiandelight.makroudh": "Makroudh",
+  "item.tunisiandelight.yoyo": "Yoyo",
+
+  "message.tunisiandelight.tabouna_needs_fuel": "Add fuel (coal, charcoal, or wood) before lighting the Tabouna!",
+  "message.tunisiandelight.keskes_needs_steam": "Place the Keskes on a heated Keskes Pot filled with a Water Bucket to create steam!"
 }

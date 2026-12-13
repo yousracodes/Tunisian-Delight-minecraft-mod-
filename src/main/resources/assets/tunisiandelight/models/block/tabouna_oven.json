@@ -1,0 +1,181 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "clay": "tunisiandelight:block/tabouna_clay",
+    "inner": "tunisiandelight:block/tabouna_inner",
+    "fire": "tunisiandelight:block/tabouna_fire_off",
+    "particle": "tunisiandelight:block/tabouna_clay"
+  },
+  "elements": [
+    {
+      "name": "base_floor",
+      "from": [1, 0, 1],
+      "to": [15, 2, 15],
+      "faces": {
+        "north": {"texture": "#clay"},
+        "south": {"texture": "#clay"},
+        "west": {"texture": "#clay"},
+        "east": {"texture": "#clay"},
+        "up": {"texture": "#fire"},
+        "down": {"texture": "#clay"}
+      }
+    },
+    {
+      "name": "back_wall",
+      "from": [1, 2, 13],
+      "to": [15, 11, 15],
+      "faces": {
+        "north": {"texture": "#inner"},
+        "south": {"texture": "#clay"},
+        "west": {"texture": "#clay"},
+        "east": {"texture": "#clay"},
+        "up": {"texture": "#clay"}
+      }
+    },
+    {
+      "name": "left_wall",
+      "from": [1, 2, 1],
+      "to": [3, 11, 13],
+      "faces": {
+        "north": {"texture": "#clay"},
+        "west": {"texture": "#clay"},
+        "east": {"texture": "#inner"},
+        "up": {"texture": "#clay"}
+      }
+    },
+    {
+      "name": "right_wall",
+      "from": [13, 2, 1],
+      "to": [15, 11, 13],
+      "faces": {
+        "north": {"texture": "#clay"},
+        "west": {"texture": "#inner"},
+        "east": {"texture": "#clay"},
+        "up": {"texture": "#clay"}
+      }
+    },
+    {
+      "name": "front_left_pillar",
+      "from": [3, 2, 1],
+      "to": [5, 7, 3],
+      "faces": {
+        "north": {"texture": "#clay"},
+        "south": {"texture": "#inner"},
+        "east": {"texture": "#inner"}
+      }
+    },
+    {
+      "name": "front_right_pillar",
+      "from": [11, 2, 1],
+      "to": [13, 7, 3],
+      "faces": {
+        "north": {"texture": "#clay"},
+        "south": {"texture": "#inner"},
+        "west": {"texture": "#inner"}
+      }
+    },
+    {
+      "name": "front_upper_wall",
+      "from": [3, 7, 1],
+      "to": [13, 11, 3],
+      "faces": {
+        "north": {"texture": "#clay"},
+        "south": {"texture": "#inner"},
+        "up": {"texture": "#clay"},
+        "down": {"texture": "#inner"}
+      }
+    },
+    {
+      "name": "dome_rim_north",
+      "from": [2, 11, 2],
+      "to": [14, 15, 4],
+      "faces": {
+        "north": {"texture": "#clay"},
+        "south": {"texture": "#inner"},
+        "west": {"texture": "#clay"},
+        "east": {"texture": "#clay"},
+        "up": {"texture": "#clay"},
+        "down": {"texture": "#inner"}
+      }
+    },
+    {
+      "name": "dome_rim_south",
+      "from": [2, 11, 12],
+      "to": [14, 15, 14],
+      "faces": {
+        "north": {"texture": "#inner"},
+        "south": {"texture": "#clay"},
+        "west": {"texture": "#clay"},
+        "east": {"texture": "#clay"},
+        "up": {"texture": "#clay"},
+        "down": {"texture": "#inner"}
+      }
+    },
+    {
+      "name": "dome_rim_west",
+      "from": [2, 11, 4],
+      "to": [4, 15, 12],
+      "faces": {
+        "west": {"texture": "#clay"},
+        "east": {"texture": "#inner"},
+        "up": {"texture": "#clay"},
+        "down": {"texture": "#inner"}
+      }
+    },
+    {
+      "name": "dome_rim_east",
+      "from": [12, 11, 4],
+      "to": [14, 15, 12],
+      "faces": {
+        "west": {"texture": "#inner"},
+        "east": {"texture": "#clay"},
+        "up": {"texture": "#clay"},
+        "down": {"texture": "#inner"}
+      }
+    },
+    {
+      "name": "top_lip_north",
+      "from": [3, 15, 3],
+      "to": [13, 16, 4.5],
+      "faces": {
+        "north": {"texture": "#clay"},
+        "south": {"texture": "#inner"},
+        "west": {"texture": "#clay"},
+        "east": {"texture": "#clay"},
+        "up": {"texture": "#clay"}
+      }
+    },
+    {
+      "name": "top_lip_south",
+      "from": [3, 15, 11.5],
+      "to": [13, 16, 13],
+      "faces": {
+        "north": {"texture": "#inner"},
+        "south": {"texture": "#clay"},
+        "west": {"texture": "#clay"},
+        "east": {"texture": "#clay"},
+        "up": {"texture": "#clay"}
+      }
+    },
+    {
+      "name": "top_lip_west",
+      "from": [3, 15, 4.5],
+      "to": [4.5, 16, 11.5],
+      "faces": {
+        "west": {"texture": "#clay"},
+        "east": {"texture": "#inner"},
+        "up": {"texture": "#clay"}
+      }
+    },
+    {
+      "name": "top_lip_east",
+      "from": [11.5, 15, 4.5],
+      "to": [13, 16, 11.5],
+      "faces": {
+        "west": {"texture": "#inner"},
+        "east": {"texture": "#clay"},
+        "up": {"texture": "#clay"}
+      }
+    }
+  ]
+}

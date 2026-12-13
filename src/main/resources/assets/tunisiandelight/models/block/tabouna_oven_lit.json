@@ -1,0 +1,6 @@
+{
+  "parent": "tunisiandelight:block/tabouna_oven",
+  "textures": {
+    "fire": "tunisiandelight:block/tabouna_fire_on"
+  }
+}
