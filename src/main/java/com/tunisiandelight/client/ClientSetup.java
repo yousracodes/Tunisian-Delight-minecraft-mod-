@@ -1,7 +1,13 @@
 package com.tunisiandelight.client;
 
 import com.tunisiandelight.TunisianDelight;
+import com.tunisiandelight.client.renderer.KanounRenderer;
 import com.tunisiandelight.client.renderer.KeskesRenderer;
+import com.tunisiandelight.client.screen.KanounScreen;
+import com.tunisiandelight.registry.ModMenuTypes;
+import net.minecraft.client.gui.screens.MenuScreens;
+import net.minecraftforge.fml.event.lifecycle.FMLClientSetupEvent;
+import com.tunisiandelight.client.renderer.OiledSkilletRenderer;
 import com.tunisiandelight.client.renderer.TabounaOvenRenderer;
 import com.tunisiandelight.registry.ModBlockEntities;
 import net.minecraftforge.api.distmarker.Dist;
@@ -17,6 +23,13 @@ public class ClientSetup {
     public static void registerRenderers(EntityRenderersEvent.RegisterRenderers event) {
         event.registerBlockEntityRenderer(ModBlockEntities.TABOUNA_OVEN.get(), TabounaOvenRenderer::new);
         event.registerBlockEntityRenderer(ModBlockEntities.KESKES.get(), KeskesRenderer::new);
+        event.registerBlockEntityRenderer(ModBlockEntities.OILED_SKILLET.get(), OiledSkilletRenderer::new);
+        event.registerBlockEntityRenderer(ModBlockEntities.KANOUN.get(), KanounRenderer::new);
+    }
+
+    @SubscribeEvent
+    public static void onClientSetup(FMLClientSetupEvent event) {
+        event.enqueueWork(() -> MenuScreens.register(ModMenuTypes.KANOUN.get(), KanounScreen::new));
     }
 
     @SubscribeEvent

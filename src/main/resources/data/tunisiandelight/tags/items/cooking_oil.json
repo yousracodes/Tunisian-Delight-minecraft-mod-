@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "tunisiandelight:olive_oil",
+    { "id": "#forge:cooking_oil", "required": false },
+    { "id": "#forge:oil", "required": false },
+    { "id": "#forge:olive_oil", "required": false },
+    { "id": "#forge:vegetable_oil", "required": false },
+    { "id": "#forge:sunflower_oil", "required": false },
+    { "id": "#forge:seed_oil", "required": false },
+    { "id": "#c:cooking_oil", "required": false },
+    { "id": "#c:oil", "required": false }
+  ]
+}

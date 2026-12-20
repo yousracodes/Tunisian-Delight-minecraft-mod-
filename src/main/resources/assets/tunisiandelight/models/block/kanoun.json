@@ -1,0 +1,271 @@
+{
+  "credit": "Tunisian Delight - Kanoun (clay charcoal brazier with grill rack)",
+  "parent": "minecraft:block/block",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "clay": "tunisiandelight:block/tabouna_clay",
+    "inner": "tunisiandelight:block/tabouna_inner",
+    "coal": "minecraft:block/coal_block",
+    "grill": "minecraft:block/polished_blackstone",
+    "particle": "tunisiandelight:block/tabouna_clay"
+  },
+  "elements": [
+    {
+      "name": "foot",
+      "from": [4, 0, 4],
+      "to": [12, 1, 12],
+      "faces": {
+        "north": {"texture": "#clay"},
+        "south": {"texture": "#clay"},
+        "east": {"texture": "#clay"},
+        "west": {"texture": "#clay"},
+        "up": {"texture": "#clay"},
+        "down": {"texture": "#clay"}
+      }
+    },
+    {
+      "name": "waist",
+      "from": [5, 1, 5],
+      "to": [11, 4, 11],
+      "faces": {
+        "north": {"texture": "#clay"},
+        "south": {"texture": "#clay"},
+        "east": {"texture": "#clay"},
+        "west": {"texture": "#clay"},
+        "up": {"texture": "#clay"}
+      }
+    },
+    {
+      "name": "bowl_floor",
+      "from": [2, 4, 2],
+      "to": [14, 5, 14],
+      "faces": {
+        "north": {"texture": "#clay"},
+        "south": {"texture": "#clay"},
+        "east": {"texture": "#clay"},
+        "west": {"texture": "#clay"},
+        "up": {"texture": "#inner"},
+        "down": {"texture": "#clay"}
+      }
+    },
+    {
+      "name": "wall_north",
+      "from": [2, 5, 2],
+      "to": [14, 9, 3],
+      "faces": {
+        "north": {"texture": "#clay"},
+        "south": {"texture": "#inner"},
+        "east": {"texture": "#clay"},
+        "west": {"texture": "#clay"},
+        "up": {"texture": "#clay"}
+      }
+    },
+    {
+      "name": "wall_south",
+      "from": [2, 5, 13],
+      "to": [14, 9, 14],
+      "faces": {
+        "north": {"texture": "#inner"},
+        "south": {"texture": "#clay"},
+        "east": {"texture": "#clay"},
+        "west": {"texture": "#clay"},
+        "up": {"texture": "#clay"}
+      }
+    },
+    {
+      "name": "wall_west",
+      "from": [2, 5, 3],
+      "to": [3, 9, 13],
+      "faces": {
+        "east": {"texture": "#inner"},
+        "west": {"texture": "#clay"},
+        "up": {"texture": "#clay"}
+      }
+    },
+    {
+      "name": "wall_east",
+      "from": [13, 5, 3],
+      "to": [14, 9, 13],
+      "faces": {
+        "east": {"texture": "#clay"},
+        "west": {"texture": "#inner"},
+        "up": {"texture": "#clay"}
+      }
+    },
+    {
+      "name": "rim_north",
+      "from": [1, 9, 1],
+      "to": [15, 10, 3],
+      "faces": {
+        "north": {"texture": "#clay"},
+        "south": {"texture": "#inner"},
+        "east": {"texture": "#clay"},
+        "west": {"texture": "#clay"},
+        "up": {"texture": "#clay"},
+        "down": {"texture": "#clay"}
+      }
+    },
+    {
+      "name": "rim_south",
+      "from": [1, 9, 13],
+      "to": [15, 10, 15],
+      "faces": {
+        "north": {"texture": "#inner"},
+        "south": {"texture": "#clay"},
+        "east": {"texture": "#clay"},
+        "west": {"texture": "#clay"},
+        "up": {"texture": "#clay"},
+        "down": {"texture": "#clay"}
+      }
+    },
+    {
+      "name": "rim_west",
+      "from": [1, 9, 3],
+      "to": [3, 10, 13],
+      "faces": {
+        "east": {"texture": "#inner"},
+        "west": {"texture": "#clay"},
+        "up": {"texture": "#clay"},
+        "down": {"texture": "#clay"}
+      }
+    },
+    {
+      "name": "rim_east",
+      "from": [13, 9, 3],
+      "to": [15, 10, 13],
+      "faces": {
+        "east": {"texture": "#clay"},
+        "west": {"texture": "#inner"},
+        "up": {"texture": "#clay"},
+        "down": {"texture": "#clay"}
+      }
+    },
+    {
+      "name": "handle_west",
+      "from": [0, 6, 6.5],
+      "to": [2, 8, 9.5],
+      "faces": {
+        "north": {"texture": "#clay"},
+        "south": {"texture": "#clay"},
+        "west": {"texture": "#clay"},
+        "up": {"texture": "#clay"},
+        "down": {"texture": "#clay"}
+      }
+    },
+    {
+      "name": "handle_east",
+      "from": [14, 6, 6.5],
+      "to": [16, 8, 9.5],
+      "faces": {
+        "north": {"texture": "#clay"},
+        "south": {"texture": "#clay"},
+        "east": {"texture": "#clay"},
+        "up": {"texture": "#clay"},
+        "down": {"texture": "#clay"}
+      }
+    },
+    {
+      "name": "coals",
+      "from": [3, 5, 3],
+      "to": [13, 7.5, 13],
+      "faces": {
+        "north": {"texture": "#coal"},
+        "south": {"texture": "#coal"},
+        "east": {"texture": "#coal"},
+        "west": {"texture": "#coal"},
+        "up": {"texture": "#coal"}
+      }
+    },
+    {
+      "name": "grill_bar_0",
+      "from": [2, 10, 3.75],
+      "to": [14, 10.5, 4.25],
+      "faces": {
+        "north": {"texture": "#grill"},
+        "south": {"texture": "#grill"},
+        "east": {"texture": "#grill"},
+        "west": {"texture": "#grill"},
+        "up": {"texture": "#grill"},
+        "down": {"texture": "#grill"}
+      }
+    },
+    {
+      "name": "grill_bar_1",
+      "from": [2, 10, 5.75],
+      "to": [14, 10.5, 6.25],
+      "faces": {
+        "north": {"texture": "#grill"},
+        "south": {"texture": "#grill"},
+        "east": {"texture": "#grill"},
+        "west": {"texture": "#grill"},
+        "up": {"texture": "#grill"},
+        "down": {"texture": "#grill"}
+      }
+    },
+    {
+      "name": "grill_bar_2",
+      "from": [2, 10, 7.75],
+      "to": [14, 10.5, 8.25],
+      "faces": {
+        "north": {"texture": "#grill"},
+        "south": {"texture": "#grill"},
+        "east": {"texture": "#grill"},
+        "west": {"texture": "#grill"},
+        "up": {"texture": "#grill"},
+        "down": {"texture": "#grill"}
+      }
+    },
+    {
+      "name": "grill_bar_3",
+      "from": [2, 10, 9.75],
+      "to": [14, 10.5, 10.25],
+      "faces": {
+        "north": {"texture": "#grill"},
+        "south": {"texture": "#grill"},
+        "east": {"texture": "#grill"},
+        "west": {"texture": "#grill"},
+        "up": {"texture": "#grill"},
+        "down": {"texture": "#grill"}
+      }
+    },
+    {
+      "name": "grill_bar_4",
+      "from": [2, 10, 11.75],
+      "to": [14, 10.5, 12.25],
+      "faces": {
+        "north": {"texture": "#grill"},
+        "south": {"texture": "#grill"},
+        "east": {"texture": "#grill"},
+        "west": {"texture": "#grill"},
+        "up": {"texture": "#grill"},
+        "down": {"texture": "#grill"}
+      }
+    },
+    {
+      "name": "grill_cross_0",
+      "from": [4, 9.75, 2],
+      "to": [4.5, 10.25, 14],
+      "faces": {
+        "north": {"texture": "#grill"},
+        "south": {"texture": "#grill"},
+        "east": {"texture": "#grill"},
+        "west": {"texture": "#grill"},
+        "up": {"texture": "#grill"},
+        "down": {"texture": "#grill"}
+      }
+    },
+    {
+      "name": "grill_cross_1",
+      "from": [11.5, 9.75, 2],
+      "to": [12.0, 10.25, 14],
+      "faces": {
+        "north": {"texture": "#grill"},
+        "south": {"texture": "#grill"},
+        "east": {"texture": "#grill"},
+        "west": {"texture": "#grill"},
+        "up": {"texture": "#grill"},
+        "down": {"texture": "#grill"}
+      }
+    }
+  ]
+}

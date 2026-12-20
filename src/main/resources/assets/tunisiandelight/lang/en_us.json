@@ -5,9 +5,13 @@
   "block.tunisiandelight.keskes": "Keskes",
   "block.tunisiandelight.tunisian_tajine": "Tunisian Tajine",
   "block.tunisiandelight.plated_food": "Plated Tunisian Dish",
+  "block.tunisiandelight.oiled_skillet": "Oiled Skillet",
+  "block.tunisiandelight.kanoun": "Kanoun",
+  "container.tunisiandelight.kanoun": "Kanoun",
 
   "item.tunisiandelight.wooden_spoon": "Wooden Spoon",
   "item.tunisiandelight.bread_paddle": "Bread Paddle",
+  "block.tunisiandelight.olive_oil": "Olive Oil",
   "item.tunisiandelight.raw_couscous": "Raw Couscous",
   "item.tunisiandelight.malsouka": "Malsouka Dough Sheet",
   "item.tunisiandelight.raw_makroudh": "Raw Makroudh",
@@ -28,5 +32,6 @@
   "item.tunisiandelight.yoyo": "Yoyo",
 
   "message.tunisiandelight.tabouna_needs_fuel": "Add fuel (coal, charcoal, or wood) before lighting the Tabouna!",
+  "message.tunisiandelight.kanoun_needs_coal": "Put coal or charcoal in the Kanoun before lighting it!",
   "message.tunisiandelight.keskes_needs_steam": "Place the Keskes on a heat source and fill it with a Water Bucket to create steam!"
 }

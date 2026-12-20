@@ -5,6 +5,7 @@ import com.tunisiandelight.registry.ModBlockEntities;
 import com.tunisiandelight.registry.ModBlocks;
 import com.tunisiandelight.registry.ModCreativeTabs;
 import com.tunisiandelight.registry.ModItems;
+import com.tunisiandelight.registry.ModMenuTypes;
 import net.minecraftforge.common.MinecraftForge;
 import net.minecraftforge.eventbus.api.IEventBus;
 import net.minecraftforge.fml.common.Mod;
@@ -24,6 +25,7 @@ public class TunisianDelight {
         ModBlockEntities.register(modEventBus);
         ModItems.register(modEventBus);
         ModCreativeTabs.register(modEventBus);
+        ModMenuTypes.register(modEventBus);
 
         modEventBus.addListener(this::commonSetup);
 

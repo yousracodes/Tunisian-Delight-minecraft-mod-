@@ -1,0 +1,60 @@
+{
+  "credit": "Tunisian Delight - Placed Olive Oil Bottle (slim, built from item/olive_oil texture)",
+  "parent": "minecraft:block/block",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "0": "tunisiandelight:item/olive_oil",
+    "particle": "tunisiandelight:item/olive_oil"
+  },
+  "elements": [
+    {
+      "name": "body",
+      "from": [5, 0, 5],
+      "to": [11, 10, 11],
+      "faces": {
+        "north": {"uv": [5, 5, 11, 15], "texture": "#0"},
+        "east": {"uv": [5, 5, 11, 15], "texture": "#0"},
+        "south": {"uv": [5, 5, 11, 15], "texture": "#0"},
+        "west": {"uv": [5, 5, 11, 15], "texture": "#0"},
+        "up": {"uv": [5, 5, 6, 6], "texture": "#0"},
+        "down": {"uv": [5, 14, 6, 15], "texture": "#0"}
+      }
+    },
+    {
+      "name": "shoulder",
+      "from": [6, 10, 6],
+      "to": [10, 11, 10],
+      "faces": {
+        "north": {"uv": [6, 4, 10, 5], "texture": "#0"},
+        "east": {"uv": [6, 4, 10, 5], "texture": "#0"},
+        "south": {"uv": [6, 4, 10, 5], "texture": "#0"},
+        "west": {"uv": [6, 4, 10, 5], "texture": "#0"},
+        "up": {"uv": [5, 5, 6, 6], "texture": "#0"}
+      }
+    },
+    {
+      "name": "neck",
+      "from": [7, 11, 7],
+      "to": [9, 13, 9],
+      "faces": {
+        "north": {"uv": [7, 3, 9, 4], "texture": "#0"},
+        "east": {"uv": [7, 3, 9, 4], "texture": "#0"},
+        "south": {"uv": [7, 3, 9, 4], "texture": "#0"},
+        "west": {"uv": [7, 3, 9, 4], "texture": "#0"}
+      }
+    },
+    {
+      "name": "cap",
+      "from": [6.5, 13, 6.5],
+      "to": [9.5, 16, 9.5],
+      "faces": {
+        "north": {"uv": [6.5, 0, 9.5, 3], "texture": "#0"},
+        "east": {"uv": [6.5, 0, 9.5, 3], "texture": "#0"},
+        "south": {"uv": [6.5, 0, 9.5, 3], "texture": "#0"},
+        "west": {"uv": [6.5, 0, 9.5, 3], "texture": "#0"},
+        "up": {"uv": [7, 0, 8, 1], "texture": "#0"},
+        "down": {"uv": [7, 0, 8, 1], "texture": "#0"}
+      }
+    }
+  ]
+}

@@ -1,7 +1,10 @@
 package com.tunisiandelight.registry;
 
 import com.tunisiandelight.TunisianDelight;
+import com.tunisiandelight.block.KanounBlock;
 import com.tunisiandelight.block.KeskesBlock;
+import com.tunisiandelight.block.OiledSkilletBlock;
+import com.tunisiandelight.block.OliveOilBottleBlock;
 import com.tunisiandelight.block.PlatedFoodBlock;
 import com.tunisiandelight.block.TabounaOvenBlock;
 import com.tunisiandelight.block.TunisianTajineBlock;
@@ -46,6 +49,28 @@ public class ModBlocks {
                     .strength(0.3F)
                     .sound(SoundType.DECORATED_POT)
                     .noOcclusion()));
+
+    public static final RegistryObject<Block> OILED_SKILLET = BLOCKS.register("oiled_skillet",
+            () -> new OiledSkilletBlock(BlockBehaviour.Properties.of()
+                    .mapColor(MapColor.METAL)
+                    .strength(0.5F, 6.0F)
+                    .sound(SoundType.LANTERN)
+                    .noOcclusion()));
+
+    public static final RegistryObject<Block> OLIVE_OIL = BLOCKS.register("olive_oil",
+            () -> new OliveOilBottleBlock(BlockBehaviour.Properties.of()
+                    .mapColor(MapColor.COLOR_YELLOW)
+                    .strength(0.3F)
+                    .sound(SoundType.GLASS)
+                    .noOcclusion()));
+
+    public static final RegistryObject<Block> KANOUN = BLOCKS.register("kanoun",
+            () -> new KanounBlock(BlockBehaviour.Properties.of()
+                    .mapColor(MapColor.TERRACOTTA_ORANGE)
+                    .strength(1.5F, 6.0F)
+                    .sound(SoundType.DECORATED_POT)
+                    .noOcclusion()
+                    .lightLevel(state -> state.getValue(KanounBlock.LIT) ? 12 : 0)));
 
     public static void register(IEventBus eventBus) {
         BLOCKS.register(eventBus);

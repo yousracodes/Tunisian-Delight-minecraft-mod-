@@ -36,6 +36,9 @@ public class ModItems {
     public static final RegistryObject<Item> KESKES = ITEMS.register("keskes",
             () -> new BlockItem(ModBlocks.KESKES.get(), new Item.Properties()));
 
+    public static final RegistryObject<Item> KANOUN = ITEMS.register("kanoun",
+            () -> new BlockItem(ModBlocks.KANOUN.get(), new Item.Properties()));
+
     // Kitchen tools
     public static final RegistryObject<Item> WOODEN_SPOON = ITEMS.register("wooden_spoon",
             () -> new Item(new Item.Properties().stacksTo(1)));
@@ -44,6 +47,10 @@ public class ModItems {
             () -> new Item(new Item.Properties().stacksTo(1)));
 
     // Ingredients & Raw intermediates
+    public static final RegistryObject<Item> OLIVE_OIL = ITEMS.register("olive_oil",
+            () -> new BlockItem(ModBlocks.OLIVE_OIL.get(),
+                    new Item.Properties().stacksTo(16).craftRemainder(Items.GLASS_BOTTLE)));
+
     public static final RegistryObject<Item> RAW_COUSCOUS = ITEMS.register("raw_couscous",
             () -> new Item(new Item.Properties()));
 

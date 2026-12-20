@@ -1,7 +1,9 @@
 package com.tunisiandelight.registry;
 
 import com.tunisiandelight.TunisianDelight;
+import com.tunisiandelight.blockentity.KanounBlockEntity;
 import com.tunisiandelight.blockentity.KeskesBlockEntity;
+import com.tunisiandelight.blockentity.OiledSkilletBlockEntity;
 import com.tunisiandelight.blockentity.PlatedFoodBlockEntity;
 import com.tunisiandelight.blockentity.TabounaOvenBlockEntity;
 import net.minecraft.world.level.block.entity.BlockEntityType;
@@ -25,6 +27,14 @@ public class ModBlockEntities {
     public static final RegistryObject<BlockEntityType<PlatedFoodBlockEntity>> PLATED_FOOD =
             BLOCK_ENTITIES.register("plated_food",
                     () -> BlockEntityType.Builder.of(PlatedFoodBlockEntity::new, ModBlocks.PLATED_FOOD.get()).build(null));
+
+    public static final RegistryObject<BlockEntityType<OiledSkilletBlockEntity>> OILED_SKILLET =
+            BLOCK_ENTITIES.register("oiled_skillet",
+                    () -> BlockEntityType.Builder.of(OiledSkilletBlockEntity::new, ModBlocks.OILED_SKILLET.get()).build(null));
+
+    public static final RegistryObject<BlockEntityType<KanounBlockEntity>> KANOUN =
+            BLOCK_ENTITIES.register("kanoun",
+                    () -> BlockEntityType.Builder.of(KanounBlockEntity::new, ModBlocks.KANOUN.get()).build(null));
 
     public static void register(IEventBus eventBus) {
         BLOCK_ENTITIES.register(eventBus);

@@ -1,0 +1,6 @@
+{
+  "parent": "tunisiandelight:block/kanoun",
+  "textures": {
+    "coal": "minecraft:block/magma"
+  }
+}

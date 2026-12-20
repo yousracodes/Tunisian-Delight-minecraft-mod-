@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "tunisiandelight:block/olive_oil" },
+    "facing=east":  { "model": "tunisiandelight:block/olive_oil", "y": 90 },
+    "facing=south": { "model": "tunisiandelight:block/olive_oil", "y": 180 },
+    "facing=west":  { "model": "tunisiandelight:block/olive_oil", "y": 270 }
+  }
+}

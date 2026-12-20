@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "III",
+    "BCB",
+    " B "
+  ],
+  "key": {
+    "I": { "item": "minecraft:iron_bars" },
+    "B": { "item": "minecraft:brick" },
+    "C": { "tag": "minecraft:coals" }
+  },
+  "result": {
+    "item": "tunisiandelight:kanoun"
+  }
+}
