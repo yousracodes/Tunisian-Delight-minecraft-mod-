@@ -2,7 +2,6 @@ package com.tunisiandelight.registry;
 
 import com.tunisiandelight.TunisianDelight;
 import com.tunisiandelight.block.KeskesBlock;
-import com.tunisiandelight.block.KeskesPotBlock;
 import com.tunisiandelight.block.PlatedFoodBlock;
 import com.tunisiandelight.block.TabounaOvenBlock;
 import com.tunisiandelight.block.TunisianTajineBlock;
@@ -26,13 +25,6 @@ public class ModBlocks {
                     .sound(SoundType.STONE)
                     .noOcclusion()
                     .lightLevel(state -> state.getValue(TabounaOvenBlock.LIT) ? 13 : 0)));
-
-    public static final RegistryObject<Block> KESKES_POT = BLOCKS.register("keskes_pot",
-            () -> new KeskesPotBlock(BlockBehaviour.Properties.of()
-                    .mapColor(MapColor.COLOR_ORANGE)
-                    .strength(1.5F, 6.0F)
-                    .sound(SoundType.COPPER)
-                    .noOcclusion()));
 
     public static final RegistryObject<Block> KESKES = BLOCKS.register("keskes",
             () -> new KeskesBlock(BlockBehaviour.Properties.of()

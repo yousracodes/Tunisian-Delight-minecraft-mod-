@@ -1,27 +1,32 @@
 package com.tunisiandelight.client.renderer;
 
 import com.mojang.blaze3d.vertex.PoseStack;
-import com.mojang.blaze3d.vertex.VertexConsumer;
 import com.mojang.math.Axis;
 import com.tunisiandelight.TunisianDelight;
+import com.tunisiandelight.block.KeskesBlock;
 import com.tunisiandelight.blockentity.KeskesBlockEntity;
 import com.tunisiandelight.registry.ModItems;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.renderer.MultiBufferSource;
 import net.minecraft.client.renderer.RenderType;
+import net.minecraft.client.renderer.block.BlockRenderDispatcher;
 import net.minecraft.client.renderer.blockentity.BlockEntityRenderer;
 import net.minecraft.client.renderer.blockentity.BlockEntityRendererProvider;
 import net.minecraft.client.renderer.entity.ItemRenderer;
-import net.minecraft.client.renderer.texture.TextureAtlas;
-import net.minecraft.client.renderer.texture.TextureAtlasSprite;
+import net.minecraft.client.resources.model.BakedModel;
+import net.minecraft.core.Direction;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.item.ItemDisplayContext;
 import net.minecraft.world.item.ItemStack;
-import org.joml.Matrix4f;
+import net.minecraft.world.level.block.state.BlockState;
+import net.minecraftforge.client.model.data.ModelData;
 
 public class KeskesRenderer implements BlockEntityRenderer<KeskesBlockEntity> {
-    private static final ResourceLocation METAL_TEX =
-            new ResourceLocation(TunisianDelight.MOD_ID, "block/keskes_metal");
+    public static final ResourceLocation LID_MODEL =
+            new ResourceLocation(TunisianDelight.MOD_ID, "block/keskes_lid");
+
+    private static final double LID_REST_Y = 14.0D / 16.0D;
+    private static final double LID_HINGE_Z = 14.0D / 16.0D;
 
     public KeskesRenderer(BlockEntityRendererProvider.Context context) {
     }
@@ -30,89 +35,87 @@ public class KeskesRenderer implements BlockEntityRenderer<KeskesBlockEntity> {
     public void render(KeskesBlockEntity keskes, float partialTick, PoseStack poseStack,
                        MultiBufferSource buffer, int packedLight, int packedOverlay) {
         long gameTime = keskes.getLevel() != null ? keskes.getLevel().getGameTime() : 0L;
-        ItemRenderer itemRenderer = Minecraft.getInstance().getItemRenderer();
+        Minecraft mc = Minecraft.getInstance();
+        ItemRenderer itemRenderer = mc.getItemRenderer();
 
-        // 1. Render couscous mound inside the steamer (grows & puffs as it steams!)
+        // 1. Render couscous mound inside the upper steamer basket (grows & puffs as it steams!)
         if (keskes.getRawGrainCount() > 0 || keskes.getReadyServings() > 0) {
             float fullness = keskes.getReadyServings() > 0
                     ? (keskes.getReadyServings() / 4.0F)
                     : (0.45F + 0.55F * keskes.getProgressRatio());
-            float bounce = keskes.getFluffBounceAnim() * 0.14F;
+            float bounce = keskes.getFluffBounceAnim() * 0.10F;
 
             poseStack.pushPose();
-            poseStack.translate(0.5D, 0.24D + fullness * 0.22D + bounce, 0.5D);
+            poseStack.translate(0.5D, 0.56D + fullness * 0.16D + bounce, 0.5D);
             poseStack.mulPose(Axis.XP.rotationDegrees(90.0F));
-            float scale = 0.45F + fullness * 0.22F;
-            poseStack.scale(scale, scale, 0.9F + fullness * 0.6F);
+            float scale = 0.46F + fullness * 0.20F;
+            poseStack.scale(scale, scale, 0.80F + fullness * 0.45F);
             itemRenderer.renderStatic(new ItemStack(ModItems.RAW_COUSCOUS.get()),
                     ItemDisplayContext.FIXED, packedLight, packedOverlay,
                     poseStack, buffer, keskes.getLevel(), 0);
             poseStack.popPose();
+        } else if (keskes.hasIngredients()) {
+            // Show added stew flavor ingredients neatly on the grate when no grain is added yet
+            for (int i = 0; i < KeskesBlockEntity.INGREDIENT_SLOTS; i++) {
+                ItemStack stack = keskes.getIngredients().get(i);
+                if (stack.isEmpty()) {
+                    continue;
+                }
+                float angle = (i * 90.0F) + (keskes.isBoiling() ? (gameTime + partialTick) * 0.5F : 0.0F);
+                double rad = Math.toRadians(angle);
+                double ox = 0.5D + Math.cos(rad) * 0.14D;
+                double oz = 0.5D + Math.sin(rad) * 0.14D;
+
+                poseStack.pushPose();
+                poseStack.translate(ox, 0.54D, oz);
+                poseStack.mulPose(Axis.XP.rotationDegrees(90.0F));
+                poseStack.mulPose(Axis.ZP.rotationDegrees(angle));
+                poseStack.scale(0.28F, 0.28F, 0.28F);
+                itemRenderer.renderStatic(stack, ItemDisplayContext.FIXED,
+                        packedLight, packedOverlay, poseStack, buffer, keskes.getLevel(), i);
+                poseStack.popPose();
+            }
         }
 
-        // 2. Render animated conical metal lid (rattles when steaming, tilts aside when opened!)
+        // 2. Render cubic cast-iron lid (rattles when steaming, hinges open at back rim!)
         float openFactor = keskes.getLidOpenAnim();
         float rattleTilt = 0.0F;
         float rattleLift = 0.0F;
         if (keskes.isSteaming() && openFactor < 0.1F) {
             float t = (gameTime + partialTick) * 0.9F;
-            rattleTilt = (float) Math.sin(t) * 3.2F;
-            rattleLift = Math.abs((float) Math.sin(t * 0.5F)) * 0.018F;
+            rattleTilt = (float) Math.sin(t) * 2.4F;
+            rattleLift = Math.abs((float) Math.sin(t * 0.5F)) * 0.015F;
         }
 
+        BlockState state = keskes.getBlockState();
+        Direction facing = state.hasProperty(KeskesBlock.FACING) ? state.getValue(KeskesBlock.FACING) : Direction.NORTH;
+        float facingYRot = 180.0F - facing.toYRot();
+
         poseStack.pushPose();
-        // Hinge around the back edge of the Keskes rim when opening
-        poseStack.translate(0.5D, 11.0D / 16.0D + rattleLift, 13.5D / 16.0D);
-        poseStack.mulPose(Axis.XP.rotationDegrees(-openFactor * 72.0F + rattleTilt));
-        poseStack.translate(-0.5D, 0.0D, -13.5D / 16.0D);
+        // Match blockstate horizontal facing
+        poseStack.translate(0.5D, 0.0D, 0.5D);
+        poseStack.mulPose(Axis.YP.rotationDegrees(facingYRot));
+        poseStack.translate(-0.5D, 0.0D, -0.5D);
 
-        TextureAtlasSprite metal = Minecraft.getInstance()
-                .getTextureAtlas(TextureAtlas.LOCATION_BLOCKS)
-                .apply(METAL_TEX);
-        VertexConsumer vc = buffer.getBuffer(RenderType.solid());
+        // Seat lid on top of steamer rim (Y=14/16) and hinge open around back rim edge (Z=14/16)
+        poseStack.translate(0.5D, LID_REST_Y + rattleLift, LID_HINGE_Z);
+        poseStack.mulPose(Axis.XP.rotationDegrees(-openFactor * 74.0F + rattleTilt));
+        poseStack.translate(-0.5D, 0.0D, -LID_HINGE_Z);
 
-        // Lid rim disk (2..14, y 0..1.2)
-        drawBox(poseStack, vc, metal, 2.0F / 16.0F, 0.0F, 2.0F / 16.0F, 14.0F / 16.0F, 1.2F / 16.0F, 14.0F / 16.0F, packedLight, packedOverlay);
-        // Lid dome tier (4..12, y 1.2..2.8)
-        drawBox(poseStack, vc, metal, 4.0F / 16.0F, 1.2F / 16.0F, 4.0F / 16.0F, 12.0F / 16.0F, 2.8F / 16.0F, 12.0F / 16.0F, packedLight, packedOverlay);
-        // Lid knob handle (7..9, y 2.8..4.4)
-        drawBox(poseStack, vc, metal, 7.0F / 16.0F, 2.8F / 16.0F, 7.0F / 16.0F, 9.0F / 16.0F, 4.4F / 16.0F, 9.0F / 16.0F, packedLight, packedOverlay);
+        BakedModel lidModel = mc.getModelManager().getModel(LID_MODEL);
+        BlockRenderDispatcher blockRenderer = mc.getBlockRenderer();
+        blockRenderer.getModelRenderer().renderModel(
+                poseStack.last(),
+                buffer.getBuffer(RenderType.solid()),
+                state,
+                lidModel,
+                1.0F, 1.0F, 1.0F,
+                packedLight,
+                packedOverlay,
+                ModelData.EMPTY,
+                RenderType.solid()
+        );
 
         poseStack.popPose();
-    }
-
-    private static void drawBox(PoseStack poseStack, VertexConsumer vc, TextureAtlasSprite sprite,
-                                float x1, float y1, float z1, float x2, float y2, float z2,
-                                int light, int overlay) {
-        Matrix4f m = poseStack.last().pose();
-        float u0 = sprite.getU0(), u1 = sprite.getU1();
-        float v0 = sprite.getV0(), v1 = sprite.getV1();
-
-        // Top
-        quad(vc, m, x1, y2, z2, x2, y2, z2, x2, y2, z1, x1, y2, z1, u0, v0, u1, v1, 0, 1, 0, light, overlay);
-        // Bottom
-        quad(vc, m, x1, y1, z1, x2, y1, z1, x2, y1, z2, x1, y1, z2, u0, v0, u1, v1, 0, -1, 0, light, overlay);
-        // North
-        quad(vc, m, x2, y1, z1, x1, y1, z1, x1, y2, z1, x2, y2, z1, u0, v0, u1, v1, 0, 0, -1, light, overlay);
-        // South
-        quad(vc, m, x1, y1, z2, x2, y1, z2, x2, y2, z2, x1, y2, z2, u0, v0, u1, v1, 0, 0, 1, light, overlay);
-        // West
-        quad(vc, m, x1, y1, z1, x1, y1, z2, x1, y2, z2, x1, y2, z1, u0, v0, u1, v1, -1, 0, 0, light, overlay);
-        // East
-        quad(vc, m, x2, y1, z2, x2, y1, z1, x2, y2, z1, x2, y2, z2, u0, v0, u1, v1, 1, 0, 0, light, overlay);
-    }
-
-    private static void quad(VertexConsumer vc, Matrix4f m,
-                             float x1, float y1, float z1,
-                             float x2, float y2, float z2,
-                             float x3, float y3, float z3,
-                             float x4, float y4, float z4,
-                             float u0, float v0, float u1, float v1,
-                             float nx, float ny, float nz,
-                             int light, int overlay) {
-        vc.vertex(m, x1, y1, z1).color(1f, 1f, 1f, 1f).uv(u0, v1).overlayCoords(overlay).uv2(light).normal(nx, ny, nz).endVertex();
-        vc.vertex(m, x2, y2, z2).color(1f, 1f, 1f, 1f).uv(u1, v1).overlayCoords(overlay).uv2(light).normal(nx, ny, nz).endVertex();
-        vc.vertex(m, x3, y3, z3).color(1f, 1f, 1f, 1f).uv(u1, v0).overlayCoords(overlay).uv2(light).normal(nx, ny, nz).endVertex();
-        vc.vertex(m, x4, y4, z4).color(1f, 1f, 1f, 1f).uv(u0, v0).overlayCoords(overlay).uv2(light).normal(nx, ny, nz).endVertex();
     }
 }

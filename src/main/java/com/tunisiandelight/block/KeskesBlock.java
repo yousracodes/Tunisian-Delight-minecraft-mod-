@@ -31,7 +31,7 @@ import org.jetbrains.annotations.Nullable;
 
 public class KeskesBlock extends BaseEntityBlock {
     public static final DirectionProperty FACING = HorizontalDirectionalBlock.FACING;
-    private static final VoxelShape SHAPE = Block.box(2.0D, 0.0D, 2.0D, 14.0D, 12.0D, 14.0D);
+    private static final VoxelShape SHAPE = Block.box(2.0D, 0.0D, 2.0D, 14.0D, 14.0D, 14.0D);
 
     public KeskesBlock(Properties properties) {
         super(properties);
@@ -98,10 +98,16 @@ public class KeskesBlock extends BaseEntityBlock {
             return;
         }
         double cx = pos.getX() + 0.5D;
-        double cy = pos.getY() + 0.85D;
+        double cy = pos.getY() + 0.90D;
         double cz = pos.getZ() + 0.5D;
 
         if (keskes.isReceivingSteam()) {
+            // Simmering water ambience from the lower chamber
+            if (random.nextDouble() < 0.12D) {
+                level.playLocalSound(cx, cy, cz, SoundEvents.BUBBLE_COLUMN_UPWARDS_AMBIENT,
+                        SoundSource.BLOCKS, 0.30F, 1.1F + random.nextFloat() * 0.2F, false);
+            }
+
             // Steam rising through perforated grate
             if (random.nextInt(2) == 0) {
                 level.addParticle(ParticleTypes.CLOUD,

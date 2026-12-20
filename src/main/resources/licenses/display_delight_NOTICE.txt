@@ -1,0 +1,21 @@
+Third-party assets
+==================
+
+The serving plate used for placed Tunisian Delight dishes reuses the "tray" model
+and its textures (tray_top.png, tray_bottom.png; shipped here as
+assets/tunisiandelight/textures/block/plate_tray_top.png and plate_tray_bottom.png,
+and the plate element in assets/tunisiandelight/models/block/plated_food.json)
+from the Display Delight mod.
+
+Display Delight
+  Copyright (c) 2024 jkvin114
+  https://github.com/jkvin114/display-delight-neoforge
+  Licensed under the GNU Lesser General Public License v3.0 (LGPL-3.0)
+  https://github.com/jkvin114/display-delight-neoforge/blob/main/LICENSE
+  Full license text: https://www.gnu.org/licenses/lgpl-3.0.txt
+
+Parts of Display Delight's models derive from the "Farmers 3D" resource pack:
+  Copyright (c) 2024 Pder
+  Licensed under the MIT License.
+
+All food models and food textures on the plate are original to Tunisian Delight.

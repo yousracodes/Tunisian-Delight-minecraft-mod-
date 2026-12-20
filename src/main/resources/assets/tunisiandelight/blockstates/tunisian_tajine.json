@@ -1,23 +1,64 @@
 {
   "variants": {
-    "facing=north,servings=4": { "model": "tunisiandelight:block/tunisian_tajine_stage4" },
-    "facing=east,servings=4":  { "model": "tunisiandelight:block/tunisian_tajine_stage4", "y": 90 },
-    "facing=south,servings=4": { "model": "tunisiandelight:block/tunisian_tajine_stage4", "y": 180 },
-    "facing=west,servings=4":  { "model": "tunisiandelight:block/tunisian_tajine_stage4", "y": 270 },
-
-    "facing=north,servings=3": { "model": "tunisiandelight:block/tunisian_tajine_stage3" },
-    "facing=east,servings=3":  { "model": "tunisiandelight:block/tunisian_tajine_stage3", "y": 90 },
-    "facing=south,servings=3": { "model": "tunisiandelight:block/tunisian_tajine_stage3", "y": 180 },
-    "facing=west,servings=3":  { "model": "tunisiandelight:block/tunisian_tajine_stage3", "y": 270 },
-
-    "facing=north,servings=2": { "model": "tunisiandelight:block/tunisian_tajine_stage2" },
-    "facing=east,servings=2":  { "model": "tunisiandelight:block/tunisian_tajine_stage2", "y": 90 },
-    "facing=south,servings=2": { "model": "tunisiandelight:block/tunisian_tajine_stage2", "y": 180 },
-    "facing=west,servings=2":  { "model": "tunisiandelight:block/tunisian_tajine_stage2", "y": 270 },
-
-    "facing=north,servings=1": { "model": "tunisiandelight:block/tunisian_tajine_stage1" },
-    "facing=east,servings=1":  { "model": "tunisiandelight:block/tunisian_tajine_stage1", "y": 90 },
-    "facing=south,servings=1": { "model": "tunisiandelight:block/tunisian_tajine_stage1", "y": 180 },
-    "facing=west,servings=1":  { "model": "tunisiandelight:block/tunisian_tajine_stage1", "y": 270 }
+    "bites=0,facing=north": {
+      "model": "tunisiandelight:block/tunisian_tajine"
+    },
+    "bites=0,facing=east": {
+      "model": "tunisiandelight:block/tunisian_tajine",
+      "y": 90
+    },
+    "bites=0,facing=south": {
+      "model": "tunisiandelight:block/tunisian_tajine",
+      "y": 180
+    },
+    "bites=0,facing=west": {
+      "model": "tunisiandelight:block/tunisian_tajine",
+      "y": 270
+    },
+    "bites=1,facing=north": {
+      "model": "tunisiandelight:block/tunisian_tajine_slice1"
+    },
+    "bites=1,facing=east": {
+      "model": "tunisiandelight:block/tunisian_tajine_slice1",
+      "y": 90
+    },
+    "bites=1,facing=south": {
+      "model": "tunisiandelight:block/tunisian_tajine_slice1",
+      "y": 180
+    },
+    "bites=1,facing=west": {
+      "model": "tunisiandelight:block/tunisian_tajine_slice1",
+      "y": 270
+    },
+    "bites=2,facing=north": {
+      "model": "tunisiandelight:block/tunisian_tajine_slice2"
+    },
+    "bites=2,facing=east": {
+      "model": "tunisiandelight:block/tunisian_tajine_slice2",
+      "y": 90
+    },
+    "bites=2,facing=south": {
+      "model": "tunisiandelight:block/tunisian_tajine_slice2",
+      "y": 180
+    },
+    "bites=2,facing=west": {
+      "model": "tunisiandelight:block/tunisian_tajine_slice2",
+      "y": 270
+    },
+    "bites=3,facing=north": {
+      "model": "tunisiandelight:block/tunisian_tajine_slice3"
+    },
+    "bites=3,facing=east": {
+      "model": "tunisiandelight:block/tunisian_tajine_slice3",
+      "y": 90
+    },
+    "bites=3,facing=south": {
+      "model": "tunisiandelight:block/tunisian_tajine_slice3",
+      "y": 180
+    },
+    "bites=3,facing=west": {
+      "model": "tunisiandelight:block/tunisian_tajine_slice3",
+      "y": 270
+    }
   }
 }

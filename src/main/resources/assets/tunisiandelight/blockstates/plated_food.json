@@ -1,8 +1,516 @@
 {
-  "variants": {
-    "facing=north": { "model": "tunisiandelight:block/plated_food" },
-    "facing=east":  { "model": "tunisiandelight:block/plated_food", "y": 90 },
-    "facing=south": { "model": "tunisiandelight:block/plated_food", "y": 180 },
-    "facing=west":  { "model": "tunisiandelight:block/plated_food", "y": 270 }
-  }
+  "multipart": [
+    {
+      "apply": {
+        "model": "tunisiandelight:block/plated_food"
+      }
+    },
+    {
+      "when": {
+        "dish": "lamb_couscous",
+        "facing": "north"
+      },
+      "apply": {
+        "model": "tunisiandelight:block/plated/lamb_couscous"
+      }
+    },
+    {
+      "when": {
+        "dish": "lamb_couscous",
+        "facing": "east"
+      },
+      "apply": {
+        "model": "tunisiandelight:block/plated/lamb_couscous",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "dish": "lamb_couscous",
+        "facing": "south"
+      },
+      "apply": {
+        "model": "tunisiandelight:block/plated/lamb_couscous",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "dish": "lamb_couscous",
+        "facing": "west"
+      },
+      "apply": {
+        "model": "tunisiandelight:block/plated/lamb_couscous",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "dish": "chicken_couscous",
+        "facing": "north"
+      },
+      "apply": {
+        "model": "tunisiandelight:block/plated/chicken_couscous"
+      }
+    },
+    {
+      "when": {
+        "dish": "chicken_couscous",
+        "facing": "east"
+      },
+      "apply": {
+        "model": "tunisiandelight:block/plated/chicken_couscous",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "dish": "chicken_couscous",
+        "facing": "south"
+      },
+      "apply": {
+        "model": "tunisiandelight:block/plated/chicken_couscous",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "dish": "chicken_couscous",
+        "facing": "west"
+      },
+      "apply": {
+        "model": "tunisiandelight:block/plated/chicken_couscous",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "dish": "fish_couscous",
+        "facing": "north"
+      },
+      "apply": {
+        "model": "tunisiandelight:block/plated/fish_couscous"
+      }
+    },
+    {
+      "when": {
+        "dish": "fish_couscous",
+        "facing": "east"
+      },
+      "apply": {
+        "model": "tunisiandelight:block/plated/fish_couscous",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "dish": "fish_couscous",
+        "facing": "south"
+      },
+      "apply": {
+        "model": "tunisiandelight:block/plated/fish_couscous",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "dish": "fish_couscous",
+        "facing": "west"
+      },
+      "apply": {
+        "model": "tunisiandelight:block/plated/fish_couscous",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "dish": "vegetable_couscous",
+        "facing": "north"
+      },
+      "apply": {
+        "model": "tunisiandelight:block/plated/vegetable_couscous"
+      }
+    },
+    {
+      "when": {
+        "dish": "vegetable_couscous",
+        "facing": "east"
+      },
+      "apply": {
+        "model": "tunisiandelight:block/plated/vegetable_couscous",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "dish": "vegetable_couscous",
+        "facing": "south"
+      },
+      "apply": {
+        "model": "tunisiandelight:block/plated/vegetable_couscous",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "dish": "vegetable_couscous",
+        "facing": "west"
+      },
+      "apply": {
+        "model": "tunisiandelight:block/plated/vegetable_couscous",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "dish": "mloukhia",
+        "facing": "north"
+      },
+      "apply": {
+        "model": "tunisiandelight:block/plated/mloukhia"
+      }
+    },
+    {
+      "when": {
+        "dish": "mloukhia",
+        "facing": "east"
+      },
+      "apply": {
+        "model": "tunisiandelight:block/plated/mloukhia",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "dish": "mloukhia",
+        "facing": "south"
+      },
+      "apply": {
+        "model": "tunisiandelight:block/plated/mloukhia",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "dish": "mloukhia",
+        "facing": "west"
+      },
+      "apply": {
+        "model": "tunisiandelight:block/plated/mloukhia",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "dish": "ommek_houria",
+        "facing": "north"
+      },
+      "apply": {
+        "model": "tunisiandelight:block/plated/ommek_houria"
+      }
+    },
+    {
+      "when": {
+        "dish": "ommek_houria",
+        "facing": "east"
+      },
+      "apply": {
+        "model": "tunisiandelight:block/plated/ommek_houria",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "dish": "ommek_houria",
+        "facing": "south"
+      },
+      "apply": {
+        "model": "tunisiandelight:block/plated/ommek_houria",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "dish": "ommek_houria",
+        "facing": "west"
+      },
+      "apply": {
+        "model": "tunisiandelight:block/plated/ommek_houria",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "dish": "slata_mechouia",
+        "facing": "north"
+      },
+      "apply": {
+        "model": "tunisiandelight:block/plated/slata_mechouia"
+      }
+    },
+    {
+      "when": {
+        "dish": "slata_mechouia",
+        "facing": "east"
+      },
+      "apply": {
+        "model": "tunisiandelight:block/plated/slata_mechouia",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "dish": "slata_mechouia",
+        "facing": "south"
+      },
+      "apply": {
+        "model": "tunisiandelight:block/plated/slata_mechouia",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "dish": "slata_mechouia",
+        "facing": "west"
+      },
+      "apply": {
+        "model": "tunisiandelight:block/plated/slata_mechouia",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "dish": "egg_brik",
+        "facing": "north"
+      },
+      "apply": {
+        "model": "tunisiandelight:block/plated/egg_brik"
+      }
+    },
+    {
+      "when": {
+        "dish": "egg_brik",
+        "facing": "east"
+      },
+      "apply": {
+        "model": "tunisiandelight:block/plated/egg_brik",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "dish": "egg_brik",
+        "facing": "south"
+      },
+      "apply": {
+        "model": "tunisiandelight:block/plated/egg_brik",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "dish": "egg_brik",
+        "facing": "west"
+      },
+      "apply": {
+        "model": "tunisiandelight:block/plated/egg_brik",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "dish": "khobz_tabouna",
+        "facing": "north"
+      },
+      "apply": {
+        "model": "tunisiandelight:block/plated/khobz_tabouna"
+      }
+    },
+    {
+      "when": {
+        "dish": "khobz_tabouna",
+        "facing": "east"
+      },
+      "apply": {
+        "model": "tunisiandelight:block/plated/khobz_tabouna",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "dish": "khobz_tabouna",
+        "facing": "south"
+      },
+      "apply": {
+        "model": "tunisiandelight:block/plated/khobz_tabouna",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "dish": "khobz_tabouna",
+        "facing": "west"
+      },
+      "apply": {
+        "model": "tunisiandelight:block/plated/khobz_tabouna",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "dish": "mlawi",
+        "facing": "north"
+      },
+      "apply": {
+        "model": "tunisiandelight:block/plated/mlawi"
+      }
+    },
+    {
+      "when": {
+        "dish": "mlawi",
+        "facing": "east"
+      },
+      "apply": {
+        "model": "tunisiandelight:block/plated/mlawi",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "dish": "mlawi",
+        "facing": "south"
+      },
+      "apply": {
+        "model": "tunisiandelight:block/plated/mlawi",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "dish": "mlawi",
+        "facing": "west"
+      },
+      "apply": {
+        "model": "tunisiandelight:block/plated/mlawi",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "dish": "tunisian_tajine_slice",
+        "facing": "north"
+      },
+      "apply": {
+        "model": "tunisiandelight:block/plated/tunisian_tajine_slice"
+      }
+    },
+    {
+      "when": {
+        "dish": "tunisian_tajine_slice",
+        "facing": "east"
+      },
+      "apply": {
+        "model": "tunisiandelight:block/plated/tunisian_tajine_slice",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "dish": "tunisian_tajine_slice",
+        "facing": "south"
+      },
+      "apply": {
+        "model": "tunisiandelight:block/plated/tunisian_tajine_slice",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "dish": "tunisian_tajine_slice",
+        "facing": "west"
+      },
+      "apply": {
+        "model": "tunisiandelight:block/plated/tunisian_tajine_slice",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "dish": "makroudh",
+        "facing": "north"
+      },
+      "apply": {
+        "model": "tunisiandelight:block/plated/makroudh"
+      }
+    },
+    {
+      "when": {
+        "dish": "makroudh",
+        "facing": "east"
+      },
+      "apply": {
+        "model": "tunisiandelight:block/plated/makroudh",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "dish": "makroudh",
+        "facing": "south"
+      },
+      "apply": {
+        "model": "tunisiandelight:block/plated/makroudh",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "dish": "makroudh",
+        "facing": "west"
+      },
+      "apply": {
+        "model": "tunisiandelight:block/plated/makroudh",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "dish": "yoyo",
+        "facing": "north"
+      },
+      "apply": {
+        "model": "tunisiandelight:block/plated/yoyo"
+      }
+    },
+    {
+      "when": {
+        "dish": "yoyo",
+        "facing": "east"
+      },
+      "apply": {
+        "model": "tunisiandelight:block/plated/yoyo",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "dish": "yoyo",
+        "facing": "south"
+      },
+      "apply": {
+        "model": "tunisiandelight:block/plated/yoyo",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "dish": "yoyo",
+        "facing": "west"
+      },
+      "apply": {
+        "model": "tunisiandelight:block/plated/yoyo",
+        "y": 270
+      }
+    }
+  ]
 }

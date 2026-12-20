@@ -1,0 +1,50 @@
+package com.tunisiandelight.block;
+
+import com.tunisiandelight.registry.ModItems;
+import net.minecraft.util.StringRepresentable;
+import net.minecraft.world.item.Item;
+import net.minecraftforge.registries.RegistryObject;
+
+import java.util.Optional;
+
+/**
+ * Which dish sits on a placed plate. Each value has its own food model
+ * (models/block/plated/&lt;name&gt;.json) drawn on top of the shared plate.
+ */
+public enum PlatedDish implements StringRepresentable {
+    KHOBZ_TABOUNA("khobz_tabouna", ModItems.KHOBZ_TABOUNA),
+    MLAWI("mlawi", ModItems.MLAWI),
+    EGG_BRIK("egg_brik", ModItems.EGG_BRIK),
+    TUNISIAN_TAJINE_SLICE("tunisian_tajine_slice", ModItems.TUNISIAN_TAJINE_SLICE),
+    LAMB_COUSCOUS("lamb_couscous", ModItems.LAMB_COUSCOUS),
+    CHICKEN_COUSCOUS("chicken_couscous", ModItems.CHICKEN_COUSCOUS),
+    FISH_COUSCOUS("fish_couscous", ModItems.FISH_COUSCOUS),
+    VEGETABLE_COUSCOUS("vegetable_couscous", ModItems.VEGETABLE_COUSCOUS),
+    MLOUKHIA("mloukhia", ModItems.MLOUKHIA),
+    OMMEK_HOURIA("ommek_houria", ModItems.OMMEK_HOURIA),
+    SLATA_MECHOUIA("slata_mechouia", ModItems.SLATA_MECHOUIA),
+    MAKROUDH("makroudh", ModItems.MAKROUDH),
+    YOYO("yoyo", ModItems.YOYO);
+
+    private final String name;
+    private final RegistryObject<Item> item;
+
+    PlatedDish(String name, RegistryObject<Item> item) {
+        this.name = name;
+        this.item = item;
+    }
+
+    public static Optional<PlatedDish> fromItem(Item item) {
+        for (PlatedDish dish : values()) {
+            if (dish.item.get() == item) {
+                return Optional.of(dish);
+            }
+        }
+        return Optional.empty();
+    }
+
+    @Override
+    public String getSerializedName() {
+        return name;
+    }
+}

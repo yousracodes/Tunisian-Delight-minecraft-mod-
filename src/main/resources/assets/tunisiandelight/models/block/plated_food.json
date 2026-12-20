@@ -1,69 +1,80 @@
 {
   "parent": "minecraft:block/block",
+  "render_type": "minecraft:cutout",
   "textures": {
-    "plate": "tunisiandelight:block/ceramic_plate",
-    "particle": "tunisiandelight:block/ceramic_plate"
+    "tray_top": "tunisiandelight:block/plate_tray_top",
+    "tray_bottom": "tunisiandelight:block/plate_tray_bottom",
+    "particle": "tunisiandelight:block/plate_tray_top"
   },
   "elements": [
     {
-      "name": "plate_base",
-      "from": [2, 0, 2],
-      "to": [14, 1, 14],
+      "name": "tray",
+      "from": [
+        1,
+        0,
+        1
+      ],
+      "to": [
+        15,
+        2,
+        15
+      ],
       "faces": {
-        "north": {"texture": "#plate"},
-        "south": {"texture": "#plate"},
-        "west": {"texture": "#plate"},
-        "east": {"texture": "#plate"},
-        "up": {"texture": "#plate"},
-        "down": {"texture": "#plate"}
-      }
-    },
-    {
-      "name": "rim_north",
-      "from": [1.5, 1, 1.5],
-      "to": [14.5, 2.2, 2.8],
-      "faces": {
-        "north": {"texture": "#plate"},
-        "south": {"texture": "#plate"},
-        "west": {"texture": "#plate"},
-        "east": {"texture": "#plate"},
-        "up": {"texture": "#plate"},
-        "down": {"texture": "#plate"}
-      }
-    },
-    {
-      "name": "rim_south",
-      "from": [1.5, 1, 13.2],
-      "to": [14.5, 2.2, 14.5],
-      "faces": {
-        "north": {"texture": "#plate"},
-        "south": {"texture": "#plate"},
-        "west": {"texture": "#plate"},
-        "east": {"texture": "#plate"},
-        "up": {"texture": "#plate"},
-        "down": {"texture": "#plate"}
-      }
-    },
-    {
-      "name": "rim_west",
-      "from": [1.5, 1, 2.8],
-      "to": [2.8, 2.2, 13.2],
-      "faces": {
-        "west": {"texture": "#plate"},
-        "east": {"texture": "#plate"},
-        "up": {"texture": "#plate"},
-        "down": {"texture": "#plate"}
-      }
-    },
-    {
-      "name": "rim_east",
-      "from": [13.2, 1, 2.8],
-      "to": [14.5, 2.2, 13.2],
-      "faces": {
-        "west": {"texture": "#plate"},
-        "east": {"texture": "#plate"},
-        "up": {"texture": "#plate"},
-        "down": {"texture": "#plate"}
+        "north": {
+          "uv": [
+            1,
+            11,
+            15,
+            13
+          ],
+          "texture": "#tray_bottom"
+        },
+        "east": {
+          "uv": [
+            1,
+            11,
+            15,
+            13
+          ],
+          "texture": "#tray_bottom"
+        },
+        "south": {
+          "uv": [
+            1,
+            11,
+            15,
+            13
+          ],
+          "texture": "#tray_bottom"
+        },
+        "west": {
+          "uv": [
+            1,
+            11,
+            15,
+            13
+          ],
+          "texture": "#tray_bottom"
+        },
+        "up": {
+          "uv": [
+            1,
+            1,
+            15,
+            15
+          ],
+          "texture": "#tray_top"
+        },
+        "down": {
+          "uv": [
+            1,
+            1,
+            15,
+            15
+          ],
+          "texture": "#tray_bottom",
+          "cullface": "down"
+        }
       }
     }
   ]

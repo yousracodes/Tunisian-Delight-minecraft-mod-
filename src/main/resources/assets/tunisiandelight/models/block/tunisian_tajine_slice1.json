@@ -1,0 +1,9 @@
+{
+  "parent": "farmersdelight:block/template_pie_slice1",
+  "textures": {
+    "top": "tunisiandelight:block/tajine_top",
+    "side": "tunisiandelight:block/tajine_side",
+    "inner": "tunisiandelight:block/tajine_inside",
+    "bottom": "tunisiandelight:block/tajine_bottom"
+  }
+}

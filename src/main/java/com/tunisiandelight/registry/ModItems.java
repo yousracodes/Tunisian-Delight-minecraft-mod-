@@ -1,6 +1,7 @@
 package com.tunisiandelight.registry;
 
 import com.tunisiandelight.TunisianDelight;
+import com.tunisiandelight.block.PlatedDish;
 import com.tunisiandelight.block.PlatedFoodBlock;
 import com.tunisiandelight.blockentity.PlatedFoodBlockEntity;
 import net.minecraft.core.BlockPos;
@@ -31,9 +32,6 @@ public class ModItems {
     // Block items (Stations)
     public static final RegistryObject<Item> TABOUNA_OVEN = ITEMS.register("tabouna_oven",
             () -> new BlockItem(ModBlocks.TABOUNA_OVEN.get(), new Item.Properties()));
-
-    public static final RegistryObject<Item> KESKES_POT = ITEMS.register("keskes_pot",
-            () -> new BlockItem(ModBlocks.KESKES_POT.get(), new Item.Properties()));
 
     public static final RegistryObject<Item> KESKES = ITEMS.register("keskes",
             () -> new BlockItem(ModBlocks.KESKES.get(), new Item.Properties()));
@@ -120,7 +118,8 @@ public class ModItems {
             @Override
             public InteractionResult useOn(UseOnContext context) {
                 Player player = context.getPlayer();
-                if (player != null && player.isShiftKeyDown()) {
+                PlatedDish dish = PlatedDish.fromItem(this).orElse(null);
+                if (player != null && player.isShiftKeyDown() && dish != null) {
                     Level level = context.getLevel();
                     BlockPos placePos = context.getClickedPos().relative(context.getClickedFace());
                     if (context.getClickedFace() == Direction.UP
@@ -128,7 +127,8 @@ public class ModItems {
                             && level.getBlockState(placePos.below()).isFaceSturdy(level, placePos.below(), Direction.UP)) {
                         if (!level.isClientSide) {
                             BlockState plateState = ModBlocks.PLATED_FOOD.get().defaultBlockState()
-                                    .setValue(PlatedFoodBlock.FACING, player.getDirection().getOpposite());
+                                    .setValue(PlatedFoodBlock.FACING, player.getDirection().getOpposite())
+                                    .setValue(PlatedFoodBlock.DISH, dish);
                             level.setBlock(placePos, plateState, Block.UPDATE_ALL);
                             if (level.getBlockEntity(placePos) instanceof PlatedFoodBlockEntity plated) {
                                 plated.setFoodItem(context.getItemInHand());

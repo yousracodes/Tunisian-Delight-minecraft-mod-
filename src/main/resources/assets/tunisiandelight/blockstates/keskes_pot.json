@@ -1,8 +1,0 @@
-{
-  "variants": {
-    "facing=north": { "model": "tunisiandelight:block/keskes_pot" },
-    "facing=east":  { "model": "tunisiandelight:block/keskes_pot", "y": 90 },
-    "facing=south": { "model": "tunisiandelight:block/keskes_pot", "y": 180 },
-    "facing=west":  { "model": "tunisiandelight:block/keskes_pot", "y": 270 }
-  }
-}

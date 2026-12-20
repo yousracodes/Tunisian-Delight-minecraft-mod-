@@ -1,0 +1,243 @@
+{
+  "parent": "minecraft:block/block",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "mlawi_side": "tunisiandelight:block/plated/mlawi_side",
+    "mlawi": "tunisiandelight:block/plated/mlawi",
+    "mlawi_roll_end": "tunisiandelight:block/plated/mlawi_roll_end",
+    "particle": "tunisiandelight:block/plated/mlawi_side"
+  },
+  "elements": [
+    {
+      "from": [
+        3.5,
+        2,
+        3.5
+      ],
+      "to": [
+        12.5,
+        3,
+        12.5
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            9,
+            2
+          ],
+          "texture": "#mlawi_side"
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            9,
+            2
+          ],
+          "texture": "#mlawi_side"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            9,
+            2
+          ],
+          "texture": "#mlawi_side"
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            9,
+            2
+          ],
+          "texture": "#mlawi_side"
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            9,
+            9
+          ],
+          "texture": "#mlawi"
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            9,
+            9
+          ],
+          "texture": "#mlawi"
+        }
+      },
+      "rotation": {
+        "angle": -22.5,
+        "axis": "y",
+        "origin": [
+          8,
+          2.5,
+          8
+        ]
+      }
+    },
+    {
+      "from": [
+        4,
+        3,
+        6
+      ],
+      "to": [
+        12,
+        4.8,
+        7.8
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            4,
+            11.2,
+            12,
+            13
+          ],
+          "texture": "#mlawi"
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#mlawi_roll_end"
+        },
+        "south": {
+          "uv": [
+            4,
+            11.2,
+            12,
+            13
+          ],
+          "texture": "#mlawi"
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#mlawi_roll_end"
+        },
+        "up": {
+          "uv": [
+            4,
+            6,
+            12,
+            7.8
+          ],
+          "texture": "#mlawi"
+        },
+        "down": {
+          "uv": [
+            4,
+            8.2,
+            12,
+            10
+          ],
+          "texture": "#mlawi"
+        }
+      },
+      "rotation": {
+        "angle": 22.5,
+        "axis": "y",
+        "origin": [
+          8,
+          3.9,
+          8
+        ]
+      }
+    },
+    {
+      "from": [
+        4,
+        3,
+        8.2
+      ],
+      "to": [
+        12,
+        4.8,
+        10
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            4,
+            11.2,
+            12,
+            13
+          ],
+          "texture": "#mlawi"
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#mlawi_roll_end"
+        },
+        "south": {
+          "uv": [
+            4,
+            11.2,
+            12,
+            13
+          ],
+          "texture": "#mlawi"
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#mlawi_roll_end"
+        },
+        "up": {
+          "uv": [
+            4,
+            8.2,
+            12,
+            10
+          ],
+          "texture": "#mlawi"
+        },
+        "down": {
+          "uv": [
+            4,
+            6,
+            12,
+            7.8
+          ],
+          "texture": "#mlawi"
+        }
+      },
+      "rotation": {
+        "angle": 22.5,
+        "axis": "y",
+        "origin": [
+          8,
+          3.9,
+          8
+        ]
+      }
+    }
+  ]
+}
