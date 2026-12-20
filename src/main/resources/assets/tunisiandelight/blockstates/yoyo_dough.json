@@ -1,0 +1,25 @@
+{
+  "variants": {
+    "progress=0": {
+      "model": "tunisiandelight:block/yoyo_dough_stage0"
+    },
+    "progress=1": {
+      "model": "tunisiandelight:block/yoyo_dough_stage1"
+    },
+    "progress=2": {
+      "model": "tunisiandelight:block/yoyo_dough_stage2"
+    },
+    "progress=3": {
+      "model": "tunisiandelight:block/yoyo_dough_stage3"
+    },
+    "progress=4": {
+      "model": "tunisiandelight:block/yoyo_dough_cut1"
+    },
+    "progress=5": {
+      "model": "tunisiandelight:block/yoyo_dough_cut2"
+    },
+    "progress=6": {
+      "model": "tunisiandelight:block/yoyo_dough_cut3"
+    }
+  }
+}

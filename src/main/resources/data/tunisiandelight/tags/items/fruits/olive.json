@@ -1,0 +1,22 @@
+{
+  "replace": false,
+  "values": [
+    "tunisiandelight:olive",
+    {
+      "id": "#forge:fruits/olive",
+      "required": false
+    },
+    {
+      "id": "#forge:crops/olive",
+      "required": false
+    },
+    {
+      "id": "#c:fruits/olive",
+      "required": false
+    },
+    {
+      "id": "#c:crops/olive",
+      "required": false
+    }
+  ]
+}

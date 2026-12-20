@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "#forge:crops/mloukhia",
+    "#forge:crops/pepper",
+    "#forge:crops/chilipepper",
+    "#forge:crops/sorghum",
+    "#forge:crops/chickpea"
+  ]
+}

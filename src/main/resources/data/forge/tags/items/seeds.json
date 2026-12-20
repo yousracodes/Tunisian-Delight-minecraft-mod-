@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "#forge:seeds/mloukhia",
+    "#forge:seeds/pepper",
+    "#forge:seeds/sorghum",
+    "#forge:seeds/chickpea",
+    "#forge:seeds/zgougou"
+  ]
+}

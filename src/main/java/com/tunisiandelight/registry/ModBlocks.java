@@ -1,17 +1,30 @@
 package com.tunisiandelight.registry;
 
 import com.tunisiandelight.TunisianDelight;
+import com.tunisiandelight.block.ChickpeaCropBlock;
+import com.tunisiandelight.block.DryingRackBlock;
+import com.tunisiandelight.block.FruitingOliveLeavesBlock;
 import com.tunisiandelight.block.KanounBlock;
 import com.tunisiandelight.block.KeskesBlock;
+import com.tunisiandelight.block.MloukhiaCropBlock;
 import com.tunisiandelight.block.OiledSkilletBlock;
 import com.tunisiandelight.block.OliveOilBottleBlock;
+import com.tunisiandelight.block.PepperCropBlock;
 import com.tunisiandelight.block.PlatedFoodBlock;
+import com.tunisiandelight.block.SorghumCropBlock;
 import com.tunisiandelight.block.TabounaOvenBlock;
 import com.tunisiandelight.block.TunisianTajineBlock;
+import com.tunisiandelight.block.YoyoDoughBlock;
+import com.tunisiandelight.worldgen.OliveTreeGrower;
 import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.Blocks;
+import net.minecraft.world.level.block.LeavesBlock;
+import net.minecraft.world.level.block.RotatedPillarBlock;
+import net.minecraft.world.level.block.SaplingBlock;
 import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.material.MapColor;
+import net.minecraft.world.level.material.PushReaction;
 import net.minecraftforge.eventbus.api.IEventBus;
 import net.minecraftforge.registries.DeferredRegister;
 import net.minecraftforge.registries.ForgeRegistries;
@@ -71,6 +84,51 @@ public class ModBlocks {
                     .sound(SoundType.DECORATED_POT)
                     .noOcclusion()
                     .lightLevel(state -> state.getValue(KanounBlock.LIT) ? 12 : 0)));
+
+    public static final RegistryObject<Block> DRYING_RACK = BLOCKS.register("drying_rack",
+            () -> new DryingRackBlock(BlockBehaviour.Properties.of()
+                    .mapColor(MapColor.WOOD)
+                    .strength(1.0F)
+                    .sound(SoundType.WOOD)
+                    .noOcclusion()));
+
+    // Dough placed on a block: flatten 3x, then cut 4 Raw Yoyo with the Yoyo Cutter
+    public static final RegistryObject<Block> YOYO_DOUGH = BLOCKS.register("yoyo_dough",
+            () -> new YoyoDoughBlock(BlockBehaviour.Properties.of()
+                    .mapColor(MapColor.SAND)
+                    .strength(0.2F)
+                    .sound(SoundType.WOOL)
+                    .noOcclusion()
+                    .pushReaction(PushReaction.DESTROY)));
+
+    // Farmland Crops (4): Mloukhia, Pepper, Sorghum, Chickpea
+    public static final RegistryObject<Block> MLOUKHIA_CROP = BLOCKS.register("mloukhia_crop",
+            () -> new MloukhiaCropBlock(BlockBehaviour.Properties.copy(Blocks.WHEAT)));
+
+    public static final RegistryObject<Block> PEPPER_CROP = BLOCKS.register("pepper_crop",
+            () -> new PepperCropBlock(BlockBehaviour.Properties.copy(Blocks.WHEAT)));
+
+    public static final RegistryObject<Block> SORGHUM_CROP = BLOCKS.register("sorghum_crop",
+            () -> new SorghumCropBlock(BlockBehaviour.Properties.copy(Blocks.WHEAT)));
+
+    public static final RegistryObject<Block> CHICKPEA_CROP = BLOCKS.register("chickpea_crop",
+            () -> new ChickpeaCropBlock(BlockBehaviour.Properties.copy(Blocks.WHEAT)));
+
+    // Olive Tree
+    public static final RegistryObject<Block> OLIVE_LOG = BLOCKS.register("olive_log",
+            () -> new RotatedPillarBlock(BlockBehaviour.Properties.copy(Blocks.OAK_LOG)
+                    .mapColor(MapColor.STONE)));
+
+    public static final RegistryObject<Block> OLIVE_LEAVES = BLOCKS.register("olive_leaves",
+            () -> new LeavesBlock(BlockBehaviour.Properties.copy(Blocks.OAK_LEAVES)
+                    .mapColor(MapColor.PLANT)));
+
+    public static final RegistryObject<Block> FRUITING_OLIVE_LEAVES = BLOCKS.register("fruiting_olive_leaves",
+            () -> new FruitingOliveLeavesBlock(BlockBehaviour.Properties.copy(Blocks.OAK_LEAVES)
+                    .mapColor(MapColor.PLANT)));
+
+    public static final RegistryObject<Block> OLIVE_SAPLING = BLOCKS.register("olive_sapling",
+            () -> new SaplingBlock(new OliveTreeGrower(), BlockBehaviour.Properties.copy(Blocks.OAK_SAPLING)));
 
     public static void register(IEventBus eventBus) {
         BLOCKS.register(eventBus);

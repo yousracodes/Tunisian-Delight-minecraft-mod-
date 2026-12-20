@@ -1,0 +1,43 @@
+{
+  "parent": "minecraft:block/block",
+  "ambientocclusion": false,
+  "textures": {
+    "particle": "tunisiandelight:block/yoyo_dough",
+    "dough": "tunisiandelight:block/yoyo_dough"
+  },
+  "elements": [
+    {
+      "from": [
+        1,
+        0,
+        1
+      ],
+      "to": [
+        15,
+        2,
+        15
+      ],
+      "faces": {
+        "north": {
+          "texture": "#dough"
+        },
+        "south": {
+          "texture": "#dough"
+        },
+        "east": {
+          "texture": "#dough"
+        },
+        "west": {
+          "texture": "#dough"
+        },
+        "up": {
+          "texture": "#dough"
+        },
+        "down": {
+          "texture": "#dough",
+          "cullface": "down"
+        }
+      }
+    }
+  ]
+}

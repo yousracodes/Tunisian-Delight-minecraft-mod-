@@ -6,6 +6,8 @@ import com.tunisiandelight.block.PlatedFoodBlock;
 import com.tunisiandelight.blockentity.PlatedFoodBlockEntity;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
+import net.minecraft.network.chat.Component;
+import net.minecraft.ChatFormatting;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.sounds.SoundSource;
 import net.minecraft.world.InteractionResult;
@@ -14,9 +16,13 @@ import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.food.FoodProperties;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.Item;
+import net.minecraft.world.item.ItemNameBlockItem;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
+import net.minecraft.world.item.TooltipFlag;
 import net.minecraft.world.item.context.UseOnContext;
+import org.jetbrains.annotations.Nullable;
+import java.util.List;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.state.BlockState;
@@ -39,6 +45,9 @@ public class ModItems {
     public static final RegistryObject<Item> KANOUN = ITEMS.register("kanoun",
             () -> new BlockItem(ModBlocks.KANOUN.get(), new Item.Properties()));
 
+    public static final RegistryObject<Item> DRYING_RACK = ITEMS.register("drying_rack",
+            () -> new BlockItem(ModBlocks.DRYING_RACK.get(), new Item.Properties()));
+
     // Kitchen tools
     public static final RegistryObject<Item> WOODEN_SPOON = ITEMS.register("wooden_spoon",
             () -> new Item(new Item.Properties().stacksTo(1)));
@@ -46,10 +55,73 @@ public class ModItems {
     public static final RegistryObject<Item> BREAD_PADDLE = ITEMS.register("bread_paddle",
             () -> new Item(new Item.Properties().stacksTo(1)));
 
+    public static final RegistryObject<Item> YOYO_CUTTER = ITEMS.register("yoyo_cutter",
+            () -> new Item(new Item.Properties().stacksTo(1)) {
+                @Override
+                public void appendHoverText(ItemStack stack, @Nullable Level level, List<Component> tooltip, TooltipFlag flag) {
+                    tooltip.add(Component.translatable("tooltip.tunisiandelight.yoyo_cutter").withStyle(ChatFormatting.GRAY));
+                }
+            });
+
     // Ingredients & Raw intermediates
     public static final RegistryObject<Item> OLIVE_OIL = ITEMS.register("olive_oil",
             () -> new BlockItem(ModBlocks.OLIVE_OIL.get(),
                     new Item.Properties().stacksTo(16).craftRemainder(Items.GLASS_BOTTLE)));
+
+    // Crops, Seeds & Tree Produce
+    public static final RegistryObject<Item> MLOUKHIA_SEEDS = ITEMS.register("mloukhia_seeds",
+            () -> new ItemNameBlockItem(ModBlocks.MLOUKHIA_CROP.get(), new Item.Properties()));
+
+    public static final RegistryObject<Item> MLOUKHIA_LEAVES = ITEMS.register("mloukhia_leaves",
+            () -> new Item(new Item.Properties()));
+
+    public static final RegistryObject<Item> DRIED_MLOUKHIA_LEAVES = ITEMS.register("dried_mloukhia_leaves",
+            () -> new Item(new Item.Properties()));
+
+    // Ground on the Cutting Board for now (the Mehres will take over later)
+    public static final RegistryObject<Item> MLOUKHIA_POWDER = ITEMS.register("mloukhia_powder",
+            () -> new Item(new Item.Properties()));
+
+    public static final RegistryObject<Item> PEPPER_SEEDS = ITEMS.register("pepper_seeds",
+            () -> new ItemNameBlockItem(ModBlocks.PEPPER_CROP.get(), new Item.Properties()));
+
+    public static final RegistryObject<Item> PEPPER = ITEMS.register("pepper",
+            () -> new Item(new Item.Properties().food(new FoodProperties.Builder()
+                    .nutrition(2).saturationMod(0.3F).build())));
+
+    public static final RegistryObject<Item> SORGHUM_SEEDS = ITEMS.register("sorghum_seeds",
+            () -> new ItemNameBlockItem(ModBlocks.SORGHUM_CROP.get(), new Item.Properties()));
+
+    public static final RegistryObject<Item> SORGHUM = ITEMS.register("sorghum",
+            () -> new Item(new Item.Properties()));
+
+    public static final RegistryObject<Item> CHICKPEA = ITEMS.register("chickpea",
+            () -> new ItemNameBlockItem(ModBlocks.CHICKPEA_CROP.get(),
+                    new Item.Properties().food(new FoodProperties.Builder()
+                            .nutrition(1).saturationMod(0.2F).fast().build())));
+
+    public static final RegistryObject<Item> OLIVE = ITEMS.register("olive",
+            () -> new Item(new Item.Properties().food(new FoodProperties.Builder()
+                    .nutrition(2).saturationMod(0.3F).fast().build())));
+
+    public static final RegistryObject<Item> OLIVE_LOG = ITEMS.register("olive_log",
+            () -> new BlockItem(ModBlocks.OLIVE_LOG.get(), new Item.Properties()));
+
+    public static final RegistryObject<Item> OLIVE_LEAVES = ITEMS.register("olive_leaves",
+            () -> new BlockItem(ModBlocks.OLIVE_LEAVES.get(), new Item.Properties()));
+
+    public static final RegistryObject<Item> FRUITING_OLIVE_LEAVES = ITEMS.register("fruiting_olive_leaves",
+            () -> new BlockItem(ModBlocks.FRUITING_OLIVE_LEAVES.get(), new Item.Properties()));
+
+    public static final RegistryObject<Item> OLIVE_SAPLING = ITEMS.register("olive_sapling",
+            () -> new BlockItem(ModBlocks.OLIVE_SAPLING.get(), new Item.Properties()));
+
+    public static final RegistryObject<Item> ZGOUGOU_CONE = ITEMS.register("zgougou_cone",
+            () -> new Item(new Item.Properties()));
+
+    public static final RegistryObject<Item> ZGOUGOU_SEEDS = ITEMS.register("zgougou_seeds",
+            () -> new Item(new Item.Properties().food(new FoodProperties.Builder()
+                    .nutrition(1).saturationMod(0.2F).fast().build())));
 
     public static final RegistryObject<Item> RAW_COUSCOUS = ITEMS.register("raw_couscous",
             () -> new Item(new Item.Properties()));

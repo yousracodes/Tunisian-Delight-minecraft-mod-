@@ -1,0 +1,11 @@
+{
+  "type": "forge:add_features",
+  "biomes": [
+    "minecraft:plains",
+    "minecraft:savanna",
+    "minecraft:savanna_plateau",
+    "minecraft:sunflower_plains"
+  ],
+  "features": "tunisiandelight:olive_tree_placed",
+  "step": "vegetal_decoration"
+}

@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    "#forge:vegetables/pepper",
+    "#forge:vegetables/chickpea"
+  ]
+}

@@ -7,10 +7,36 @@
   "block.tunisiandelight.plated_food": "Plated Tunisian Dish",
   "block.tunisiandelight.oiled_skillet": "Oiled Skillet",
   "block.tunisiandelight.kanoun": "Kanoun",
+  "block.tunisiandelight.drying_rack": "Drying Rack",
+  "block.tunisiandelight.yoyo_dough": "Yoyo Dough",
   "container.tunisiandelight.kanoun": "Kanoun",
+
+  "block.tunisiandelight.mloukhia_crop": "Mloukhia Crop",
+  "block.tunisiandelight.pepper_crop": "Pepper Crop",
+  "block.tunisiandelight.sorghum_crop": "Sorghum Crop",
+  "block.tunisiandelight.chickpea_crop": "Chickpea Crop",
+  "block.tunisiandelight.olive_log": "Olive Log",
+  "block.tunisiandelight.olive_leaves": "Olive Leaves",
+  "block.tunisiandelight.fruiting_olive_leaves": "Fruiting Olive Leaves",
+  "block.tunisiandelight.olive_sapling": "Olive Sapling",
+
+  "item.tunisiandelight.mloukhia_seeds": "Mloukhia Seeds",
+  "item.tunisiandelight.mloukhia_leaves": "Mloukhia Leaves",
+  "item.tunisiandelight.dried_mloukhia_leaves": "Dried Mloukhia Leaves",
+  "item.tunisiandelight.mloukhia_powder": "Mloukhia Powder",
+  "item.tunisiandelight.pepper_seeds": "Pepper Seeds",
+  "item.tunisiandelight.pepper": "Baklouti Pepper",
+  "item.tunisiandelight.sorghum_seeds": "Sorghum Seeds",
+  "item.tunisiandelight.sorghum": "Sorghum",
+  "item.tunisiandelight.chickpea": "Chickpea",
+  "item.tunisiandelight.olive": "Olive",
+  "item.tunisiandelight.zgougou_cone": "Aleppo Pine Cone",
+  "item.tunisiandelight.zgougou_seeds": "Zgougou Seeds",
 
   "item.tunisiandelight.wooden_spoon": "Wooden Spoon",
   "item.tunisiandelight.bread_paddle": "Bread Paddle",
+  "item.tunisiandelight.yoyo_cutter": "Yoyo Cutter",
+  "tooltip.tunisiandelight.yoyo_cutter": "Place Wheat Dough on a block, flatten it 3 times, then cut out 4 Raw Yoyo",
   "block.tunisiandelight.olive_oil": "Olive Oil",
   "item.tunisiandelight.raw_couscous": "Raw Couscous",
   "item.tunisiandelight.malsouka": "Malsouka Dough Sheet",
@@ -33,5 +59,9 @@
 
   "message.tunisiandelight.tabouna_needs_fuel": "Add fuel (coal, charcoal, or wood) before lighting the Tabouna!",
   "message.tunisiandelight.kanoun_needs_coal": "Put coal or charcoal in the Kanoun before lighting it!",
-  "message.tunisiandelight.keskes_needs_steam": "Place the Keskes on a heat source and fill it with a Water Bucket to create steam!"
+  "message.tunisiandelight.keskes_needs_steam": "Place the Keskes on a heat source and fill it with a Water Bucket to create steam!",
+  "message.tunisiandelight.yoyo_dough_not_flat": "Flatten the dough first: right-click it with an empty hand (%s/%s)",
+  "message.tunisiandelight.yoyo_dough_needs_cutter": "The dough is flat! Use a Yoyo Cutter to cut out the Yoyo",
+  "message.tunisiandelight.drying_rack_needs_sun": "Leaves only dry in direct sunlight: move the rack under open sky",
+  "message.tunisiandelight.drying_rack_full": "The Drying Rack is full"
 }

@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "/~/",
+    "/ /",
+    "_ _"
+  ],
+  "key": {
+    "/": {
+      "item": "minecraft:stick"
+    },
+    "~": {
+      "item": "minecraft:string"
+    },
+    "_": {
+      "tag": "minecraft:wooden_slabs"
+    }
+  },
+  "result": {
+    "item": "tunisiandelight:drying_rack"
+  }
+}

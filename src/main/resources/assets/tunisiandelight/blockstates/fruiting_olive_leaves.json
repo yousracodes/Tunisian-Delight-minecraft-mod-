@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "age=0": {
+      "model": "tunisiandelight:block/olive_leaves"
+    },
+    "age=1": {
+      "model": "tunisiandelight:block/fruiting_olive_leaves_stage1"
+    },
+    "age=2": {
+      "model": "tunisiandelight:block/fruiting_olive_leaves_stage2"
+    }
+  }
+}

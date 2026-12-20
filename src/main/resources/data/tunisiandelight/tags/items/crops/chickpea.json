@@ -1,0 +1,18 @@
+{
+  "replace": false,
+  "values": [
+    "tunisiandelight:chickpea",
+    {
+      "id": "#forge:crops/chickpea",
+      "required": false
+    },
+    {
+      "id": "#forge:vegetables/chickpea",
+      "required": false
+    },
+    {
+      "id": "#c:crops/chickpea",
+      "required": false
+    }
+  ]
+}

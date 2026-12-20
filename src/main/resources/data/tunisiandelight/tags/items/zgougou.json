@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "tunisiandelight:zgougou_seeds",
+    {
+      "id": "#forge:nuts/zgougou",
+      "required": false
+    },
+    {
+      "id": "#forge:seeds/zgougou",
+      "required": false
+    }
+  ]
+}

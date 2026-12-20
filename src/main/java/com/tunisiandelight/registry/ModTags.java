@@ -13,4 +13,23 @@ public class ModTags {
     /** What can go in the kanoun's coal slot (coal and charcoal by default). */
     public static final TagKey<Item> KANOUN_FUEL = ItemTags.create(
             new ResourceLocation(TunisianDelight.MOD_ID, "kanoun_fuel"));
+
+    // Cross-mod compatible ingredient tags
+    public static final TagKey<Item> MLOUKHIA = ItemTags.create(
+            new ResourceLocation(TunisianDelight.MOD_ID, "crops/mloukhia"));
+
+    public static final TagKey<Item> PEPPER = ItemTags.create(
+            new ResourceLocation(TunisianDelight.MOD_ID, "crops/pepper"));
+
+    public static final TagKey<Item> SORGHUM = ItemTags.create(
+            new ResourceLocation(TunisianDelight.MOD_ID, "crops/sorghum"));
+
+    public static final TagKey<Item> CHICKPEA = ItemTags.create(
+            new ResourceLocation(TunisianDelight.MOD_ID, "crops/chickpea"));
+
+    public static final TagKey<Item> OLIVE = ItemTags.create(
+            new ResourceLocation(TunisianDelight.MOD_ID, "fruits/olive"));
+
+    public static final TagKey<Item> ZGOUGOU = ItemTags.create(
+            new ResourceLocation(TunisianDelight.MOD_ID, "zgougou"));
 }

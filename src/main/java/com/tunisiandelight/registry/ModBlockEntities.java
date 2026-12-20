@@ -1,6 +1,7 @@
 package com.tunisiandelight.registry;
 
 import com.tunisiandelight.TunisianDelight;
+import com.tunisiandelight.blockentity.DryingRackBlockEntity;
 import com.tunisiandelight.blockentity.KanounBlockEntity;
 import com.tunisiandelight.blockentity.KeskesBlockEntity;
 import com.tunisiandelight.blockentity.OiledSkilletBlockEntity;
@@ -35,6 +36,10 @@ public class ModBlockEntities {
     public static final RegistryObject<BlockEntityType<KanounBlockEntity>> KANOUN =
             BLOCK_ENTITIES.register("kanoun",
                     () -> BlockEntityType.Builder.of(KanounBlockEntity::new, ModBlocks.KANOUN.get()).build(null));
+
+    public static final RegistryObject<BlockEntityType<DryingRackBlockEntity>> DRYING_RACK =
+            BLOCK_ENTITIES.register("drying_rack",
+                    () -> BlockEntityType.Builder.of(DryingRackBlockEntity::new, ModBlocks.DRYING_RACK.get()).build(null));
 
     public static void register(IEventBus eventBus) {
         BLOCK_ENTITIES.register(eventBus);

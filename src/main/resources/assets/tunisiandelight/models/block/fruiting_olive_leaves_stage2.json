@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/leaves",
+  "render_type": "minecraft:cutout_mipped",
+  "textures": {
+    "all": "tunisiandelight:block/fruiting_olive_leaves_stage2"
+  }
+}

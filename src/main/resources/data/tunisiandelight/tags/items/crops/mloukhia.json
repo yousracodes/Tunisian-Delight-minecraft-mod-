@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "tunisiandelight:mloukhia_leaves",
+    {
+      "id": "#forge:crops/mloukhia",
+      "required": false
+    },
+    {
+      "id": "#c:crops/mloukhia",
+      "required": false
+    }
+  ]
+}

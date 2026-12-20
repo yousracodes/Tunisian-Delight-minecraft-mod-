@@ -1,0 +1,18 @@
+{
+  "replace": false,
+  "values": [
+    "tunisiandelight:sorghum",
+    {
+      "id": "#forge:crops/sorghum",
+      "required": false
+    },
+    {
+      "id": "#forge:grain/sorghum",
+      "required": false
+    },
+    {
+      "id": "#c:crops/sorghum",
+      "required": false
+    }
+  ]
+}
