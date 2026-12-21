@@ -12,6 +12,7 @@ import com.tunisiandelight.block.OiledSkilletBlock;
 import com.tunisiandelight.block.OliveOilBottleBlock;
 import com.tunisiandelight.block.PepperCropBlock;
 import com.tunisiandelight.block.PlatedFoodBlock;
+import com.tunisiandelight.block.SemolinaSieveBlock;
 import com.tunisiandelight.block.SorghumCropBlock;
 import com.tunisiandelight.block.TabounaOvenBlock;
 import com.tunisiandelight.block.TunisianTajineBlock;
@@ -98,6 +99,13 @@ public class ModBlocks {
                     .mapColor(MapColor.GOLD)
                     .strength(1.5F, 6.0F)
                     .sound(SoundType.LANTERN)
+                    .noOcclusion()));
+
+    public static final RegistryObject<Block> SEMOLINA_SIEVE = BLOCKS.register("semolina_sieve",
+            () -> new SemolinaSieveBlock(BlockBehaviour.Properties.of()
+                    .mapColor(MapColor.WOOD)
+                    .strength(0.8F)
+                    .sound(SoundType.WOOD)
                     .noOcclusion()));
 
     // Dough placed on a block: flatten 3x, then cut 4 Raw Yoyo with the Yoyo Cutter

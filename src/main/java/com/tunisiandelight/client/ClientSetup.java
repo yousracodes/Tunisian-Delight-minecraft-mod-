@@ -10,6 +10,7 @@ import com.tunisiandelight.registry.ModMenuTypes;
 import net.minecraft.client.gui.screens.MenuScreens;
 import net.minecraftforge.fml.event.lifecycle.FMLClientSetupEvent;
 import com.tunisiandelight.client.renderer.OiledSkilletRenderer;
+import com.tunisiandelight.client.renderer.SemolinaSieveRenderer;
 import com.tunisiandelight.client.renderer.TabounaOvenRenderer;
 import com.tunisiandelight.registry.ModBlockEntities;
 import net.minecraftforge.api.distmarker.Dist;
@@ -29,6 +30,7 @@ public class ClientSetup {
         event.registerBlockEntityRenderer(ModBlockEntities.KANOUN.get(), KanounRenderer::new);
         event.registerBlockEntityRenderer(ModBlockEntities.DRYING_RACK.get(), DryingRackRenderer::new);
         event.registerBlockEntityRenderer(ModBlockEntities.MORTAR.get(), MortarRenderer::new);
+        event.registerBlockEntityRenderer(ModBlockEntities.SEMOLINA_SIEVE.get(), SemolinaSieveRenderer::new);
     }
 
     @SubscribeEvent
@@ -40,5 +42,11 @@ public class ClientSetup {
     public static void registerAdditionalModels(ModelEvent.RegisterAdditional event) {
         event.register(KeskesRenderer.LID_MODEL);
         event.register(MortarRenderer.PESTLE_MODEL);
+        event.register(SemolinaSieveRenderer.SIEVE_COARSE_MODEL);
+        event.register(SemolinaSieveRenderer.SIEVE_FINE_MODEL);
+        event.register(SemolinaSieveRenderer.GRAIN_POWDER_MODEL);
+        event.register(SemolinaSieveRenderer.GRAIN_WET_MODEL);
+        event.register(SemolinaSieveRenderer.GRAIN_PELLETS_MODEL);
+        event.register(SemolinaSieveRenderer.GRAIN_FLOUR_MODEL);
     }
 }

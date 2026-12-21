@@ -7,6 +7,7 @@ import com.tunisiandelight.blockentity.KeskesBlockEntity;
 import com.tunisiandelight.blockentity.MortarBlockEntity;
 import com.tunisiandelight.blockentity.OiledSkilletBlockEntity;
 import com.tunisiandelight.blockentity.PlatedFoodBlockEntity;
+import com.tunisiandelight.blockentity.SemolinaSieveBlockEntity;
 import com.tunisiandelight.blockentity.TabounaOvenBlockEntity;
 import net.minecraft.world.level.block.entity.BlockEntityType;
 import net.minecraftforge.eventbus.api.IEventBus;
@@ -45,6 +46,10 @@ public class ModBlockEntities {
     public static final RegistryObject<BlockEntityType<MortarBlockEntity>> MORTAR =
             BLOCK_ENTITIES.register("harissa_mortar",
                     () -> BlockEntityType.Builder.of(MortarBlockEntity::new, ModBlocks.HARISSA_MORTAR.get()).build(null));
+
+    public static final RegistryObject<BlockEntityType<SemolinaSieveBlockEntity>> SEMOLINA_SIEVE =
+            BLOCK_ENTITIES.register("semolina_sieve",
+                    () -> BlockEntityType.Builder.of(SemolinaSieveBlockEntity::new, ModBlocks.SEMOLINA_SIEVE.get()).build(null));
 
     public static void register(IEventBus eventBus) {
         BLOCK_ENTITIES.register(eventBus);

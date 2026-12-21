@@ -9,6 +9,7 @@
   "block.tunisiandelight.kanoun": "Kanoun",
   "block.tunisiandelight.drying_rack": "Drying Rack",
   "block.tunisiandelight.harissa_mortar": "Mehres",
+  "block.tunisiandelight.semolina_sieve": "Ghorbel (Semolina Sieve)",
   "block.tunisiandelight.yoyo_dough": "Yoyo Dough",
   "container.tunisiandelight.kanoun": "Kanoun",
 
@@ -40,7 +41,11 @@
   "item.tunisiandelight.yoyo_cutter": "Yoyo Cutter",
   "tooltip.tunisiandelight.yoyo_cutter": "Place Wheat Dough on a block, flatten it 3 times, then cut out 4 Raw Yoyo",
   "block.tunisiandelight.olive_oil": "Olive Oil",
+  "item.tunisiandelight.semolina": "Semolina",
+  "item.tunisiandelight.fine_flour": "Fine Flour",
   "item.tunisiandelight.raw_couscous": "Raw Couscous",
+  "item.tunisiandelight.raw_nwasser": "Raw Nwasser",
+  "item.tunisiandelight.raw_mhammes": "Raw Mhammes",
   "item.tunisiandelight.malsouka": "Malsouka Dough Sheet",
   "item.tunisiandelight.raw_makroudh": "Raw Makroudh",
   "item.tunisiandelight.raw_yoyo": "Raw Yoyo",
@@ -68,5 +73,12 @@
   "message.tunisiandelight.drying_rack_full": "The Drying Rack is full",
   "message.tunisiandelight.mortar_empty": "Put something to grind in the Mehres first",
   "message.tunisiandelight.mortar_no_recipe": "These ingredients don't grind into anything: sneak + right-click to take them out",
-  "message.tunisiandelight.mortar_take_output": "Take the ground result out first (right-click with an empty hand)"
+  "message.tunisiandelight.mortar_take_output": "Take the ground result out first (right-click with an empty hand)",
+  "message.tunisiandelight.sieve_empty": "Add wheat, semolina, or dough to sift (Sneak + Right-click to toggle Fine/Coarse mesh)",
+  "message.tunisiandelight.sieve_take_output": "Collect the sifted result first (right-click with an empty hand)",
+  "message.tunisiandelight.sieve_water_full": "The Ghorbel already has plenty of water",
+  "message.tunisiandelight.sieve_needs_water": "Add water to roll semolina into couscous, or switch to Fine Mesh for flour",
+  "message.tunisiandelight.sieve_needs_two_semolina": "Add one more semolina (2 semolina + water makes 2 raw couscous)",
+  "message.tunisiandelight.sieve_mesh_fine": "Switched to Fine Mesh (fine flour & Nwasser)",
+  "message.tunisiandelight.sieve_mesh_coarse": "Switched to Coarse Mesh (semolina & Mhammes)"
 }

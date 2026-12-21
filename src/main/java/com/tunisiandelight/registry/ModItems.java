@@ -51,6 +51,9 @@ public class ModItems {
     public static final RegistryObject<Item> DRYING_RACK = ITEMS.register("drying_rack",
             () -> new BlockItem(ModBlocks.DRYING_RACK.get(), new Item.Properties()));
 
+    public static final RegistryObject<Item> SEMOLINA_SIEVE = ITEMS.register("semolina_sieve",
+            () -> new BlockItem(ModBlocks.SEMOLINA_SIEVE.get(), new Item.Properties()));
+
     // Kitchen tools
     public static final RegistryObject<Item> WOODEN_SPOON = ITEMS.register("wooden_spoon",
             () -> new Item(new Item.Properties().stacksTo(1)));
@@ -130,7 +133,19 @@ public class ModItems {
             () -> new Item(new Item.Properties().food(new FoodProperties.Builder()
                     .nutrition(1).saturationMod(0.2F).fast().build())));
 
+    public static final RegistryObject<Item> SEMOLINA = ITEMS.register("semolina",
+            () -> new Item(new Item.Properties()));
+
+    public static final RegistryObject<Item> FINE_FLOUR = ITEMS.register("fine_flour",
+            () -> new Item(new Item.Properties()));
+
     public static final RegistryObject<Item> RAW_COUSCOUS = ITEMS.register("raw_couscous",
+            () -> new Item(new Item.Properties()));
+
+    public static final RegistryObject<Item> RAW_NWASSER = ITEMS.register("raw_nwasser",
+            () -> new Item(new Item.Properties()));
+
+    public static final RegistryObject<Item> RAW_MHAMMES = ITEMS.register("raw_mhammes",
             () -> new Item(new Item.Properties()));
 
     public static final RegistryObject<Item> MALSOUKA = ITEMS.register("malsouka",

@@ -1,0 +1,6 @@
+{
+  "parent": "tunisiandelight:block/semolina_sieve_coarse",
+  "textures": {
+    "mesh": "tunisiandelight:block/sieve_mesh_fine"
+  }
+}

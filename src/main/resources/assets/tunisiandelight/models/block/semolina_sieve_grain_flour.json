@@ -1,0 +1,6 @@
+{
+  "parent": "tunisiandelight:block/semolina_sieve_grain_powder",
+  "textures": {
+    "grain": "tunisiandelight:block/sieve_grain_flour"
+  }
+}
