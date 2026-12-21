@@ -7,6 +7,7 @@ import com.tunisiandelight.block.FruitingOliveLeavesBlock;
 import com.tunisiandelight.block.KanounBlock;
 import com.tunisiandelight.block.KeskesBlock;
 import com.tunisiandelight.block.MloukhiaCropBlock;
+import com.tunisiandelight.block.MortarBlock;
 import com.tunisiandelight.block.OiledSkilletBlock;
 import com.tunisiandelight.block.OliveOilBottleBlock;
 import com.tunisiandelight.block.PepperCropBlock;
@@ -90,6 +91,13 @@ public class ModBlocks {
                     .mapColor(MapColor.WOOD)
                     .strength(1.0F)
                     .sound(SoundType.WOOD)
+                    .noOcclusion()));
+
+    public static final RegistryObject<Block> HARISSA_MORTAR = BLOCKS.register("harissa_mortar",
+            () -> new MortarBlock(BlockBehaviour.Properties.of()
+                    .mapColor(MapColor.GOLD)
+                    .strength(1.5F, 6.0F)
+                    .sound(SoundType.LANTERN)
                     .noOcclusion()));
 
     // Dough placed on a block: flatten 3x, then cut 4 Raw Yoyo with the Yoyo Cutter

@@ -4,6 +4,7 @@ import com.tunisiandelight.TunisianDelight;
 import com.tunisiandelight.blockentity.DryingRackBlockEntity;
 import com.tunisiandelight.blockentity.KanounBlockEntity;
 import com.tunisiandelight.blockentity.KeskesBlockEntity;
+import com.tunisiandelight.blockentity.MortarBlockEntity;
 import com.tunisiandelight.blockentity.OiledSkilletBlockEntity;
 import com.tunisiandelight.blockentity.PlatedFoodBlockEntity;
 import com.tunisiandelight.blockentity.TabounaOvenBlockEntity;
@@ -40,6 +41,10 @@ public class ModBlockEntities {
     public static final RegistryObject<BlockEntityType<DryingRackBlockEntity>> DRYING_RACK =
             BLOCK_ENTITIES.register("drying_rack",
                     () -> BlockEntityType.Builder.of(DryingRackBlockEntity::new, ModBlocks.DRYING_RACK.get()).build(null));
+
+    public static final RegistryObject<BlockEntityType<MortarBlockEntity>> MORTAR =
+            BLOCK_ENTITIES.register("harissa_mortar",
+                    () -> BlockEntityType.Builder.of(MortarBlockEntity::new, ModBlocks.HARISSA_MORTAR.get()).build(null));
 
     public static void register(IEventBus eventBus) {
         BLOCK_ENTITIES.register(eventBus);

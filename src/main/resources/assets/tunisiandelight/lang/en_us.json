@@ -8,6 +8,7 @@
   "block.tunisiandelight.oiled_skillet": "Oiled Skillet",
   "block.tunisiandelight.kanoun": "Kanoun",
   "block.tunisiandelight.drying_rack": "Drying Rack",
+  "block.tunisiandelight.harissa_mortar": "Mehres",
   "block.tunisiandelight.yoyo_dough": "Yoyo Dough",
   "container.tunisiandelight.kanoun": "Kanoun",
 
@@ -25,7 +26,8 @@
   "item.tunisiandelight.dried_mloukhia_leaves": "Dried Mloukhia Leaves",
   "item.tunisiandelight.mloukhia_powder": "Mloukhia Powder",
   "item.tunisiandelight.pepper_seeds": "Pepper Seeds",
-  "item.tunisiandelight.pepper": "Baklouti Pepper",
+  "item.tunisiandelight.green_pepper": "Green Pepper",
+  "item.tunisiandelight.red_pepper": "Red Pepper",
   "item.tunisiandelight.sorghum_seeds": "Sorghum Seeds",
   "item.tunisiandelight.sorghum": "Sorghum",
   "item.tunisiandelight.chickpea": "Chickpea",
@@ -63,5 +65,8 @@
   "message.tunisiandelight.yoyo_dough_not_flat": "Flatten the dough first: right-click it with an empty hand (%s/%s)",
   "message.tunisiandelight.yoyo_dough_needs_cutter": "The dough is flat! Use a Yoyo Cutter to cut out the Yoyo",
   "message.tunisiandelight.drying_rack_needs_sun": "Leaves only dry in direct sunlight: move the rack under open sky",
-  "message.tunisiandelight.drying_rack_full": "The Drying Rack is full"
+  "message.tunisiandelight.drying_rack_full": "The Drying Rack is full",
+  "message.tunisiandelight.mortar_empty": "Put something to grind in the Mehres first",
+  "message.tunisiandelight.mortar_no_recipe": "These ingredients don't grind into anything: sneak + right-click to take them out",
+  "message.tunisiandelight.mortar_take_output": "Take the ground result out first (right-click with an empty hand)"
 }

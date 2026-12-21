@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "tunisiandelight:block/harissa_mortar"
+    },
+    "facing=east": {
+      "model": "tunisiandelight:block/harissa_mortar",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "tunisiandelight:block/harissa_mortar",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "tunisiandelight:block/harissa_mortar",
+      "y": 270
+    }
+  }
+}

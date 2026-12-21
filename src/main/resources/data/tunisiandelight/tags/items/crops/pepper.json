@@ -1,7 +1,8 @@
 {
   "replace": false,
   "values": [
-    "tunisiandelight:pepper",
+    "tunisiandelight:green_pepper",
+    "tunisiandelight:red_pepper",
     {
       "id": "#forge:crops/pepper",
       "required": false

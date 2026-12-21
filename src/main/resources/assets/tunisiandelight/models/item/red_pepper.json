@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "tunisiandelight:item/pepper"
+    "layer0": "tunisiandelight:item/red_pepper"
   }
 }

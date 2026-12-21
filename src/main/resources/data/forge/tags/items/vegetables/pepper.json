@@ -1,6 +1,7 @@
 {
   "replace": false,
   "values": [
-    "tunisiandelight:pepper"
+    "tunisiandelight:green_pepper",
+    "tunisiandelight:red_pepper"
   ]
 }

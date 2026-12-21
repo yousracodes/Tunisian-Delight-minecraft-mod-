@@ -30,7 +30,10 @@ public class CropEvents {
 
             // Apprentice farmer buys harvested crops for emeralds
             event.getTrades().get(2).add((trader, rand) -> new MerchantOffer(
-                    new ItemStack(ModItems.PEPPER.get(), 18),
+                    new ItemStack(ModItems.GREEN_PEPPER.get(), 18),
+                    new ItemStack(Items.EMERALD, 1), 16, 5, 0.05F));
+            event.getTrades().get(2).add((trader, rand) -> new MerchantOffer(
+                    new ItemStack(ModItems.RED_PEPPER.get(), 16),
                     new ItemStack(Items.EMERALD, 1), 16, 5, 0.05F));
             event.getTrades().get(2).add((trader, rand) -> new MerchantOffer(
                     new ItemStack(ModItems.CHICKPEA.get(), 20),

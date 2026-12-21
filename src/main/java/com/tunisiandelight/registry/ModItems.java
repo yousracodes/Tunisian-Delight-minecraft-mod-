@@ -45,6 +45,9 @@ public class ModItems {
     public static final RegistryObject<Item> KANOUN = ITEMS.register("kanoun",
             () -> new BlockItem(ModBlocks.KANOUN.get(), new Item.Properties()));
 
+    public static final RegistryObject<Item> HARISSA_MORTAR = ITEMS.register("harissa_mortar",
+            () -> new BlockItem(ModBlocks.HARISSA_MORTAR.get(), new Item.Properties()));
+
     public static final RegistryObject<Item> DRYING_RACK = ITEMS.register("drying_rack",
             () -> new BlockItem(ModBlocks.DRYING_RACK.get(), new Item.Properties()));
 
@@ -85,9 +88,13 @@ public class ModItems {
     public static final RegistryObject<Item> PEPPER_SEEDS = ITEMS.register("pepper_seeds",
             () -> new ItemNameBlockItem(ModBlocks.PEPPER_CROP.get(), new Item.Properties()));
 
-    public static final RegistryObject<Item> PEPPER = ITEMS.register("pepper",
+    public static final RegistryObject<Item> GREEN_PEPPER = ITEMS.register("green_pepper",
             () -> new Item(new Item.Properties().food(new FoodProperties.Builder()
                     .nutrition(2).saturationMod(0.3F).build())));
+
+    public static final RegistryObject<Item> RED_PEPPER = ITEMS.register("red_pepper",
+            () -> new Item(new Item.Properties().food(new FoodProperties.Builder()
+                    .nutrition(2).saturationMod(0.35F).build())));
 
     public static final RegistryObject<Item> SORGHUM_SEEDS = ITEMS.register("sorghum_seeds",
             () -> new ItemNameBlockItem(ModBlocks.SORGHUM_CROP.get(), new Item.Properties()));

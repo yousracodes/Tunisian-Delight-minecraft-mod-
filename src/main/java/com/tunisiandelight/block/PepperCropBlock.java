@@ -7,6 +7,7 @@ import net.minecraft.sounds.SoundSource;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.InteractionResult;
 import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.BlockGetter;
 import net.minecraft.world.level.ItemLike;
@@ -18,8 +19,15 @@ import net.minecraft.world.phys.BlockHitResult;
 import net.minecraft.world.phys.shapes.CollisionContext;
 import net.minecraft.world.phys.shapes.VoxelShape;
 
+/**
+ * Tunisian pepper bush:
+ * - Ages 5-6 bear ripe Green Peppers (for Slata Mechouia, Kafteji, frying).
+ * - Age 7 ripens into Red Peppers (for Harissa).
+ * Right-clicking at either ripe stage harvests 1-3 peppers and resets to age 4 (flowering).
+ */
 public class PepperCropBlock extends CropBlock {
     private static final int REGROW_AGE = 4;
+    private static final int GREEN_HARVEST_MIN_AGE = 5;
 
     private static final VoxelShape[] SHAPE_BY_AGE = new VoxelShape[]{
             Block.box(0.0D, 0.0D, 0.0D, 16.0D, 3.0D, 16.0D),
@@ -49,10 +57,14 @@ public class PepperCropBlock extends CropBlock {
     @Override
     public InteractionResult use(BlockState state, Level level, BlockPos pos, Player player,
                                  InteractionHand hand, BlockHitResult hit) {
-        if (this.isMaxAge(state)) {
+        int age = this.getAge(state);
+        if (age >= GREEN_HARVEST_MIN_AGE) {
             if (!level.isClientSide) {
+                Item harvested = this.isMaxAge(state)
+                        ? ModItems.RED_PEPPER.get()
+                        : ModItems.GREEN_PEPPER.get();
                 int count = 1 + level.random.nextInt(3);
-                popResource(level, pos, new ItemStack(ModItems.PEPPER.get(), count));
+                popResource(level, pos, new ItemStack(harvested, count));
                 level.playSound(null, pos, SoundEvents.SWEET_BERRY_BUSH_PICK_BERRIES,
                         SoundSource.BLOCKS, 1.0F, 0.8F + level.random.nextFloat() * 0.4F);
                 level.setBlock(pos, this.getStateForAge(REGROW_AGE), Block.UPDATE_CLIENTS);

@@ -3,6 +3,8 @@
   "values": [
     "#forge:crops/mloukhia",
     "#forge:crops/pepper",
+    "#forge:crops/green_pepper",
+    "#forge:crops/red_pepper",
     "#forge:crops/chilipepper",
     "#forge:crops/sorghum",
     "#forge:crops/chickpea"

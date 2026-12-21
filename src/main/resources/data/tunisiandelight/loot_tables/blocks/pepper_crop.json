@@ -14,7 +14,7 @@
           "children": [
             {
               "type": "minecraft:item",
-              "name": "tunisiandelight:pepper",
+              "name": "tunisiandelight:red_pepper",
               "conditions": [
                 {
                   "condition": "minecraft:block_state_property",
@@ -22,6 +22,50 @@
                   "properties": {
                     "age": "7"
                   }
+                }
+              ],
+              "functions": [
+                {
+                  "function": "minecraft:set_count",
+                  "count": {
+                    "min": 1,
+                    "max": 3,
+                    "type": "minecraft:uniform"
+                  }
+                },
+                {
+                  "function": "minecraft:apply_bonus",
+                  "enchantment": "minecraft:fortune",
+                  "formula": "minecraft:binomial_with_bonus_count",
+                  "parameters": {
+                    "extra": 2,
+                    "probability": 0.5714286
+                  }
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "tunisiandelight:green_pepper",
+              "conditions": [
+                {
+                  "condition": "minecraft:alternative",
+                  "terms": [
+                    {
+                      "condition": "minecraft:block_state_property",
+                      "block": "tunisiandelight:pepper_crop",
+                      "properties": {
+                        "age": "5"
+                      }
+                    },
+                    {
+                      "condition": "minecraft:block_state_property",
+                      "block": "tunisiandelight:pepper_crop",
+                      "properties": {
+                        "age": "6"
+                      }
+                    }
+                  ]
                 }
               ],
               "functions": [
@@ -56,11 +100,35 @@
       "rolls": 1.0,
       "conditions": [
         {
-          "condition": "minecraft:block_state_property",
-          "block": "tunisiandelight:pepper_crop",
-          "properties": {
-            "age": "7"
-          }
+          "condition": "minecraft:alternative",
+          "terms": [
+            {
+              "condition": "minecraft:block_state_property",
+              "block": "tunisiandelight:pepper_crop",
+              "properties": {
+                "age": "7"
+              }
+            },
+            {
+              "condition": "minecraft:alternative",
+              "terms": [
+                {
+                  "condition": "minecraft:block_state_property",
+                  "block": "tunisiandelight:pepper_crop",
+                  "properties": {
+                    "age": "5"
+                  }
+                },
+                {
+                  "condition": "minecraft:block_state_property",
+                  "block": "tunisiandelight:pepper_crop",
+                  "properties": {
+                    "age": "6"
+                  }
+                }
+              ]
+            }
+          ]
         }
       ],
       "entries": [

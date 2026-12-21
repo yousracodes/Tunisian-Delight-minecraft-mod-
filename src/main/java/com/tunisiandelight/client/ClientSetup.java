@@ -3,6 +3,7 @@ package com.tunisiandelight.client;
 import com.tunisiandelight.TunisianDelight;
 import com.tunisiandelight.client.renderer.DryingRackRenderer;
 import com.tunisiandelight.client.renderer.KanounRenderer;
+import com.tunisiandelight.client.renderer.MortarRenderer;
 import com.tunisiandelight.client.renderer.KeskesRenderer;
 import com.tunisiandelight.client.screen.KanounScreen;
 import com.tunisiandelight.registry.ModMenuTypes;
@@ -27,6 +28,7 @@ public class ClientSetup {
         event.registerBlockEntityRenderer(ModBlockEntities.OILED_SKILLET.get(), OiledSkilletRenderer::new);
         event.registerBlockEntityRenderer(ModBlockEntities.KANOUN.get(), KanounRenderer::new);
         event.registerBlockEntityRenderer(ModBlockEntities.DRYING_RACK.get(), DryingRackRenderer::new);
+        event.registerBlockEntityRenderer(ModBlockEntities.MORTAR.get(), MortarRenderer::new);
     }
 
     @SubscribeEvent
@@ -37,5 +39,6 @@ public class ClientSetup {
     @SubscribeEvent
     public static void registerAdditionalModels(ModelEvent.RegisterAdditional event) {
         event.register(KeskesRenderer.LID_MODEL);
+        event.register(MortarRenderer.PESTLE_MODEL);
     }
 }

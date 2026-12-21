@@ -21,6 +21,12 @@ public class ModTags {
     public static final TagKey<Item> PEPPER = ItemTags.create(
             new ResourceLocation(TunisianDelight.MOD_ID, "crops/pepper"));
 
+    public static final TagKey<Item> GREEN_PEPPER = ItemTags.create(
+            new ResourceLocation(TunisianDelight.MOD_ID, "crops/green_pepper"));
+
+    public static final TagKey<Item> RED_PEPPER = ItemTags.create(
+            new ResourceLocation(TunisianDelight.MOD_ID, "crops/red_pepper"));
+
     public static final TagKey<Item> SORGHUM = ItemTags.create(
             new ResourceLocation(TunisianDelight.MOD_ID, "crops/sorghum"));
 

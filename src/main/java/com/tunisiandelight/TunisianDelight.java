@@ -40,7 +40,8 @@ public class TunisianDelight {
             ComposterBlock.COMPOSTABLES.put(ModItems.MLOUKHIA_SEEDS.get(), 0.3F);
             ComposterBlock.COMPOSTABLES.put(ModItems.MLOUKHIA_LEAVES.get(), 0.65F);
             ComposterBlock.COMPOSTABLES.put(ModItems.PEPPER_SEEDS.get(), 0.3F);
-            ComposterBlock.COMPOSTABLES.put(ModItems.PEPPER.get(), 0.65F);
+            ComposterBlock.COMPOSTABLES.put(ModItems.GREEN_PEPPER.get(), 0.65F);
+            ComposterBlock.COMPOSTABLES.put(ModItems.RED_PEPPER.get(), 0.65F);
             ComposterBlock.COMPOSTABLES.put(ModItems.SORGHUM_SEEDS.get(), 0.3F);
             ComposterBlock.COMPOSTABLES.put(ModItems.SORGHUM.get(), 0.65F);
             ComposterBlock.COMPOSTABLES.put(ModItems.CHICKPEA.get(), 0.5F);

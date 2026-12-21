@@ -1,0 +1,22 @@
+{
+  "replace": false,
+  "values": [
+    "tunisiandelight:red_pepper",
+    {
+      "id": "#forge:crops/red_pepper",
+      "required": false
+    },
+    {
+      "id": "#forge:crops/chilipepper",
+      "required": false
+    },
+    {
+      "id": "#c:crops/red_pepper",
+      "required": false
+    },
+    {
+      "id": "#c:crops/chilipepper",
+      "required": false
+    }
+  ]
+}
