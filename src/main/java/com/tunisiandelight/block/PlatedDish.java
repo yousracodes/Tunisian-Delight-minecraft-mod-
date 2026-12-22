@@ -9,7 +9,8 @@ import java.util.Optional;
 
 /**
  * Which dish sits on a placed plate. Each value has its own food model
- * (models/block/plated/&lt;name&gt;.json) drawn on top of the shared plate.
+ * (models/block/plated/&lt;name&gt;.json) drawn on top of the shared plate,
+ * except bowl dishes, whose model is the whole bowl.
  */
 public enum PlatedDish implements StringRepresentable {
     KHOBZ_TABOUNA("khobz_tabouna", ModItems.KHOBZ_TABOUNA),
@@ -23,15 +24,30 @@ public enum PlatedDish implements StringRepresentable {
     MLOUKHIA("mloukhia", ModItems.MLOUKHIA),
     OMMEK_HOURIA("ommek_houria", ModItems.OMMEK_HOURIA),
     SLATA_MECHOUIA("slata_mechouia", ModItems.SLATA_MECHOUIA),
+    LABLEBI("lablebi", ModItems.LABLEBI, true),
     MAKROUDH("makroudh", ModItems.MAKROUDH),
     YOYO("yoyo", ModItems.YOYO);
 
     private final String name;
     private final RegistryObject<Item> item;
+    private final boolean servedInBowl;
 
     PlatedDish(String name, RegistryObject<Item> item) {
+        this(name, item, false);
+    }
+
+    PlatedDish(String name, RegistryObject<Item> item, boolean servedInBowl) {
         this.name = name;
         this.item = item;
+        this.servedInBowl = servedInBowl;
+    }
+
+    /**
+     * True when the dish model is its own free-standing bowl, so the shared
+     * plate tray is not drawn under it (see blockstates/plated_food.json).
+     */
+    public boolean isServedInBowl() {
+        return servedInBowl;
     }
 
     public static Optional<PlatedDish> fromItem(Item item) {

@@ -46,6 +46,7 @@ public class TunisianDelight {
             ComposterBlock.COMPOSTABLES.put(ModItems.SORGHUM.get(), 0.65F);
             ComposterBlock.COMPOSTABLES.put(ModItems.CHICKPEA.get(), 0.5F);
             ComposterBlock.COMPOSTABLES.put(ModItems.OLIVE.get(), 0.65F);
+            ComposterBlock.COMPOSTABLES.put(ModItems.OLIVE_POMACE.get(), 0.65F);
             ComposterBlock.COMPOSTABLES.put(ModItems.OLIVE_LEAVES.get(), 0.3F);
             ComposterBlock.COMPOSTABLES.put(ModItems.FRUITING_OLIVE_LEAVES.get(), 0.3F);
             ComposterBlock.COMPOSTABLES.put(ModItems.OLIVE_SAPLING.get(), 0.3F);

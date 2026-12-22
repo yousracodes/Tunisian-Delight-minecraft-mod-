@@ -34,6 +34,8 @@ public class PlatedFoodBlock extends BaseEntityBlock {
     public static final EnumProperty<PlatedDish> DISH = EnumProperty.create("dish", PlatedDish.class);
     // Plate (Display Delight tray) is 14x2x14; food is drawn on top of it
     private static final VoxelShape SHAPE = Block.box(1.0D, 0.0D, 1.0D, 15.0D, 6.0D, 15.0D);
+    // Free-standing clay bowl (e.g. lablebi): 10x7x10, no tray
+    private static final VoxelShape BOWL_SHAPE = Block.box(3.0D, 0.0D, 3.0D, 13.0D, 7.0D, 13.0D);
 
     public PlatedFoodBlock(Properties properties) {
         super(properties);
@@ -53,7 +55,7 @@ public class PlatedFoodBlock extends BaseEntityBlock {
 
     @Override
     public VoxelShape getShape(BlockState state, BlockGetter level, BlockPos pos, CollisionContext context) {
-        return SHAPE;
+        return state.getValue(DISH).isServedInBowl() ? BOWL_SHAPE : SHAPE;
     }
 
     @Override

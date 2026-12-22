@@ -11,6 +11,7 @@ import com.tunisiandelight.block.MortarBlock;
 import com.tunisiandelight.block.OiledSkilletBlock;
 import com.tunisiandelight.block.OliveOilBottleBlock;
 import com.tunisiandelight.block.PepperCropBlock;
+import com.tunisiandelight.block.OlivePressBlock;
 import com.tunisiandelight.block.PlatedFoodBlock;
 import com.tunisiandelight.block.SemolinaSieveBlock;
 import com.tunisiandelight.block.SorghumCropBlock;
@@ -99,6 +100,13 @@ public class ModBlocks {
                     .mapColor(MapColor.GOLD)
                     .strength(1.5F, 6.0F)
                     .sound(SoundType.LANTERN)
+                    .noOcclusion()));
+
+    public static final RegistryObject<Block> OLIVE_PRESS = BLOCKS.register("olive_press",
+            () -> new OlivePressBlock(BlockBehaviour.Properties.of()
+                    .mapColor(MapColor.STONE)
+                    .strength(2.0F, 6.0F)
+                    .sound(SoundType.WOOD)
                     .noOcclusion()));
 
     public static final RegistryObject<Block> SEMOLINA_SIEVE = BLOCKS.register("semolina_sieve",

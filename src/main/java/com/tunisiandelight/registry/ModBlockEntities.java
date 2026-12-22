@@ -6,6 +6,7 @@ import com.tunisiandelight.blockentity.KanounBlockEntity;
 import com.tunisiandelight.blockentity.KeskesBlockEntity;
 import com.tunisiandelight.blockentity.MortarBlockEntity;
 import com.tunisiandelight.blockentity.OiledSkilletBlockEntity;
+import com.tunisiandelight.blockentity.OlivePressBlockEntity;
 import com.tunisiandelight.blockentity.PlatedFoodBlockEntity;
 import com.tunisiandelight.blockentity.SemolinaSieveBlockEntity;
 import com.tunisiandelight.blockentity.TabounaOvenBlockEntity;
@@ -50,6 +51,10 @@ public class ModBlockEntities {
     public static final RegistryObject<BlockEntityType<SemolinaSieveBlockEntity>> SEMOLINA_SIEVE =
             BLOCK_ENTITIES.register("semolina_sieve",
                     () -> BlockEntityType.Builder.of(SemolinaSieveBlockEntity::new, ModBlocks.SEMOLINA_SIEVE.get()).build(null));
+
+    public static final RegistryObject<BlockEntityType<OlivePressBlockEntity>> OLIVE_PRESS =
+            BLOCK_ENTITIES.register("olive_press",
+                    () -> BlockEntityType.Builder.of(OlivePressBlockEntity::new, ModBlocks.OLIVE_PRESS.get()).build(null));
 
     public static void register(IEventBus eventBus) {
         BLOCK_ENTITIES.register(eventBus);

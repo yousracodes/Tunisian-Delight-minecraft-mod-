@@ -1,6 +1,9 @@
 {
   "multipart": [
     {
+      "when": {
+        "dish": "khobz_tabouna|mlawi|egg_brik|tunisian_tajine_slice|lamb_couscous|chicken_couscous|fish_couscous|vegetable_couscous|mloukhia|ommek_houria|slata_mechouia|makroudh|yoyo"
+      },
       "apply": {
         "model": "tunisiandelight:block/plated_food"
       }
@@ -509,6 +512,45 @@
       },
       "apply": {
         "model": "tunisiandelight:block/plated/yoyo",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "dish": "lablebi",
+        "facing": "north"
+      },
+      "apply": {
+        "model": "tunisiandelight:block/plated/lablebi"
+      }
+    },
+    {
+      "when": {
+        "dish": "lablebi",
+        "facing": "east"
+      },
+      "apply": {
+        "model": "tunisiandelight:block/plated/lablebi",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "dish": "lablebi",
+        "facing": "south"
+      },
+      "apply": {
+        "model": "tunisiandelight:block/plated/lablebi",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "dish": "lablebi",
+        "facing": "west"
+      },
+      "apply": {
+        "model": "tunisiandelight:block/plated/lablebi",
         "y": 270
       }
     }

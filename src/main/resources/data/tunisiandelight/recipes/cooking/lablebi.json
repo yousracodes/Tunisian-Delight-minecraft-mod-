@@ -1,0 +1,16 @@
+{
+  "type": "farmersdelight:cooking",
+  "recipe_book_tab": "meals",
+  "ingredients": [
+    { "tag": "forge:crops/chickpea" },
+    { "tag": "forge:crops/chickpea" },
+    { "item": "tunisiandelight:khobz_tabouna" },
+    { "tag": "forge:eggs" },
+    { "item": "tunisiandelight:red_pepper" },
+    { "tag": "tunisiandelight:cooking_oil" }
+  ],
+  "result": { "item": "tunisiandelight:lablebi" },
+  "container": { "item": "minecraft:bowl" },
+  "experience": 1.0,
+  "cookingtime": 200
+}

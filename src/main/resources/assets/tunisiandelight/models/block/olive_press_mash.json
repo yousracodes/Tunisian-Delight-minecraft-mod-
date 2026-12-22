@@ -1,0 +1,220 @@
+{
+  "parent": "minecraft:block/block",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "mash": "tunisiandelight:block/olive_press_mash",
+    "particle": "tunisiandelight:block/olive_press_mash"
+  },
+  "elements": [
+    {
+      "name": "mash",
+      "from": [
+        4,
+        4,
+        6
+      ],
+      "to": [
+        12,
+        5,
+        14
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            4,
+            6,
+            12,
+            14
+          ],
+          "texture": "#mash"
+        }
+      }
+    },
+    {
+      "name": "squeeze_front",
+      "from": [
+        4,
+        5,
+        6
+      ],
+      "to": [
+        12,
+        6,
+        7
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            4,
+            10,
+            12,
+            11
+          ],
+          "texture": "#mash"
+        },
+        "east": {
+          "uv": [
+            6,
+            10,
+            7,
+            11
+          ],
+          "texture": "#mash"
+        },
+        "south": {
+          "uv": [
+            4,
+            10,
+            12,
+            11
+          ],
+          "texture": "#mash"
+        },
+        "west": {
+          "uv": [
+            6,
+            10,
+            7,
+            11
+          ],
+          "texture": "#mash"
+        },
+        "up": {
+          "uv": [
+            4,
+            6,
+            12,
+            7
+          ],
+          "texture": "#mash"
+        }
+      }
+    },
+    {
+      "name": "squeeze_back",
+      "from": [
+        4,
+        5,
+        13
+      ],
+      "to": [
+        12,
+        6,
+        14
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            4,
+            10,
+            12,
+            11
+          ],
+          "texture": "#mash"
+        },
+        "east": {
+          "uv": [
+            13,
+            10,
+            14,
+            11
+          ],
+          "texture": "#mash"
+        },
+        "south": {
+          "uv": [
+            4,
+            10,
+            12,
+            11
+          ],
+          "texture": "#mash"
+        },
+        "west": {
+          "uv": [
+            13,
+            10,
+            14,
+            11
+          ],
+          "texture": "#mash"
+        },
+        "up": {
+          "uv": [
+            4,
+            13,
+            12,
+            14
+          ],
+          "texture": "#mash"
+        }
+      }
+    },
+    {
+      "name": "squeeze_west",
+      "from": [
+        4,
+        5,
+        7
+      ],
+      "to": [
+        5,
+        6,
+        13
+      ],
+      "faces": {
+        "east": {
+          "uv": [
+            7,
+            10,
+            13,
+            11
+          ],
+          "texture": "#mash"
+        },
+        "up": {
+          "uv": [
+            4,
+            7,
+            5,
+            13
+          ],
+          "texture": "#mash"
+        }
+      }
+    },
+    {
+      "name": "squeeze_east",
+      "from": [
+        11,
+        5,
+        7
+      ],
+      "to": [
+        12,
+        6,
+        13
+      ],
+      "faces": {
+        "west": {
+          "uv": [
+            7,
+            10,
+            13,
+            11
+          ],
+          "texture": "#mash"
+        },
+        "up": {
+          "uv": [
+            11,
+            7,
+            12,
+            13
+          ],
+          "texture": "#mash"
+        }
+      }
+    }
+  ]
+}

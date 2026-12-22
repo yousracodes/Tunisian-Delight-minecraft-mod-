@@ -1,0 +1,357 @@
+{
+  "parent": "minecraft:block/block",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "iron": "tunisiandelight:block/olive_press_iron",
+    "log": "tunisiandelight:block/olive_log",
+    "planks": "minecraft:block/spruce_planks",
+    "particle": "tunisiandelight:block/olive_press_iron"
+  },
+  "elements": [
+    {
+      "name": "screw",
+      "from": [
+        7,
+        10,
+        9
+      ],
+      "to": [
+        9,
+        19,
+        11
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            7,
+            0,
+            9,
+            9
+          ],
+          "texture": "#iron"
+        },
+        "east": {
+          "uv": [
+            9,
+            0,
+            11,
+            9
+          ],
+          "texture": "#iron"
+        },
+        "south": {
+          "uv": [
+            7,
+            0,
+            9,
+            9
+          ],
+          "texture": "#iron"
+        },
+        "west": {
+          "uv": [
+            9,
+            0,
+            11,
+            9
+          ],
+          "texture": "#iron"
+        },
+        "up": {
+          "uv": [
+            7,
+            9,
+            9,
+            11
+          ],
+          "texture": "#iron"
+        },
+        "down": {
+          "uv": [
+            7,
+            9,
+            9,
+            11
+          ],
+          "texture": "#iron"
+        }
+      }
+    },
+    {
+      "name": "screw_cap",
+      "from": [
+        6,
+        19,
+        8
+      ],
+      "to": [
+        10,
+        20,
+        12
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            6,
+            0,
+            10,
+            1
+          ],
+          "texture": "#iron"
+        },
+        "east": {
+          "uv": [
+            8,
+            0,
+            12,
+            1
+          ],
+          "texture": "#iron"
+        },
+        "south": {
+          "uv": [
+            6,
+            0,
+            10,
+            1
+          ],
+          "texture": "#iron"
+        },
+        "west": {
+          "uv": [
+            8,
+            0,
+            12,
+            1
+          ],
+          "texture": "#iron"
+        },
+        "up": {
+          "uv": [
+            6,
+            8,
+            10,
+            12
+          ],
+          "texture": "#iron"
+        },
+        "down": {
+          "uv": [
+            6,
+            8,
+            10,
+            12
+          ],
+          "texture": "#iron"
+        }
+      }
+    },
+    {
+      "name": "handle",
+      "from": [
+        3,
+        11,
+        9
+      ],
+      "to": [
+        13,
+        12,
+        11
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            3,
+            4,
+            13,
+            5
+          ],
+          "texture": "#log"
+        },
+        "east": {
+          "uv": [
+            9,
+            4,
+            11,
+            5
+          ],
+          "texture": "#log"
+        },
+        "south": {
+          "uv": [
+            3,
+            4,
+            13,
+            5
+          ],
+          "texture": "#log"
+        },
+        "west": {
+          "uv": [
+            9,
+            4,
+            11,
+            5
+          ],
+          "texture": "#log"
+        },
+        "up": {
+          "uv": [
+            3,
+            9,
+            13,
+            11
+          ],
+          "texture": "#log"
+        },
+        "down": {
+          "uv": [
+            3,
+            9,
+            13,
+            11
+          ],
+          "texture": "#log"
+        }
+      }
+    },
+    {
+      "name": "grip_west",
+      "from": [
+        3,
+        12,
+        9
+      ],
+      "to": [
+        4,
+        13,
+        11
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            3,
+            3,
+            4,
+            4
+          ],
+          "texture": "#planks"
+        },
+        "east": {
+          "uv": [
+            9,
+            3,
+            11,
+            4
+          ],
+          "texture": "#planks"
+        },
+        "south": {
+          "uv": [
+            3,
+            3,
+            4,
+            4
+          ],
+          "texture": "#planks"
+        },
+        "west": {
+          "uv": [
+            9,
+            3,
+            11,
+            4
+          ],
+          "texture": "#planks"
+        },
+        "up": {
+          "uv": [
+            3,
+            9,
+            4,
+            11
+          ],
+          "texture": "#planks"
+        },
+        "down": {
+          "uv": [
+            3,
+            9,
+            4,
+            11
+          ],
+          "texture": "#planks"
+        }
+      }
+    },
+    {
+      "name": "grip_east",
+      "from": [
+        12,
+        12,
+        9
+      ],
+      "to": [
+        13,
+        13,
+        11
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            12,
+            3,
+            13,
+            4
+          ],
+          "texture": "#planks"
+        },
+        "east": {
+          "uv": [
+            9,
+            3,
+            11,
+            4
+          ],
+          "texture": "#planks"
+        },
+        "south": {
+          "uv": [
+            12,
+            3,
+            13,
+            4
+          ],
+          "texture": "#planks"
+        },
+        "west": {
+          "uv": [
+            9,
+            3,
+            11,
+            4
+          ],
+          "texture": "#planks"
+        },
+        "up": {
+          "uv": [
+            12,
+            9,
+            13,
+            11
+          ],
+          "texture": "#planks"
+        },
+        "down": {
+          "uv": [
+            12,
+            9,
+            13,
+            11
+          ],
+          "texture": "#planks"
+        }
+      }
+    }
+  ]
+}

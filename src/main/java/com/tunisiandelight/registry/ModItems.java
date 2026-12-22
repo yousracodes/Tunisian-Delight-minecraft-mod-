@@ -51,6 +51,9 @@ public class ModItems {
     public static final RegistryObject<Item> DRYING_RACK = ITEMS.register("drying_rack",
             () -> new BlockItem(ModBlocks.DRYING_RACK.get(), new Item.Properties()));
 
+    public static final RegistryObject<Item> OLIVE_PRESS = ITEMS.register("olive_press",
+            () -> new BlockItem(ModBlocks.OLIVE_PRESS.get(), new Item.Properties()));
+
     public static final RegistryObject<Item> SEMOLINA_SIEVE = ITEMS.register("semolina_sieve",
             () -> new BlockItem(ModBlocks.SEMOLINA_SIEVE.get(), new Item.Properties()));
 
@@ -73,6 +76,10 @@ public class ModItems {
     public static final RegistryObject<Item> OLIVE_OIL = ITEMS.register("olive_oil",
             () -> new BlockItem(ModBlocks.OLIVE_OIL.get(),
                     new Item.Properties().stacksTo(16).craftRemainder(Items.GLASS_BOTTLE)));
+
+    // Left over in the Olive Press basin after each pressing; compostable
+    public static final RegistryObject<Item> OLIVE_POMACE = ITEMS.register("olive_pomace",
+            () -> new Item(new Item.Properties()));
 
     // Crops, Seeds & Tree Produce
     public static final RegistryObject<Item> MLOUKHIA_SEEDS = ITEMS.register("mloukhia_seeds",
@@ -195,6 +202,10 @@ public class ModItems {
 
     public static final RegistryObject<Item> SLATA_MECHOUIA = ITEMS.register("slata_mechouia",
             () -> plateableFood(7, 0.65F, true, false));
+
+    // Chickpea soup over torn bread; placed, it sits in its own deep clay bowl (no plate)
+    public static final RegistryObject<Item> LABLEBI = ITEMS.register("lablebi",
+            () -> plateableFood(10, 0.75F, true, false));
 
     // Sweets (Shift + Right-click to serve on a plate)
     public static final RegistryObject<Item> MAKROUDH = ITEMS.register("makroudh",

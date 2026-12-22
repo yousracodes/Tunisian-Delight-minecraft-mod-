@@ -10,6 +10,7 @@ import com.tunisiandelight.registry.ModMenuTypes;
 import net.minecraft.client.gui.screens.MenuScreens;
 import net.minecraftforge.fml.event.lifecycle.FMLClientSetupEvent;
 import com.tunisiandelight.client.renderer.OiledSkilletRenderer;
+import com.tunisiandelight.client.renderer.OlivePressRenderer;
 import com.tunisiandelight.client.renderer.SemolinaSieveRenderer;
 import com.tunisiandelight.client.renderer.TabounaOvenRenderer;
 import com.tunisiandelight.registry.ModBlockEntities;
@@ -31,6 +32,7 @@ public class ClientSetup {
         event.registerBlockEntityRenderer(ModBlockEntities.DRYING_RACK.get(), DryingRackRenderer::new);
         event.registerBlockEntityRenderer(ModBlockEntities.MORTAR.get(), MortarRenderer::new);
         event.registerBlockEntityRenderer(ModBlockEntities.SEMOLINA_SIEVE.get(), SemolinaSieveRenderer::new);
+        event.registerBlockEntityRenderer(ModBlockEntities.OLIVE_PRESS.get(), OlivePressRenderer::new);
     }
 
     @SubscribeEvent
@@ -48,5 +50,10 @@ public class ClientSetup {
         event.register(SemolinaSieveRenderer.GRAIN_WET_MODEL);
         event.register(SemolinaSieveRenderer.GRAIN_PELLETS_MODEL);
         event.register(SemolinaSieveRenderer.GRAIN_FLOUR_MODEL);
+        event.register(OlivePressRenderer.PLATE_MODEL);
+        event.register(OlivePressRenderer.SCREW_MODEL);
+        event.register(OlivePressRenderer.OLIVES_MODEL);
+        event.register(OlivePressRenderer.MASH_MODEL);
+        event.register(OlivePressRenderer.OIL_MODEL);
     }
 }

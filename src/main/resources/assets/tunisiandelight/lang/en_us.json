@@ -10,6 +10,7 @@
   "block.tunisiandelight.drying_rack": "Drying Rack",
   "block.tunisiandelight.harissa_mortar": "Mehres",
   "block.tunisiandelight.semolina_sieve": "Ghorbel (Semolina Sieve)",
+  "block.tunisiandelight.olive_press": "Ma'sra (Olive Press)",
   "block.tunisiandelight.yoyo_dough": "Yoyo Dough",
   "container.tunisiandelight.kanoun": "Kanoun",
 
@@ -26,6 +27,7 @@
   "item.tunisiandelight.mloukhia_leaves": "Mloukhia Leaves",
   "item.tunisiandelight.dried_mloukhia_leaves": "Dried Mloukhia Leaves",
   "item.tunisiandelight.mloukhia_powder": "Mloukhia Powder",
+  "item.tunisiandelight.olive_pomace": "Olive Pomace",
   "item.tunisiandelight.pepper_seeds": "Pepper Seeds",
   "item.tunisiandelight.green_pepper": "Green Pepper",
   "item.tunisiandelight.red_pepper": "Red Pepper",
@@ -61,6 +63,7 @@
   "item.tunisiandelight.mloukhia": "Mloukhia",
   "item.tunisiandelight.ommek_houria": "Ommek Houria",
   "item.tunisiandelight.slata_mechouia": "Slata Mechouia",
+  "item.tunisiandelight.lablebi": "Lablebi",
   "item.tunisiandelight.makroudh": "Makroudh",
   "item.tunisiandelight.yoyo": "Yoyo",
 
@@ -80,5 +83,11 @@
   "message.tunisiandelight.sieve_needs_water": "Add water to roll semolina into couscous, or switch to Fine Mesh for flour",
   "message.tunisiandelight.sieve_needs_two_semolina": "Add one more semolina (2 semolina + water makes 2 raw couscous)",
   "message.tunisiandelight.sieve_mesh_fine": "Switched to Fine Mesh (fine flour & Nwasser)",
-  "message.tunisiandelight.sieve_mesh_coarse": "Switched to Coarse Mesh (semolina & Mhammes)"
+  "message.tunisiandelight.sieve_mesh_coarse": "Switched to Coarse Mesh (semolina & Mhammes)",
+  "message.tunisiandelight.press_needs_olives": "Fill the basin with olives first (%s/%s for a pressing)",
+  "message.tunisiandelight.press_basin_full": "The basin is full (8 olives)",
+  "message.tunisiandelight.press_still_dripping": "The oil is still dripping into the jar...",
+  "message.tunisiandelight.press_no_oil": "No oil in the jar yet: add olives and turn the handle",
+  "message.tunisiandelight.press_oil_full": "The jar is full: collect the oil with a Glass Bottle",
+  "message.tunisiandelight.press_pomace_full": "Clear out the pomace first (sneak + right-click with an empty hand)"
 }

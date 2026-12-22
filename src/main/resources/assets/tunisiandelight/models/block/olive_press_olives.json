@@ -1,0 +1,574 @@
+{
+  "parent": "minecraft:block/block",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "olives": "tunisiandelight:block/olive_press_olives",
+    "particle": "tunisiandelight:block/olive_press_olives"
+  },
+  "elements": [
+    {
+      "name": "olive_bed",
+      "from": [
+        4,
+        4,
+        6
+      ],
+      "to": [
+        12,
+        5,
+        14
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            4,
+            6,
+            12,
+            14
+          ],
+          "texture": "#olives"
+        }
+      }
+    },
+    {
+      "name": "olive_1",
+      "from": [
+        4,
+        5,
+        6
+      ],
+      "to": [
+        5,
+        6,
+        7
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            4,
+            10,
+            5,
+            11
+          ],
+          "texture": "#olives"
+        },
+        "east": {
+          "uv": [
+            6,
+            10,
+            7,
+            11
+          ],
+          "texture": "#olives"
+        },
+        "south": {
+          "uv": [
+            4,
+            10,
+            5,
+            11
+          ],
+          "texture": "#olives"
+        },
+        "west": {
+          "uv": [
+            6,
+            10,
+            7,
+            11
+          ],
+          "texture": "#olives"
+        },
+        "up": {
+          "uv": [
+            4,
+            6,
+            5,
+            7
+          ],
+          "texture": "#olives"
+        }
+      }
+    },
+    {
+      "name": "olive_2",
+      "from": [
+        7,
+        5,
+        7
+      ],
+      "to": [
+        8,
+        6,
+        8
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            7,
+            10,
+            8,
+            11
+          ],
+          "texture": "#olives"
+        },
+        "east": {
+          "uv": [
+            7,
+            10,
+            8,
+            11
+          ],
+          "texture": "#olives"
+        },
+        "south": {
+          "uv": [
+            7,
+            10,
+            8,
+            11
+          ],
+          "texture": "#olives"
+        },
+        "west": {
+          "uv": [
+            7,
+            10,
+            8,
+            11
+          ],
+          "texture": "#olives"
+        },
+        "up": {
+          "uv": [
+            7,
+            7,
+            8,
+            8
+          ],
+          "texture": "#olives"
+        }
+      }
+    },
+    {
+      "name": "olive_3",
+      "from": [
+        10,
+        5,
+        6
+      ],
+      "to": [
+        11,
+        6,
+        7
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            10,
+            10,
+            11,
+            11
+          ],
+          "texture": "#olives"
+        },
+        "east": {
+          "uv": [
+            6,
+            10,
+            7,
+            11
+          ],
+          "texture": "#olives"
+        },
+        "south": {
+          "uv": [
+            10,
+            10,
+            11,
+            11
+          ],
+          "texture": "#olives"
+        },
+        "west": {
+          "uv": [
+            6,
+            10,
+            7,
+            11
+          ],
+          "texture": "#olives"
+        },
+        "up": {
+          "uv": [
+            10,
+            6,
+            11,
+            7
+          ],
+          "texture": "#olives"
+        }
+      }
+    },
+    {
+      "name": "olive_4",
+      "from": [
+        5,
+        5,
+        9
+      ],
+      "to": [
+        6,
+        6,
+        10
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            5,
+            10,
+            6,
+            11
+          ],
+          "texture": "#olives"
+        },
+        "east": {
+          "uv": [
+            9,
+            10,
+            10,
+            11
+          ],
+          "texture": "#olives"
+        },
+        "south": {
+          "uv": [
+            5,
+            10,
+            6,
+            11
+          ],
+          "texture": "#olives"
+        },
+        "west": {
+          "uv": [
+            9,
+            10,
+            10,
+            11
+          ],
+          "texture": "#olives"
+        },
+        "up": {
+          "uv": [
+            5,
+            9,
+            6,
+            10
+          ],
+          "texture": "#olives"
+        }
+      }
+    },
+    {
+      "name": "olive_5",
+      "from": [
+        9,
+        5,
+        9
+      ],
+      "to": [
+        10,
+        6,
+        10
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            9,
+            10,
+            10,
+            11
+          ],
+          "texture": "#olives"
+        },
+        "east": {
+          "uv": [
+            9,
+            10,
+            10,
+            11
+          ],
+          "texture": "#olives"
+        },
+        "south": {
+          "uv": [
+            9,
+            10,
+            10,
+            11
+          ],
+          "texture": "#olives"
+        },
+        "west": {
+          "uv": [
+            9,
+            10,
+            10,
+            11
+          ],
+          "texture": "#olives"
+        },
+        "up": {
+          "uv": [
+            9,
+            9,
+            10,
+            10
+          ],
+          "texture": "#olives"
+        }
+      }
+    },
+    {
+      "name": "olive_6",
+      "from": [
+        11,
+        5,
+        10
+      ],
+      "to": [
+        12,
+        6,
+        11
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            11,
+            10,
+            12,
+            11
+          ],
+          "texture": "#olives"
+        },
+        "east": {
+          "uv": [
+            10,
+            10,
+            11,
+            11
+          ],
+          "texture": "#olives"
+        },
+        "south": {
+          "uv": [
+            11,
+            10,
+            12,
+            11
+          ],
+          "texture": "#olives"
+        },
+        "west": {
+          "uv": [
+            10,
+            10,
+            11,
+            11
+          ],
+          "texture": "#olives"
+        },
+        "up": {
+          "uv": [
+            11,
+            10,
+            12,
+            11
+          ],
+          "texture": "#olives"
+        }
+      }
+    },
+    {
+      "name": "olive_7",
+      "from": [
+        4,
+        5,
+        12
+      ],
+      "to": [
+        5,
+        6,
+        13
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            4,
+            10,
+            5,
+            11
+          ],
+          "texture": "#olives"
+        },
+        "east": {
+          "uv": [
+            12,
+            10,
+            13,
+            11
+          ],
+          "texture": "#olives"
+        },
+        "south": {
+          "uv": [
+            4,
+            10,
+            5,
+            11
+          ],
+          "texture": "#olives"
+        },
+        "west": {
+          "uv": [
+            12,
+            10,
+            13,
+            11
+          ],
+          "texture": "#olives"
+        },
+        "up": {
+          "uv": [
+            4,
+            12,
+            5,
+            13
+          ],
+          "texture": "#olives"
+        }
+      }
+    },
+    {
+      "name": "olive_8",
+      "from": [
+        7,
+        5,
+        12
+      ],
+      "to": [
+        8,
+        6,
+        13
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            7,
+            10,
+            8,
+            11
+          ],
+          "texture": "#olives"
+        },
+        "east": {
+          "uv": [
+            12,
+            10,
+            13,
+            11
+          ],
+          "texture": "#olives"
+        },
+        "south": {
+          "uv": [
+            7,
+            10,
+            8,
+            11
+          ],
+          "texture": "#olives"
+        },
+        "west": {
+          "uv": [
+            12,
+            10,
+            13,
+            11
+          ],
+          "texture": "#olives"
+        },
+        "up": {
+          "uv": [
+            7,
+            12,
+            8,
+            13
+          ],
+          "texture": "#olives"
+        }
+      }
+    },
+    {
+      "name": "olive_9",
+      "from": [
+        10,
+        5,
+        13
+      ],
+      "to": [
+        11,
+        6,
+        14
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            10,
+            10,
+            11,
+            11
+          ],
+          "texture": "#olives"
+        },
+        "east": {
+          "uv": [
+            13,
+            10,
+            14,
+            11
+          ],
+          "texture": "#olives"
+        },
+        "south": {
+          "uv": [
+            10,
+            10,
+            11,
+            11
+          ],
+          "texture": "#olives"
+        },
+        "west": {
+          "uv": [
+            13,
+            10,
+            14,
+            11
+          ],
+          "texture": "#olives"
+        },
+        "up": {
+          "uv": [
+            10,
+            13,
+            11,
+            14
+          ],
+          "texture": "#olives"
+        }
+      }
+    }
+  ]
+}
