@@ -2,7 +2,7 @@
   "multipart": [
     {
       "when": {
-        "dish": "khobz_tabouna|mlawi|egg_brik|tunisian_tajine_slice|lamb_couscous|chicken_couscous|fish_couscous|vegetable_couscous|mloukhia|ommek_houria|slata_mechouia|makroudh|yoyo"
+        "dish": "khobz_tabouna|mlawi|egg_brik|tunisian_tajine_slice|fricasse|lamb_couscous|chicken_couscous|fish_couscous|vegetable_couscous|mloukhia|ommek_houria|slata_mechouia|makroudh|yoyo"
       },
       "apply": {
         "model": "tunisiandelight:block/plated_food"
@@ -551,6 +551,45 @@
       },
       "apply": {
         "model": "tunisiandelight:block/plated/lablebi",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "dish": "fricasse",
+        "facing": "north"
+      },
+      "apply": {
+        "model": "tunisiandelight:block/plated/fricasse"
+      }
+    },
+    {
+      "when": {
+        "dish": "fricasse",
+        "facing": "east"
+      },
+      "apply": {
+        "model": "tunisiandelight:block/plated/fricasse",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "dish": "fricasse",
+        "facing": "south"
+      },
+      "apply": {
+        "model": "tunisiandelight:block/plated/fricasse",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "dish": "fricasse",
+        "facing": "west"
+      },
+      "apply": {
+        "model": "tunisiandelight:block/plated/fricasse",
         "y": 270
       }
     }

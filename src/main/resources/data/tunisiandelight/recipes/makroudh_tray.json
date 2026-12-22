@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "food",
+  "ingredients": [
+    {
+      "item": "tunisiandelight:makroudh"
+    },
+    {
+      "item": "tunisiandelight:makroudh"
+    },
+    {
+      "item": "tunisiandelight:makroudh"
+    },
+    {
+      "item": "tunisiandelight:makroudh"
+    },
+    {
+      "item": "minecraft:bowl"
+    }
+  ],
+  "result": {
+    "item": "tunisiandelight:makroudh_tray"
+  }
+}

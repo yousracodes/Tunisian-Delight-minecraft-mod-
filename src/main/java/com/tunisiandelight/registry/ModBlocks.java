@@ -3,6 +3,7 @@ package com.tunisiandelight.registry;
 import com.tunisiandelight.TunisianDelight;
 import com.tunisiandelight.block.ChickpeaCropBlock;
 import com.tunisiandelight.block.DryingRackBlock;
+import com.tunisiandelight.block.FoodTrayBlock;
 import com.tunisiandelight.block.FruitingOliveLeavesBlock;
 import com.tunisiandelight.block.KanounBlock;
 import com.tunisiandelight.block.KeskesBlock;
@@ -19,6 +20,7 @@ import com.tunisiandelight.block.TabounaOvenBlock;
 import com.tunisiandelight.block.TunisianTajineBlock;
 import com.tunisiandelight.block.YoyoDoughBlock;
 import com.tunisiandelight.worldgen.OliveTreeGrower;
+import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.LeavesBlock;
@@ -58,6 +60,24 @@ public class ModBlocks {
                     .strength(0.5F)
                     .sound(SoundType.WOOL)
                     .noOcclusion()));
+
+    // Packed food trays: 4 servings on a plate (crafted from 4 servings + a bowl)
+    public static final RegistryObject<Block> FRICASSE_TRAY = BLOCKS.register("fricasse_tray",
+            () -> foodTray(ModItems.FRICASSE, ModItems.FRICASSE_TRAY));
+
+    public static final RegistryObject<Block> MAKROUDH_TRAY = BLOCKS.register("makroudh_tray",
+            () -> foodTray(ModItems.MAKROUDH, ModItems.MAKROUDH_TRAY));
+
+    public static final RegistryObject<Block> YOYO_TRAY = BLOCKS.register("yoyo_tray",
+            () -> foodTray(ModItems.YOYO, ModItems.YOYO_TRAY));
+
+    private static FoodTrayBlock foodTray(RegistryObject<Item> serving, RegistryObject<Item> trayItem) {
+        return new FoodTrayBlock(BlockBehaviour.Properties.of()
+                .mapColor(MapColor.TERRACOTTA_WHITE)
+                .strength(0.5F)
+                .sound(SoundType.DECORATED_POT)
+                .noOcclusion(), serving, trayItem);
+    }
 
     public static final RegistryObject<Block> PLATED_FOOD = BLOCKS.register("plated_food",
             () -> new PlatedFoodBlock(BlockBehaviour.Properties.of()

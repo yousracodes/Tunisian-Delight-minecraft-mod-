@@ -1,0 +1,88 @@
+{
+  "parent": "minecraft:block/block",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "makroudh": "tunisiandelight:block/plated/makroudh",
+    "makroudh_side": "tunisiandelight:block/plated/makroudh_side",
+    "particle": "tunisiandelight:block/plated/makroudh_side"
+  },
+  "elements": [
+    {
+      "from": [
+        2.3,
+        2,
+        2.3
+      ],
+      "to": [
+        6.7,
+        4,
+        6.7
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            2.3,
+            12,
+            6.7,
+            14
+          ],
+          "texture": "#makroudh_side"
+        },
+        "east": {
+          "uv": [
+            2.3,
+            12,
+            6.7,
+            14
+          ],
+          "texture": "#makroudh_side"
+        },
+        "south": {
+          "uv": [
+            2.3,
+            12,
+            6.7,
+            14
+          ],
+          "texture": "#makroudh_side"
+        },
+        "west": {
+          "uv": [
+            2.3,
+            12,
+            6.7,
+            14
+          ],
+          "texture": "#makroudh_side"
+        },
+        "up": {
+          "uv": [
+            2.3,
+            2.3,
+            6.7,
+            6.7
+          ],
+          "texture": "#makroudh"
+        },
+        "down": {
+          "uv": [
+            2.3,
+            2.3,
+            6.7,
+            6.7
+          ],
+          "texture": "#makroudh"
+        }
+      },
+      "rotation": {
+        "angle": 45,
+        "axis": "y",
+        "origin": [
+          4.5,
+          2,
+          4.5
+        ]
+      }
+    }
+  ]
+}

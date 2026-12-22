@@ -17,6 +17,7 @@ public enum PlatedDish implements StringRepresentable {
     MLAWI("mlawi", ModItems.MLAWI),
     EGG_BRIK("egg_brik", ModItems.EGG_BRIK),
     TUNISIAN_TAJINE_SLICE("tunisian_tajine_slice", ModItems.TUNISIAN_TAJINE_SLICE),
+    FRICASSE("fricasse", ModItems.FRICASSE),
     LAMB_COUSCOUS("lamb_couscous", ModItems.LAMB_COUSCOUS),
     CHICKEN_COUSCOUS("chicken_couscous", ModItems.CHICKEN_COUSCOUS),
     FISH_COUSCOUS("fish_couscous", ModItems.FISH_COUSCOUS),

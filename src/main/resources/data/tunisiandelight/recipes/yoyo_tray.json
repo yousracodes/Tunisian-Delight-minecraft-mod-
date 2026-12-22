@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "food",
+  "ingredients": [
+    {
+      "item": "tunisiandelight:yoyo"
+    },
+    {
+      "item": "tunisiandelight:yoyo"
+    },
+    {
+      "item": "tunisiandelight:yoyo"
+    },
+    {
+      "item": "tunisiandelight:yoyo"
+    },
+    {
+      "item": "minecraft:bowl"
+    }
+  ],
+  "result": {
+    "item": "tunisiandelight:yoyo_tray"
+  }
+}

@@ -164,6 +164,15 @@ public class ModItems {
     public static final RegistryObject<Item> RAW_YOYO = ITEMS.register("raw_yoyo",
             () -> new Item(new Item.Properties()));
 
+    // Soft egg-and-oil dough bun; fry it in the Oiled Skillet to get a Fricassé Bun
+    public static final RegistryObject<Item> RAW_FRICASSE = ITEMS.register("raw_fricasse",
+            () -> new Item(new Item.Properties()));
+
+    // Fried dough bun, tagged #forge:bread so it works in bread recipes too
+    public static final RegistryObject<Item> FRICASSE_BUN = ITEMS.register("fricasse_bun",
+            () -> new Item(new Item.Properties().food(new FoodProperties.Builder()
+                    .nutrition(4).saturationMod(0.5F).build())));
+
     // Placeable 4-Serving Feast: Tunisian Tajine (right-click any surface to place!)
     public static final RegistryObject<Item> TUNISIAN_TAJINE = ITEMS.register("tunisian_tajine",
             () -> new BlockItem(ModBlocks.TUNISIAN_TAJINE.get(), new Item.Properties().stacksTo(1)));
@@ -180,6 +189,10 @@ public class ModItems {
 
     public static final RegistryObject<Item> TUNISIAN_TAJINE_SLICE = ITEMS.register("tunisian_tajine_slice",
             () -> plateableFood(4, 0.6F, false, false));
+
+    // Fricassé Bun split and filled with egg, tuna, potato, olives and harissa
+    public static final RegistryObject<Item> FRICASSE = ITEMS.register("fricasse",
+            () -> plateableFood(10, 0.75F, false, false));
 
     // Couscous & Bowl Dishes (Shift + Right-click to place 3D plated dish; eating returns a bowl)
     public static final RegistryObject<Item> LAMB_COUSCOUS = ITEMS.register("lamb_couscous",
@@ -213,6 +226,16 @@ public class ModItems {
 
     public static final RegistryObject<Item> YOYO = ITEMS.register("yoyo",
             () -> plateableFood(4, 0.4F, false, true));
+
+    // Packed food trays (place to serve 4 on a plate; breaking returns what's left and the bowl)
+    public static final RegistryObject<Item> FRICASSE_TRAY = ITEMS.register("fricasse_tray",
+            () -> new BlockItem(ModBlocks.FRICASSE_TRAY.get(), new Item.Properties().stacksTo(16)));
+
+    public static final RegistryObject<Item> MAKROUDH_TRAY = ITEMS.register("makroudh_tray",
+            () -> new BlockItem(ModBlocks.MAKROUDH_TRAY.get(), new Item.Properties().stacksTo(16)));
+
+    public static final RegistryObject<Item> YOYO_TRAY = ITEMS.register("yoyo_tray",
+            () -> new BlockItem(ModBlocks.YOYO_TRAY.get(), new Item.Properties().stacksTo(16)));
 
     private static Item plateableFood(int nutrition, float saturation, boolean returnsBowl, boolean fast) {
         FoodProperties.Builder foodBuilder = new FoodProperties.Builder()

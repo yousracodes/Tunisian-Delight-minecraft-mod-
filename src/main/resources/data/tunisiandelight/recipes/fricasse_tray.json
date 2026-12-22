@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "food",
+  "ingredients": [
+    {
+      "item": "tunisiandelight:fricasse"
+    },
+    {
+      "item": "tunisiandelight:fricasse"
+    },
+    {
+      "item": "tunisiandelight:fricasse"
+    },
+    {
+      "item": "tunisiandelight:fricasse"
+    },
+    {
+      "item": "minecraft:bowl"
+    }
+  ],
+  "result": {
+    "item": "tunisiandelight:fricasse_tray"
+  }
+}

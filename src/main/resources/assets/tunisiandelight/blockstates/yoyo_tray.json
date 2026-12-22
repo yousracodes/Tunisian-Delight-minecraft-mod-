@@ -1,0 +1,165 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "tunisiandelight:block/plated_food"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "servings": "1|2|3|4"
+      },
+      "apply": {
+        "model": "tunisiandelight:block/tray/yoyo_1"
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "servings": "1|2|3|4"
+      },
+      "apply": {
+        "model": "tunisiandelight:block/tray/yoyo_1",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "servings": "1|2|3|4"
+      },
+      "apply": {
+        "model": "tunisiandelight:block/tray/yoyo_1",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "servings": "1|2|3|4"
+      },
+      "apply": {
+        "model": "tunisiandelight:block/tray/yoyo_1",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "servings": "2|3|4"
+      },
+      "apply": {
+        "model": "tunisiandelight:block/tray/yoyo_2"
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "servings": "2|3|4"
+      },
+      "apply": {
+        "model": "tunisiandelight:block/tray/yoyo_2",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "servings": "2|3|4"
+      },
+      "apply": {
+        "model": "tunisiandelight:block/tray/yoyo_2",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "servings": "2|3|4"
+      },
+      "apply": {
+        "model": "tunisiandelight:block/tray/yoyo_2",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "servings": "3|4"
+      },
+      "apply": {
+        "model": "tunisiandelight:block/tray/yoyo_3"
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "servings": "3|4"
+      },
+      "apply": {
+        "model": "tunisiandelight:block/tray/yoyo_3",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "servings": "3|4"
+      },
+      "apply": {
+        "model": "tunisiandelight:block/tray/yoyo_3",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "servings": "3|4"
+      },
+      "apply": {
+        "model": "tunisiandelight:block/tray/yoyo_3",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "servings": "4"
+      },
+      "apply": {
+        "model": "tunisiandelight:block/tray/yoyo_4"
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "servings": "4"
+      },
+      "apply": {
+        "model": "tunisiandelight:block/tray/yoyo_4",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "servings": "4"
+      },
+      "apply": {
+        "model": "tunisiandelight:block/tray/yoyo_4",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "servings": "4"
+      },
+      "apply": {
+        "model": "tunisiandelight:block/tray/yoyo_4",
+        "y": 270
+      }
+    }
+  ]
+}
