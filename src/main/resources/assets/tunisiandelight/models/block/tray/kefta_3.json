@@ -1,0 +1,106 @@
+{
+  "parent": "minecraft:block/block",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "kefta": "tunisiandelight:block/plated/kefta",
+    "particle": "tunisiandelight:block/plated/kefta"
+  },
+  "elements": [
+    {
+      "from": [
+        3.25,
+        2,
+        10.25
+      ],
+      "to": [
+        5.75,
+        5.5,
+        12.75
+      ],
+      "faces": {
+        "north": {
+          "texture": "#kefta"
+        },
+        "east": {
+          "texture": "#kefta"
+        },
+        "south": {
+          "texture": "#kefta"
+        },
+        "west": {
+          "texture": "#kefta"
+        },
+        "up": {
+          "texture": "#kefta"
+        },
+        "down": {
+          "texture": "#kefta"
+        }
+      }
+    },
+    {
+      "from": [
+        2.75,
+        2.5,
+        10.25
+      ],
+      "to": [
+        6.25,
+        5,
+        12.75
+      ],
+      "faces": {
+        "north": {
+          "texture": "#kefta"
+        },
+        "east": {
+          "texture": "#kefta"
+        },
+        "south": {
+          "texture": "#kefta"
+        },
+        "west": {
+          "texture": "#kefta"
+        },
+        "up": {
+          "texture": "#kefta"
+        },
+        "down": {
+          "texture": "#kefta"
+        }
+      }
+    },
+    {
+      "from": [
+        3.25,
+        2.5,
+        9.75
+      ],
+      "to": [
+        5.75,
+        5,
+        13.25
+      ],
+      "faces": {
+        "north": {
+          "texture": "#kefta"
+        },
+        "east": {
+          "texture": "#kefta"
+        },
+        "south": {
+          "texture": "#kefta"
+        },
+        "west": {
+          "texture": "#kefta"
+        },
+        "up": {
+          "texture": "#kefta"
+        },
+        "down": {
+          "texture": "#kefta"
+        }
+      }
+    }
+  ]
+}

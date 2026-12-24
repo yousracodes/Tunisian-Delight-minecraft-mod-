@@ -130,6 +130,15 @@ public class ModItems {
             () -> new Item(new Item.Properties().food(new FoodProperties.Builder()
                     .nutrition(2).saturationMod(0.3F).fast().build())));
 
+    // Found in desert chests / sold by the Wandering Trader; dried on the Drying Rack for Makroudh
+    public static final RegistryObject<Item> DATE = ITEMS.register("date",
+            () -> new Item(new Item.Properties().food(new FoodProperties.Builder()
+                    .nutrition(1).saturationMod(0.1F).fast().build())));
+
+    public static final RegistryObject<Item> DRIED_DATE = ITEMS.register("dried_date",
+            () -> new Item(new Item.Properties().food(new FoodProperties.Builder()
+                    .nutrition(1).saturationMod(0.2F).fast().build())));
+
     public static final RegistryObject<Item> OLIVE_LOG = ITEMS.register("olive_log",
             () -> new BlockItem(ModBlocks.OLIVE_LOG.get(), new Item.Properties()));
 
@@ -141,6 +150,15 @@ public class ModItems {
 
     public static final RegistryObject<Item> OLIVE_SAPLING = ITEMS.register("olive_sapling",
             () -> new BlockItem(ModBlocks.OLIVE_SAPLING.get(), new Item.Properties()));
+
+    public static final RegistryObject<Item> DATE_PALM_LOG = ITEMS.register("date_palm_log",
+            () -> new BlockItem(ModBlocks.DATE_PALM_LOG.get(), new Item.Properties()));
+
+    public static final RegistryObject<Item> DATE_PALM_FRONDS = ITEMS.register("date_palm_fronds",
+            () -> new BlockItem(ModBlocks.DATE_PALM_FRONDS.get(), new Item.Properties()));
+
+    public static final RegistryObject<Item> DATE_PALM_SAPLING = ITEMS.register("date_palm_sapling",
+            () -> new BlockItem(ModBlocks.DATE_PALM_SAPLING.get(), new Item.Properties()));
 
     public static final RegistryObject<Item> ZGOUGOU_CONE = ITEMS.register("zgougou_cone",
             () -> new Item(new Item.Properties()));
@@ -172,6 +190,15 @@ public class ModItems {
 
     public static final RegistryObject<Item> RAW_YOYO = ITEMS.register("raw_yoyo",
             () -> new Item(new Item.Properties()));
+
+    // Meat or fish kneaded with greens, wheat or flour and egg (2 per craft); fry it in the Oiled Skillet
+    public static final RegistryObject<Item> RAW_KEFTA = ITEMS.register("raw_kefta",
+            () -> new Item(new Item.Properties()));
+
+    // Fried Kefta balls
+    public static final RegistryObject<Item> KEFTA = ITEMS.register("kefta",
+            () -> new Item(new Item.Properties().food(new FoodProperties.Builder()
+                    .nutrition(5).saturationMod(0.6F).meat().build())));
 
     // Soft egg-and-oil dough bun; fry it in the Oiled Skillet to get a Fricassé Bun
     public static final RegistryObject<Item> RAW_FRICASSE = ITEMS.register("raw_fricasse",
@@ -245,6 +272,9 @@ public class ModItems {
 
     public static final RegistryObject<Item> YOYO_TRAY = ITEMS.register("yoyo_tray",
             () -> new BlockItem(ModBlocks.YOYO_TRAY.get(), new Item.Properties().stacksTo(16)));
+
+    public static final RegistryObject<Item> KEFTA_TRAY = ITEMS.register("kefta_tray",
+            () -> new BlockItem(ModBlocks.KEFTA_TRAY.get(), new Item.Properties().stacksTo(16)));
 
     private static Item plateableFood(int nutrition, float saturation, boolean returnsBowl, boolean fast) {
         FoodProperties.Builder foodBuilder = new FoodProperties.Builder()

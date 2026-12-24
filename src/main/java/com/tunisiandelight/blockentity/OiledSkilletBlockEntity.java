@@ -221,6 +221,9 @@ public class OiledSkilletBlockEntity extends BlockEntity {
         if (input.is(ModItems.RAW_FRICASSE.get())) {
             return new ItemStack(ModItems.FRICASSE_BUN.get());
         }
+        if (input.is(ModItems.RAW_KEFTA.get())) {
+            return new ItemStack(ModItems.KEFTA.get());
+        }
         // Fallback: allow frying any standard campfire-cookable food in hot oil!
         SimpleContainer inv = new SimpleContainer(input.copyWithCount(1));
         Optional<CampfireCookingRecipe> recipe = level.getRecipeManager()

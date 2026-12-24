@@ -2,6 +2,7 @@ package com.tunisiandelight.blockentity;
 
 import com.tunisiandelight.registry.ModBlockEntities;
 import com.tunisiandelight.registry.ModItems;
+import com.tunisiandelight.registry.ModTags;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.core.particles.ParticleTypes;
@@ -65,6 +66,10 @@ public class DryingRackBlockEntity extends BlockEntity {
     public static ItemStack getDryingResult(ItemStack stack) {
         if (stack.isEmpty()) {
             return ItemStack.EMPTY;
+        }
+        // Any fresh date (ours or another mod's) dries into our Dried Date, the Makroudh filling
+        if (stack.is(ModTags.DATE)) {
+            return new ItemStack(ModItems.DRIED_DATE.get());
         }
         Item result = Map.<Item, Item>of(
                 ModItems.MLOUKHIA_LEAVES.get(), ModItems.DRIED_MLOUKHIA_LEAVES.get()

@@ -36,6 +36,18 @@ public class ModTags {
     public static final TagKey<Item> OLIVE = ItemTags.create(
             new ResourceLocation(TunisianDelight.MOD_ID, "fruits/olive"));
 
+    /** Fresh dates: dried on the Drying Rack. */
+    public static final TagKey<Item> DATE = ItemTags.create(
+            new ResourceLocation(TunisianDelight.MOD_ID, "fruits/date"));
+
+    /** Dried dates: the filling spread on the flat dough sheet for Makroudh. */
+    public static final TagKey<Item> DRIED_DATES = ItemTags.create(
+            new ResourceLocation(TunisianDelight.MOD_ID, "dried_dates"));
+
+    /** Any knife (Farmer's Delight's and other mods'): cuts the rolled Makroudh log. */
+    public static final TagKey<Item> KNIVES = ItemTags.create(
+            new ResourceLocation("forge", "tools/knives"));
+
     public static final TagKey<Item> ZGOUGOU = ItemTags.create(
             new ResourceLocation(TunisianDelight.MOD_ID, "zgougou"));
 }

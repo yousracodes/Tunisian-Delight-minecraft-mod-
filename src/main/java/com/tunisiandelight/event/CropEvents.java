@@ -51,6 +51,10 @@ public class CropEvents {
         event.getGenericTrades().add(new BasicItemListing(
                 2, new ItemStack(ModItems.ZGOUGOU_CONE.get(), 2), 8, 1, 0.05F));
         event.getGenericTrades().add(new BasicItemListing(
+                1, new ItemStack(ModItems.DATE.get(), 4), 12, 1, 0.05F));
+        event.getGenericTrades().add(new BasicItemListing(
+                5, new ItemStack(ModItems.DATE_PALM_SAPLING.get(), 1), 8, 1, 0.05F));
+        event.getGenericTrades().add(new BasicItemListing(
                 1, new ItemStack(ModItems.MLOUKHIA_SEEDS.get(), 2), 12, 1, 0.05F));
         event.getGenericTrades().add(new BasicItemListing(
                 1, new ItemStack(ModItems.PEPPER_SEEDS.get(), 2), 12, 1, 0.05F));

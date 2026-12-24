@@ -20,21 +20,28 @@ public class AddItemModifier extends LootModifier {
             RecordCodecBuilder.create(inst -> codecStart(inst)
                     .and(ForgeRegistries.ITEMS.getCodec().fieldOf("item").forGetter(m -> m.item))
                     .and(Codec.FLOAT.optionalFieldOf("chance", 1.0F).forGetter(m -> m.chance))
+                    .and(Codec.INT.optionalFieldOf("min_count", 1).forGetter(m -> m.minCount))
+                    .and(Codec.INT.optionalFieldOf("max_count", 1).forGetter(m -> m.maxCount))
                     .apply(inst, AddItemModifier::new)));
 
     private final Item item;
     private final float chance;
+    private final int minCount;
+    private final int maxCount;
 
-    public AddItemModifier(LootItemCondition[] conditionsIn, Item item, float chance) {
+    public AddItemModifier(LootItemCondition[] conditionsIn, Item item, float chance, int minCount, int maxCount) {
         super(conditionsIn);
         this.item = item;
         this.chance = chance;
+        this.minCount = Math.max(1, minCount);
+        this.maxCount = Math.max(this.minCount, maxCount);
     }
 
     @Override
     protected @NotNull ObjectArrayList<ItemStack> doApply(ObjectArrayList<ItemStack> generatedLoot, LootContext context) {
         if (context.getRandom().nextFloat() <= this.chance) {
-            generatedLoot.add(new ItemStack(this.item));
+            int count = this.minCount + context.getRandom().nextInt(this.maxCount - this.minCount + 1);
+            generatedLoot.add(new ItemStack(this.item, count));
         }
         return generatedLoot;
     }

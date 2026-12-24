@@ -1,6 +1,7 @@
 {
   "replace": false,
   "values": [
-    "#forge:fruits/olive"
+    "#forge:fruits/olive",
+    "#forge:fruits/date"
   ]
 }

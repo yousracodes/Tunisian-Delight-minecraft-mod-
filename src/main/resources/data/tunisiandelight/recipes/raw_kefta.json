@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "food",
+  "ingredients": [
+    {
+      "tag": "tunisiandelight:kefta/meat"
+    },
+    {
+      "tag": "tunisiandelight:kefta/greens"
+    },
+    {
+      "tag": "tunisiandelight:kefta/flour"
+    },
+    {
+      "tag": "forge:eggs"
+    }
+  ],
+  "result": {
+    "item": "tunisiandelight:raw_kefta",
+    "count": 2
+  }
+}

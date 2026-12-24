@@ -1,6 +1,8 @@
 package com.tunisiandelight.block;
 
+import com.tunisiandelight.registry.ModBlocks;
 import com.tunisiandelight.registry.ModItems;
+import com.tunisiandelight.registry.ModTags;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.core.particles.ItemParticleOption;
@@ -35,6 +37,7 @@ import net.minecraft.world.phys.shapes.VoxelShape;
  * <ul>
  *   <li>Right-click (anything but the cutter) three times to flatten.</li>
  *   <li>Right-click the flat sheet with a Yoyo Cutter to cut one Raw Yoyo (4 per dough).</li>
+ *   <li>Or right-click the uncut flat sheet with Dried Dates to fill it: it becomes {@link MakroudhDoughBlock}.</li>
  * </ul>
  */
 public class YoyoDoughBlock extends Block {
@@ -70,6 +73,28 @@ public class YoyoDoughBlock extends Block {
         int progress = state.getValue(PROGRESS);
         ItemStack held = player.getItemInHand(hand);
         boolean holdingCutter = held.is(ModItems.YOYO_CUTTER.get());
+
+        // Dried dates on the untouched flat sheet turn it into Makroudh dough instead of Yoyo
+        if (held.is(ModTags.DRIED_DATES)) {
+            if (!level.isClientSide) {
+                if (progress < FLAT) {
+                    player.displayClientMessage(Component.translatable(
+                            "message.tunisiandelight.yoyo_dough_not_flat", progress, FLAT), true);
+                } else if (progress > FLAT) {
+                    player.displayClientMessage(Component.translatable(
+                            "message.tunisiandelight.yoyo_dough_already_cut"), true);
+                } else {
+                    level.setBlock(pos, ModBlocks.MAKROUDH_DOUGH.get().defaultBlockState()
+                            .setValue(MakroudhDoughBlock.FACING, player.getDirection()), Block.UPDATE_ALL);
+                    level.playSound(null, pos, SoundEvents.HONEY_BLOCK_PLACE, SoundSource.BLOCKS, 1.0F, 1.1F);
+                    spawnDoughParticles(level, pos, 4);
+                    if (!player.getAbilities().instabuild) {
+                        held.shrink(1);
+                    }
+                }
+            }
+            return InteractionResult.sidedSuccess(level.isClientSide);
+        }
 
         if (progress < FLAT) {
             if (holdingCutter) {

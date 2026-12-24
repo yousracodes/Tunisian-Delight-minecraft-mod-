@@ -1,0 +1,33 @@
+{
+  "replace": false,
+  "values": [
+    "tunisiandelight:mloukhia_leaves",
+    "#tunisiandelight:crops/green_pepper",
+    "farmersdelight:cabbage_leaf",
+    "#forge:salad_ingredients",
+    {
+      "id": "#forge:crops/parsley",
+      "required": false
+    },
+    {
+      "id": "#forge:crops/spinach",
+      "required": false
+    },
+    {
+      "id": "#forge:crops/lettuce",
+      "required": false
+    },
+    {
+      "id": "#forge:herbs",
+      "required": false
+    },
+    {
+      "id": "#c:crops/parsley",
+      "required": false
+    },
+    {
+      "id": "#c:herbs",
+      "required": false
+    }
+  ]
+}

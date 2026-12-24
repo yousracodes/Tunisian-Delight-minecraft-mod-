@@ -4,6 +4,8 @@ import com.tunisiandelight.TunisianDelight;
 import com.tunisiandelight.block.ChickpeaCropBlock;
 import com.tunisiandelight.block.DryingRackBlock;
 import com.tunisiandelight.block.FoodTrayBlock;
+import com.tunisiandelight.block.DateClusterBlock;
+import com.tunisiandelight.block.DatePalmSaplingBlock;
 import com.tunisiandelight.block.FruitingOliveLeavesBlock;
 import com.tunisiandelight.block.KanounBlock;
 import com.tunisiandelight.block.KeskesBlock;
@@ -18,7 +20,9 @@ import com.tunisiandelight.block.SemolinaSieveBlock;
 import com.tunisiandelight.block.SorghumCropBlock;
 import com.tunisiandelight.block.TabounaOvenBlock;
 import com.tunisiandelight.block.TunisianTajineBlock;
+import com.tunisiandelight.block.MakroudhDoughBlock;
 import com.tunisiandelight.block.YoyoDoughBlock;
+import com.tunisiandelight.worldgen.DatePalmTreeGrower;
 import com.tunisiandelight.worldgen.OliveTreeGrower;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.Block;
@@ -70,6 +74,9 @@ public class ModBlocks {
 
     public static final RegistryObject<Block> YOYO_TRAY = BLOCKS.register("yoyo_tray",
             () -> foodTray(ModItems.YOYO, ModItems.YOYO_TRAY));
+
+    public static final RegistryObject<Block> KEFTA_TRAY = BLOCKS.register("kefta_tray",
+            () -> foodTray(ModItems.KEFTA, ModItems.KEFTA_TRAY));
 
     private static FoodTrayBlock foodTray(RegistryObject<Item> serving, RegistryObject<Item> trayItem) {
         return new FoodTrayBlock(BlockBehaviour.Properties.of()
@@ -145,6 +152,15 @@ public class ModBlocks {
                     .noOcclusion()
                     .pushReaction(PushReaction.DESTROY)));
 
+    // The flat Yoyo Dough sheet filled with Dried Dates: roll 2x, then cut 4 Raw Makroudh with a knife
+    public static final RegistryObject<Block> MAKROUDH_DOUGH = BLOCKS.register("makroudh_dough",
+            () -> new MakroudhDoughBlock(BlockBehaviour.Properties.of()
+                    .mapColor(MapColor.SAND)
+                    .strength(0.2F)
+                    .sound(SoundType.WOOL)
+                    .noOcclusion()
+                    .pushReaction(PushReaction.DESTROY)));
+
     // Farmland Crops (4): Mloukhia, Pepper, Sorghum, Chickpea
     public static final RegistryObject<Block> MLOUKHIA_CROP = BLOCKS.register("mloukhia_crop",
             () -> new MloukhiaCropBlock(BlockBehaviour.Properties.copy(Blocks.WHEAT)));
@@ -173,6 +189,28 @@ public class ModBlocks {
 
     public static final RegistryObject<Block> OLIVE_SAPLING = BLOCKS.register("olive_sapling",
             () -> new SaplingBlock(new OliveTreeGrower(), BlockBehaviour.Properties.copy(Blocks.OAK_SAPLING)));
+
+    // Date Palm (desert): fronds carry hanging Date Clusters that ripen and can be picked
+    public static final RegistryObject<Block> DATE_PALM_LOG = BLOCKS.register("date_palm_log",
+            () -> new RotatedPillarBlock(BlockBehaviour.Properties.copy(Blocks.JUNGLE_LOG)
+                    .mapColor(MapColor.TERRACOTTA_BROWN)));
+
+    public static final RegistryObject<Block> DATE_PALM_FRONDS = BLOCKS.register("date_palm_fronds",
+            () -> new LeavesBlock(BlockBehaviour.Properties.copy(Blocks.JUNGLE_LEAVES)
+                    .mapColor(MapColor.PLANT)));
+
+    public static final RegistryObject<Block> DATE_CLUSTER = BLOCKS.register("date_cluster",
+            () -> new DateClusterBlock(BlockBehaviour.Properties.of()
+                    .mapColor(MapColor.TERRACOTTA_ORANGE)
+                    .strength(0.2F)
+                    .sound(SoundType.CROP)
+                    .noCollission()
+                    .noOcclusion()
+                    .randomTicks()
+                    .pushReaction(PushReaction.DESTROY)));
+
+    public static final RegistryObject<Block> DATE_PALM_SAPLING = BLOCKS.register("date_palm_sapling",
+            () -> new DatePalmSaplingBlock(new DatePalmTreeGrower(), BlockBehaviour.Properties.copy(Blocks.JUNGLE_SAPLING)));
 
     public static void register(IEventBus eventBus) {
         BLOCKS.register(eventBus);

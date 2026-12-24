@@ -1,0 +1,13 @@
+{
+  "type": "tunisiandelight:add_item",
+  "conditions": [
+    {
+      "condition": "forge:loot_table_id",
+      "loot_table_id": "minecraft:chests/desert_pyramid"
+    }
+  ],
+  "item": "tunisiandelight:date",
+  "chance": 0.4,
+  "min_count": 1,
+  "max_count": 4
+}

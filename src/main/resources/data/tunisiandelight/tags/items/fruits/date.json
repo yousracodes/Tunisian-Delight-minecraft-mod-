@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "tunisiandelight:date",
+    {
+      "id": "#forge:fruits/date",
+      "required": false
+    },
+    {
+      "id": "#c:fruits/date",
+      "required": false
+    }
+  ]
+}

@@ -5,6 +5,7 @@ import com.tunisiandelight.registry.ModBlockEntities;
 import com.tunisiandelight.registry.ModBlocks;
 import com.tunisiandelight.registry.ModCreativeTabs;
 import com.tunisiandelight.registry.ModItems;
+import com.tunisiandelight.registry.ModFeatures;
 import com.tunisiandelight.registry.ModLootModifiers;
 import com.tunisiandelight.registry.ModMenuTypes;
 import net.minecraft.world.level.block.ComposterBlock;
@@ -29,6 +30,7 @@ public class TunisianDelight {
         ModCreativeTabs.register(modEventBus);
         ModMenuTypes.register(modEventBus);
         ModLootModifiers.register(modEventBus);
+        ModFeatures.register(modEventBus);
 
         modEventBus.addListener(this::commonSetup);
 

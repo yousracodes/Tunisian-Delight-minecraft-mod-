@@ -1,0 +1,8 @@
+{
+  "type": "forge:add_features",
+  "biomes": [
+    "minecraft:desert"
+  ],
+  "features": "tunisiandelight:date_palm_placed",
+  "step": "vegetal_decoration"
+}

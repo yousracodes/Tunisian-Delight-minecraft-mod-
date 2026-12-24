@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "tunisiandelight:dried_date",
+    {
+      "id": "#forge:dried_fruits/date",
+      "required": false
+    },
+    {
+      "id": "#c:dried_fruits/date",
+      "required": false
+    }
+  ]
+}

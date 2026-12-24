@@ -1,0 +1,23 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:wheat",
+    "tunisiandelight:fine_flour",
+    {
+      "id": "#forge:flour",
+      "required": false
+    },
+    {
+      "id": "#forge:flour/wheat",
+      "required": false
+    },
+    {
+      "id": "#c:flour",
+      "required": false
+    },
+    {
+      "id": "#c:flours/wheat",
+      "required": false
+    }
+  ]
+}

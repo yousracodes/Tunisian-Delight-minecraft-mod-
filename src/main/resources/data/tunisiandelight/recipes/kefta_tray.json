@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "food",
+  "ingredients": [
+    {
+      "item": "tunisiandelight:kefta"
+    },
+    {
+      "item": "tunisiandelight:kefta"
+    },
+    {
+      "item": "tunisiandelight:kefta"
+    },
+    {
+      "item": "tunisiandelight:kefta"
+    },
+    {
+      "item": "minecraft:bowl"
+    }
+  ],
+  "result": {
+    "item": "tunisiandelight:kefta_tray"
+  }
+}

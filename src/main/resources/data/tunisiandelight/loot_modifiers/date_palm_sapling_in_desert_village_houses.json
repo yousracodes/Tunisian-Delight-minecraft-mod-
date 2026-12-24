@@ -1,0 +1,11 @@
+{
+  "type": "tunisiandelight:add_item",
+  "conditions": [
+    {
+      "condition": "forge:loot_table_id",
+      "loot_table_id": "minecraft:chests/village/village_desert_house"
+    }
+  ],
+  "item": "tunisiandelight:date_palm_sapling",
+  "chance": 0.2
+}
