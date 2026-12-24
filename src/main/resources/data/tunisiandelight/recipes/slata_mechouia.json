@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "food",
+  "ingredients": [
+    {
+      "item": "tunisiandelight:grilled_pepper"
+    },
+    {
+      "item": "tunisiandelight:grilled_pepper"
+    },
+    {
+      "item": "tunisiandelight:grilled_tomato"
+    },
+    {
+      "item": "minecraft:bowl"
+    },
+    {
+      "tag": "tunisiandelight:cooking_oil"
+    }
+  ],
+  "result": {
+    "item": "tunisiandelight:slata_mechouia"
+  }
+}

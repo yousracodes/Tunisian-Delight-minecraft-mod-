@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:campfire_cooking",
+  "category": "food",
+  "ingredient": {
+    "tag": "forge:crops/pepper"
+  },
+  "result": "tunisiandelight:grilled_pepper",
+  "experience": 0.35,
+  "cookingtime": 600
+}

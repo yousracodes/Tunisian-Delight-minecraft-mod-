@@ -106,6 +106,15 @@ public class ModItems {
             () -> new Item(new Item.Properties().food(new FoodProperties.Builder()
                     .nutrition(2).saturationMod(0.35F).build())));
 
+    // Charred on the kanoun (or a smoker / campfire) for Slata Mechouia
+    public static final RegistryObject<Item> GRILLED_PEPPER = ITEMS.register("grilled_pepper",
+            () -> new Item(new Item.Properties().food(new FoodProperties.Builder()
+                    .nutrition(1).saturationMod(0.3F).build())));
+
+    public static final RegistryObject<Item> GRILLED_TOMATO = ITEMS.register("grilled_tomato",
+            () -> new Item(new Item.Properties().food(new FoodProperties.Builder()
+                    .nutrition(1).saturationMod(0.3F).build())));
+
     public static final RegistryObject<Item> SORGHUM_SEEDS = ITEMS.register("sorghum_seeds",
             () -> new ItemNameBlockItem(ModBlocks.SORGHUM_CROP.get(), new Item.Properties()));
 

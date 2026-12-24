@@ -1,0 +1,48 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_grilled_pepper": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "tunisiandelight:grilled_pepper"
+            ]
+          }
+        ]
+      }
+    },
+    "has_grilled_tomato": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "tunisiandelight:grilled_tomato"
+            ]
+          }
+        ]
+      }
+    },
+    "has_the_recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipe": "tunisiandelight:slata_mechouia"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_grilled_pepper",
+      "has_grilled_tomato",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tunisiandelight:slata_mechouia"
+    ]
+  },
+  "sends_telemetry_event": false
+}
