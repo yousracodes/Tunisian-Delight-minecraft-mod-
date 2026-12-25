@@ -1,0 +1,184 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:alternatives",
+          "children": [
+            {
+              "type": "minecraft:item",
+              "name": "tunisiandelight:full_harissa_jar",
+              "conditions": [
+                {
+                  "condition": "minecraft:block_state_property",
+                  "block": "tunisiandelight:harissa_jar",
+                  "properties": {
+                    "amount": "4",
+                    "arbi": "false"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "tunisiandelight:full_harissa_arbi_jar",
+              "conditions": [
+                {
+                  "condition": "minecraft:block_state_property",
+                  "block": "tunisiandelight:harissa_jar",
+                  "properties": {
+                    "amount": "4",
+                    "arbi": "true"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "tunisiandelight:harissa_jar"
+            }
+          ]
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "tunisiandelight:harissa",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": 2,
+              "conditions": [
+                {
+                  "condition": "minecraft:block_state_property",
+                  "block": "tunisiandelight:harissa_jar",
+                  "properties": {
+                    "amount": "2"
+                  }
+                }
+              ]
+            },
+            {
+              "function": "minecraft:set_count",
+              "count": 3,
+              "conditions": [
+                {
+                  "condition": "minecraft:block_state_property",
+                  "block": "tunisiandelight:harissa_jar",
+                  "properties": {
+                    "amount": "3"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:block_state_property",
+          "block": "tunisiandelight:harissa_jar",
+          "properties": {
+            "arbi": "false"
+          }
+        },
+        {
+          "condition": "minecraft:inverted",
+          "term": {
+            "condition": "minecraft:block_state_property",
+            "block": "tunisiandelight:harissa_jar",
+            "properties": {
+              "amount": "0"
+            }
+          }
+        },
+        {
+          "condition": "minecraft:inverted",
+          "term": {
+            "condition": "minecraft:block_state_property",
+            "block": "tunisiandelight:harissa_jar",
+            "properties": {
+              "amount": "4"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "tunisiandelight:harissa_arbi",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": 2,
+              "conditions": [
+                {
+                  "condition": "minecraft:block_state_property",
+                  "block": "tunisiandelight:harissa_jar",
+                  "properties": {
+                    "amount": "2"
+                  }
+                }
+              ]
+            },
+            {
+              "function": "minecraft:set_count",
+              "count": 3,
+              "conditions": [
+                {
+                  "condition": "minecraft:block_state_property",
+                  "block": "tunisiandelight:harissa_jar",
+                  "properties": {
+                    "amount": "3"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:block_state_property",
+          "block": "tunisiandelight:harissa_jar",
+          "properties": {
+            "arbi": "true"
+          }
+        },
+        {
+          "condition": "minecraft:inverted",
+          "term": {
+            "condition": "minecraft:block_state_property",
+            "block": "tunisiandelight:harissa_jar",
+            "properties": {
+              "amount": "0"
+            }
+          }
+        },
+        {
+          "condition": "minecraft:inverted",
+          "term": {
+            "condition": "minecraft:block_state_property",
+            "block": "tunisiandelight:harissa_jar",
+            "properties": {
+              "amount": "4"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

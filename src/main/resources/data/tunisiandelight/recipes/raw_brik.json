@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "food",
+  "ingredients": [
+    {
+      "item": "tunisiandelight:malsouka"
+    },
+    {
+      "tag": "forge:eggs"
+    },
+    {
+      "tag": "tunisiandelight:brik/meat"
+    },
+    {
+      "tag": "tunisiandelight:brik/potato"
+    },
+    {
+      "tag": "tunisiandelight:brik/greens"
+    }
+  ],
+  "result": {
+    "item": "tunisiandelight:raw_brik"
+  }
+}

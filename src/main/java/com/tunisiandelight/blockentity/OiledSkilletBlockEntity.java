@@ -215,7 +215,7 @@ public class OiledSkilletBlockEntity extends BlockEntity {
         if (input.is(ModItems.RAW_MAKROUDH.get())) {
             return new ItemStack(ModItems.MAKROUDH.get());
         }
-        if (input.is(ModItems.MALSOUKA.get())) {
+        if (input.is(ModItems.RAW_BRIK.get())) {
             return new ItemStack(ModItems.EGG_BRIK.get());
         }
         if (input.is(ModItems.RAW_FRICASSE.get())) {

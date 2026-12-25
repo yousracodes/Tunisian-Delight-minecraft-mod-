@@ -71,6 +71,9 @@ public class DryingRackBlockEntity extends BlockEntity {
         if (stack.is(ModTags.DATE)) {
             return new ItemStack(ModItems.DRIED_DATE.get());
         }
+        if (stack.is(ModTags.RED_PEPPER)) {
+            return new ItemStack(ModItems.DRIED_RED_PEPPER.get());
+        }
         Item result = Map.<Item, Item>of(
                 ModItems.MLOUKHIA_LEAVES.get(), ModItems.DRIED_MLOUKHIA_LEAVES.get()
         ).get(stack.getItem());

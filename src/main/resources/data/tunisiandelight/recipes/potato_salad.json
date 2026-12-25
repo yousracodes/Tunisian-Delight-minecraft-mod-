@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "food",
+  "ingredients": [
+    {
+      "item": "minecraft:baked_potato"
+    },
+    {
+      "item": "minecraft:baked_potato"
+    },
+    {
+      "tag": "forge:crops/onion"
+    },
+    {
+      "tag": "tunisiandelight:kefta/greens"
+    },
+    {
+      "tag": "tunisiandelight:cooking_oil"
+    },
+    {
+      "item": "minecraft:bowl"
+    }
+  ],
+  "result": {
+    "item": "tunisiandelight:potato_salad"
+  }
+}

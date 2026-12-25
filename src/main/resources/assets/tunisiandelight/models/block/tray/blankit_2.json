@@ -1,0 +1,250 @@
+{
+  "parent": "minecraft:block/block",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "toast": "tunisiandelight:block/plated/toast",
+    "toast_crust": "tunisiandelight:block/plated/toast_crust",
+    "harissa_spread": "tunisiandelight:block/plated/harissa_spread",
+    "tuna": "tunisiandelight:block/plated/tuna",
+    "olive": "tunisiandelight:block/plated/olive",
+    "particle": "tunisiandelight:block/plated/toast"
+  },
+  "elements": [
+    {
+      "from": [
+        8.5,
+        2,
+        2.5
+      ],
+      "to": [
+        13.5,
+        3.4,
+        7.5
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            8.5,
+            12.6,
+            13.5,
+            14.0
+          ],
+          "texture": "#toast_crust"
+        },
+        "south": {
+          "uv": [
+            8.5,
+            12.6,
+            13.5,
+            14.0
+          ],
+          "texture": "#toast_crust"
+        },
+        "east": {
+          "uv": [
+            2.5,
+            12.6,
+            7.5,
+            14.0
+          ],
+          "texture": "#toast_crust"
+        },
+        "west": {
+          "uv": [
+            2.5,
+            12.6,
+            7.5,
+            14.0
+          ],
+          "texture": "#toast_crust"
+        },
+        "up": {
+          "uv": [
+            8.5,
+            2.5,
+            13.5,
+            7.5
+          ],
+          "texture": "#toast"
+        }
+      }
+    },
+    {
+      "from": [
+        9.0,
+        3.4,
+        3.0
+      ],
+      "to": [
+        13.0,
+        3.8,
+        7.0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            9.0,
+            12.2,
+            13.0,
+            12.6
+          ],
+          "texture": "#harissa_spread"
+        },
+        "south": {
+          "uv": [
+            9.0,
+            12.2,
+            13.0,
+            12.6
+          ],
+          "texture": "#harissa_spread"
+        },
+        "east": {
+          "uv": [
+            3.0,
+            12.2,
+            7.0,
+            12.6
+          ],
+          "texture": "#harissa_spread"
+        },
+        "west": {
+          "uv": [
+            3.0,
+            12.2,
+            7.0,
+            12.6
+          ],
+          "texture": "#harissa_spread"
+        },
+        "up": {
+          "uv": [
+            9.0,
+            3.0,
+            13.0,
+            7.0
+          ],
+          "texture": "#harissa_spread"
+        }
+      }
+    },
+    {
+      "from": [
+        9.299999999999999,
+        3.8,
+        3.7
+      ],
+      "to": [
+        12.1,
+        4.7,
+        6.3
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            9.3,
+            11.3,
+            12.1,
+            12.2
+          ],
+          "texture": "#tuna"
+        },
+        "south": {
+          "uv": [
+            9.3,
+            11.3,
+            12.1,
+            12.2
+          ],
+          "texture": "#tuna"
+        },
+        "east": {
+          "uv": [
+            3.7,
+            11.3,
+            6.3,
+            12.2
+          ],
+          "texture": "#tuna"
+        },
+        "west": {
+          "uv": [
+            3.7,
+            11.3,
+            6.3,
+            12.2
+          ],
+          "texture": "#tuna"
+        },
+        "up": {
+          "uv": [
+            9.3,
+            3.7,
+            12.1,
+            6.3
+          ],
+          "texture": "#tuna"
+        }
+      }
+    },
+    {
+      "from": [
+        10.1,
+        4.7,
+        4.4
+      ],
+      "to": [
+        11.299999999999999,
+        5.7,
+        5.6
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            10.1,
+            10.3,
+            11.3,
+            11.3
+          ],
+          "texture": "#olive"
+        },
+        "south": {
+          "uv": [
+            10.1,
+            10.3,
+            11.3,
+            11.3
+          ],
+          "texture": "#olive"
+        },
+        "east": {
+          "uv": [
+            4.4,
+            10.3,
+            5.6,
+            11.3
+          ],
+          "texture": "#olive"
+        },
+        "west": {
+          "uv": [
+            4.4,
+            10.3,
+            5.6,
+            11.3
+          ],
+          "texture": "#olive"
+        },
+        "up": {
+          "uv": [
+            10.1,
+            4.4,
+            11.3,
+            5.6
+          ],
+          "texture": "#olive"
+        }
+      }
+    }
+  ]
+}

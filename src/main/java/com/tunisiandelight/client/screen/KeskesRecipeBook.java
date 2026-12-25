@@ -56,7 +56,7 @@ public final class KeskesRecipeBook {
 
     /** Built each time the screen opens, so tag contents follow the world's datapacks. */
     public static List<Entry> build() {
-        int servings = KeskesBlockEntity.MAX_GRAIN_PORTIONS * KeskesBlockEntity.SERVINGS_PER_GRAIN;
+        int servings = KeskesBlockEntity.MAX_SERVINGS;
         ItemStack[] couscous = grain(ModItems.RAW_COUSCOUS.get());
         ItemStack[] rice = withCount(tag(ForgeTags.GRAIN_RICE));
         ItemStack[] nwasser = grain(ModItems.RAW_NWASSER.get());

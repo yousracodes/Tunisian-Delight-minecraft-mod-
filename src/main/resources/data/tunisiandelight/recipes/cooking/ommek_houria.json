@@ -1,0 +1,29 @@
+{
+  "type": "farmersdelight:cooking",
+  "recipe_book_tab": "meals",
+  "ingredients": [
+    {
+      "item": "minecraft:carrot"
+    },
+    {
+      "item": "minecraft:carrot"
+    },
+    {
+      "tag": "tunisiandelight:harissa"
+    },
+    {
+      "tag": "forge:eggs"
+    },
+    {
+      "tag": "tunisiandelight:cooking_oil"
+    }
+  ],
+  "result": {
+    "item": "tunisiandelight:ommek_houria"
+  },
+  "container": {
+    "item": "minecraft:bowl"
+  },
+  "experience": 1.0,
+  "cookingtime": 200
+}

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "food",
+  "ingredients": [
+    {
+      "item": "tunisiandelight:blankit_salad_piece"
+    },
+    {
+      "item": "tunisiandelight:blankit_salad_piece"
+    },
+    {
+      "item": "tunisiandelight:blankit_salad_piece"
+    },
+    {
+      "item": "tunisiandelight:blankit_salad_piece"
+    }
+  ],
+  "result": {
+    "item": "tunisiandelight:blankit_salad"
+  }
+}

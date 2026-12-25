@@ -2,6 +2,7 @@ package com.tunisiandelight.registry;
 
 import com.tunisiandelight.TunisianDelight;
 import com.tunisiandelight.block.ChickpeaCropBlock;
+import com.tunisiandelight.block.HarissaJarBlock;
 import com.tunisiandelight.block.DryingRackBlock;
 import com.tunisiandelight.block.FoodTrayBlock;
 import com.tunisiandelight.block.DateClusterBlock;
@@ -11,6 +12,7 @@ import com.tunisiandelight.block.KanounBlock;
 import com.tunisiandelight.block.KeskesBlock;
 import com.tunisiandelight.block.MloukhiaCropBlock;
 import com.tunisiandelight.block.MortarBlock;
+import com.tunisiandelight.block.MalsoukaSkilletBlock;
 import com.tunisiandelight.block.OiledSkilletBlock;
 import com.tunisiandelight.block.OliveOilBottleBlock;
 import com.tunisiandelight.block.PepperCropBlock;
@@ -19,6 +21,7 @@ import com.tunisiandelight.block.PlatedFoodBlock;
 import com.tunisiandelight.block.SemolinaSieveBlock;
 import com.tunisiandelight.block.SorghumCropBlock;
 import com.tunisiandelight.block.TabounaOvenBlock;
+import com.tunisiandelight.block.TunisianPlateBlock;
 import com.tunisiandelight.block.TunisianTajineBlock;
 import com.tunisiandelight.block.MakroudhDoughBlock;
 import com.tunisiandelight.block.YoyoDoughBlock;
@@ -65,6 +68,14 @@ public class ModBlocks {
                     .sound(SoundType.WOOL)
                     .noOcclusion()));
 
+    // Shared platter of salads, eaten straight from the block
+    public static final RegistryObject<Block> TUNISIAN_PLATE = BLOCKS.register("tunisian_plate",
+            () -> new TunisianPlateBlock(BlockBehaviour.Properties.of()
+                    .mapColor(MapColor.TERRACOTTA_WHITE)
+                    .strength(0.5F)
+                    .sound(SoundType.DECORATED_POT)
+                    .noOcclusion()));
+
     // Packed food trays: 4 servings on a plate (crafted from 4 servings + a bowl)
     public static final RegistryObject<Block> FRICASSE_TRAY = BLOCKS.register("fricasse_tray",
             () -> foodTray(ModItems.FRICASSE, ModItems.FRICASSE_TRAY));
@@ -78,12 +89,20 @@ public class ModBlocks {
     public static final RegistryObject<Block> KEFTA_TRAY = BLOCKS.register("kefta_tray",
             () -> foodTray(ModItems.KEFTA, ModItems.KEFTA_TRAY));
 
+    // Crafted from 4 pieces alone, so it gives no bowl back
+    public static final RegistryObject<Block> BLANKIT_SALAD = BLOCKS.register("blankit_salad",
+            () -> foodTray(ModItems.BLANKIT_SALAD_PIECE, ModItems.BLANKIT_SALAD, false));
+
     private static FoodTrayBlock foodTray(RegistryObject<Item> serving, RegistryObject<Item> trayItem) {
+        return foodTray(serving, trayItem, true);
+    }
+
+    private static FoodTrayBlock foodTray(RegistryObject<Item> serving, RegistryObject<Item> trayItem, boolean returnsBowl) {
         return new FoodTrayBlock(BlockBehaviour.Properties.of()
                 .mapColor(MapColor.TERRACOTTA_WHITE)
                 .strength(0.5F)
                 .sound(SoundType.DECORATED_POT)
-                .noOcclusion(), serving, trayItem);
+                .noOcclusion(), serving, trayItem, returnsBowl);
     }
 
     public static final RegistryObject<Block> PLATED_FOOD = BLOCKS.register("plated_food",
@@ -98,6 +117,21 @@ public class ModBlocks {
                     .mapColor(MapColor.METAL)
                     .strength(0.5F, 6.0F)
                     .sound(SoundType.LANTERN)
+                    .noOcclusion()));
+
+    // A plain skillet with Malsouka dough being dabbed on it (made by MalsoukaDabEvents, no item)
+    public static final RegistryObject<Block> MALSOUKA_SKILLET = BLOCKS.register("malsouka_skillet",
+            () -> new MalsoukaSkilletBlock(BlockBehaviour.Properties.of()
+                    .mapColor(MapColor.METAL)
+                    .strength(0.5F, 6.0F)
+                    .sound(SoundType.LANTERN)
+                    .noOcclusion()));
+
+    public static final RegistryObject<Block> HARISSA_JAR = BLOCKS.register("harissa_jar",
+            () -> new HarissaJarBlock(BlockBehaviour.Properties.of()
+                    .mapColor(MapColor.COLOR_RED)
+                    .strength(0.3F)
+                    .sound(SoundType.GLASS)
                     .noOcclusion()));
 
     public static final RegistryObject<Block> OLIVE_OIL = BLOCKS.register("olive_oil",

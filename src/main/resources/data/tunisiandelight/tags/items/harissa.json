@@ -1,0 +1,15 @@
+{
+  "replace": false,
+  "values": [
+    "tunisiandelight:harissa",
+    "tunisiandelight:harissa_arbi",
+    {
+      "id": "#forge:harissa",
+      "required": false
+    },
+    {
+      "id": "#c:harissa",
+      "required": false
+    }
+  ]
+}

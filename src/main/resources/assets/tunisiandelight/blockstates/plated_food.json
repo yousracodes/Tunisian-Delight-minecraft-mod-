@@ -2,7 +2,7 @@
   "multipart": [
     {
       "when": {
-        "dish": "khobz_tabouna|mlawi|egg_brik|tunisian_tajine_slice|fricasse|lamb_couscous|chicken_couscous|fish_couscous|vegetable_couscous|ommek_houria|slata_mechouia|makroudh|yoyo|rouz_jerbi|rouz_jerbi_chicken|chicken_nwasser|kefta"
+        "dish": "khobz_tabouna|mlawi|egg_brik|tunisian_tajine_slice|fricasse|lamb_couscous|chicken_couscous|fish_couscous|vegetable_couscous|ommek_houria|slata_mechouia|makroudh|yoyo|rouz_jerbi|rouz_jerbi_chicken|chicken_nwasser|kefta|potato_salad|blankit_salad_piece|rice_salad|harissa_bread"
       },
       "apply": {
         "model": "tunisiandelight:block/plated_food"
@@ -824,6 +824,162 @@
       },
       "apply": {
         "model": "tunisiandelight:block/plated/kefta",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "dish": "potato_salad",
+        "facing": "north"
+      },
+      "apply": {
+        "model": "tunisiandelight:block/plated/potato_salad"
+      }
+    },
+    {
+      "when": {
+        "dish": "potato_salad",
+        "facing": "east"
+      },
+      "apply": {
+        "model": "tunisiandelight:block/plated/potato_salad",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "dish": "potato_salad",
+        "facing": "south"
+      },
+      "apply": {
+        "model": "tunisiandelight:block/plated/potato_salad",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "dish": "potato_salad",
+        "facing": "west"
+      },
+      "apply": {
+        "model": "tunisiandelight:block/plated/potato_salad",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "dish": "blankit_salad_piece",
+        "facing": "north"
+      },
+      "apply": {
+        "model": "tunisiandelight:block/plated/blankit_salad_piece"
+      }
+    },
+    {
+      "when": {
+        "dish": "blankit_salad_piece",
+        "facing": "east"
+      },
+      "apply": {
+        "model": "tunisiandelight:block/plated/blankit_salad_piece",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "dish": "blankit_salad_piece",
+        "facing": "south"
+      },
+      "apply": {
+        "model": "tunisiandelight:block/plated/blankit_salad_piece",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "dish": "blankit_salad_piece",
+        "facing": "west"
+      },
+      "apply": {
+        "model": "tunisiandelight:block/plated/blankit_salad_piece",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "dish": "rice_salad",
+        "facing": "north"
+      },
+      "apply": {
+        "model": "tunisiandelight:block/plated/rice_salad"
+      }
+    },
+    {
+      "when": {
+        "dish": "rice_salad",
+        "facing": "east"
+      },
+      "apply": {
+        "model": "tunisiandelight:block/plated/rice_salad",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "dish": "rice_salad",
+        "facing": "south"
+      },
+      "apply": {
+        "model": "tunisiandelight:block/plated/rice_salad",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "dish": "rice_salad",
+        "facing": "west"
+      },
+      "apply": {
+        "model": "tunisiandelight:block/plated/rice_salad",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "dish": "harissa_bread",
+        "facing": "north"
+      },
+      "apply": {
+        "model": "tunisiandelight:block/plated/harissa_bread"
+      }
+    },
+    {
+      "when": {
+        "dish": "harissa_bread",
+        "facing": "east"
+      },
+      "apply": {
+        "model": "tunisiandelight:block/plated/harissa_bread",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "dish": "harissa_bread",
+        "facing": "south"
+      },
+      "apply": {
+        "model": "tunisiandelight:block/plated/harissa_bread",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "dish": "harissa_bread",
+        "facing": "west"
+      },
+      "apply": {
+        "model": "tunisiandelight:block/plated/harissa_bread",
         "y": 270
       }
     }

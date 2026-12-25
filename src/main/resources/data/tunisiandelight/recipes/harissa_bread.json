@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "food",
+  "ingredients": [
+    [
+      {
+        "tag": "forge:bread"
+      },
+      {
+        "item": "tunisiandelight:khobz_tabouna"
+      }
+    ],
+    {
+      "tag": "tunisiandelight:harissa"
+    },
+    {
+      "tag": "tunisiandelight:cooking_oil"
+    }
+  ],
+  "result": {
+    "item": "tunisiandelight:harissa_bread"
+  }
+}

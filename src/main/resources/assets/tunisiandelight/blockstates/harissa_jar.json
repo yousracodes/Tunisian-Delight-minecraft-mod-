@@ -1,0 +1,111 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "facing": "north"
+      },
+      "apply": {
+        "model": "tunisiandelight:block/harissa_jar/jar"
+      }
+    },
+    {
+      "when": {
+        "facing": "east"
+      },
+      "apply": {
+        "model": "tunisiandelight:block/harissa_jar/jar",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "south"
+      },
+      "apply": {
+        "model": "tunisiandelight:block/harissa_jar/jar",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "west"
+      },
+      "apply": {
+        "model": "tunisiandelight:block/harissa_jar/jar",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "amount": "1",
+        "arbi": "false"
+      },
+      "apply": {
+        "model": "tunisiandelight:block/harissa_jar/harissa_1"
+      }
+    },
+    {
+      "when": {
+        "amount": "2",
+        "arbi": "false"
+      },
+      "apply": {
+        "model": "tunisiandelight:block/harissa_jar/harissa_2"
+      }
+    },
+    {
+      "when": {
+        "amount": "3",
+        "arbi": "false"
+      },
+      "apply": {
+        "model": "tunisiandelight:block/harissa_jar/harissa_3"
+      }
+    },
+    {
+      "when": {
+        "amount": "4",
+        "arbi": "false"
+      },
+      "apply": {
+        "model": "tunisiandelight:block/harissa_jar/harissa_4"
+      }
+    },
+    {
+      "when": {
+        "amount": "1",
+        "arbi": "true"
+      },
+      "apply": {
+        "model": "tunisiandelight:block/harissa_jar/arbi_1"
+      }
+    },
+    {
+      "when": {
+        "amount": "2",
+        "arbi": "true"
+      },
+      "apply": {
+        "model": "tunisiandelight:block/harissa_jar/arbi_2"
+      }
+    },
+    {
+      "when": {
+        "amount": "3",
+        "arbi": "true"
+      },
+      "apply": {
+        "model": "tunisiandelight:block/harissa_jar/arbi_3"
+      }
+    },
+    {
+      "when": {
+        "amount": "4",
+        "arbi": "true"
+      },
+      "apply": {
+        "model": "tunisiandelight:block/harissa_jar/arbi_4"
+      }
+    }
+  ]
+}

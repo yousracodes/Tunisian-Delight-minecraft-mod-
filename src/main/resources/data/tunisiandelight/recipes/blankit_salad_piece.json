@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "food",
+  "ingredients": [
+    [
+      {
+        "tag": "forge:bread"
+      },
+      {
+        "item": "tunisiandelight:khobz_tabouna"
+      }
+    ],
+    {
+      "tag": "forge:cooked_fishes"
+    },
+    {
+      "tag": "forge:cooked_eggs"
+    },
+    {
+      "tag": "tunisiandelight:fruits/olive"
+    },
+    {
+      "tag": "tunisiandelight:harissa"
+    }
+  ],
+  "result": {
+    "item": "tunisiandelight:blankit_salad_piece",
+    "count": 2
+  }
+}

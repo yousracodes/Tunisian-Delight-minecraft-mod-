@@ -14,6 +14,7 @@ import java.util.Optional;
  */
 public enum PlatedDish implements StringRepresentable {
     KHOBZ_TABOUNA("khobz_tabouna", ModItems.KHOBZ_TABOUNA),
+    HARISSA_BREAD("harissa_bread", ModItems.HARISSA_BREAD),
     MLAWI("mlawi", ModItems.MLAWI),
     EGG_BRIK("egg_brik", ModItems.EGG_BRIK),
     TUNISIAN_TAJINE_SLICE("tunisian_tajine_slice", ModItems.TUNISIAN_TAJINE_SLICE),
@@ -25,6 +26,9 @@ public enum PlatedDish implements StringRepresentable {
     MLOUKHIA("mloukhia", ModItems.MLOUKHIA, true),
     OMMEK_HOURIA("ommek_houria", ModItems.OMMEK_HOURIA),
     SLATA_MECHOUIA("slata_mechouia", ModItems.SLATA_MECHOUIA),
+    POTATO_SALAD("potato_salad", ModItems.POTATO_SALAD),
+    RICE_SALAD("rice_salad", ModItems.RICE_SALAD),
+    BLANKIT_SALAD_PIECE("blankit_salad_piece", ModItems.BLANKIT_SALAD_PIECE),
     LABLEBI("lablebi", ModItems.LABLEBI, true),
     ROUZ_JERBI("rouz_jerbi", ModItems.ROUZ_JERBI),
     ROUZ_JERBI_CHICKEN("rouz_jerbi_chicken", ModItems.ROUZ_JERBI_CHICKEN),

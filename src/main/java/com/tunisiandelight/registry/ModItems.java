@@ -4,6 +4,7 @@ import com.tunisiandelight.TunisianDelight;
 import com.tunisiandelight.block.PlatedDish;
 import com.tunisiandelight.block.PlatedFoodBlock;
 import com.tunisiandelight.blockentity.PlatedFoodBlockEntity;
+import com.tunisiandelight.item.FullHarissaJarItem;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.network.chat.Component;
@@ -57,6 +58,17 @@ public class ModItems {
     public static final RegistryObject<Item> SEMOLINA_SIEVE = ITEMS.register("semolina_sieve",
             () -> new BlockItem(ModBlocks.SEMOLINA_SIEVE.get(), new Item.Properties()));
 
+    // Small glass jar for the kitchen: stores 4 Harissa or 4 Harissa Arbi
+    public static final RegistryObject<Item> HARISSA_JAR = ITEMS.register("harissa_jar",
+            () -> new BlockItem(ModBlocks.HARISSA_JAR.get(), new Item.Properties().stacksTo(16)));
+
+    // The same jar already filled: crafted from an empty jar and 4 harissa of one kind
+    public static final RegistryObject<Item> FULL_HARISSA_JAR = ITEMS.register("full_harissa_jar",
+            () -> new FullHarissaJarItem(ModBlocks.HARISSA_JAR.get(), false, new Item.Properties().stacksTo(16)));
+
+    public static final RegistryObject<Item> FULL_HARISSA_ARBI_JAR = ITEMS.register("full_harissa_arbi_jar",
+            () -> new FullHarissaJarItem(ModBlocks.HARISSA_JAR.get(), true, new Item.Properties().stacksTo(16)));
+
     // Kitchen tools
     public static final RegistryObject<Item> WOODEN_SPOON = ITEMS.register("wooden_spoon",
             () -> new Item(new Item.Properties().stacksTo(1)));
@@ -106,7 +118,7 @@ public class ModItems {
             () -> new Item(new Item.Properties().food(new FoodProperties.Builder()
                     .nutrition(2).saturationMod(0.35F).build())));
 
-    // Charred on the kanoun (or a smoker / campfire) for Slata Mechouia
+    // Charred on the kanoun (or a smoker / campfire) for Mechouia Salad
     public static final RegistryObject<Item> GRILLED_PEPPER = ITEMS.register("grilled_pepper",
             () -> new Item(new Item.Properties().food(new FoodProperties.Builder()
                     .nutrition(1).saturationMod(0.3F).build())));
@@ -114,6 +126,30 @@ public class ModItems {
     public static final RegistryObject<Item> GRILLED_TOMATO = ITEMS.register("grilled_tomato",
             () -> new Item(new Item.Properties().food(new FoodProperties.Builder()
                     .nutrition(1).saturationMod(0.3F).build())));
+
+    // Red peppers boiled in the Cooking Pot; pounded in the Mehres into Harissa
+    public static final RegistryObject<Item> BOILED_RED_PEPPER = ITEMS.register("boiled_red_pepper",
+            () -> new Item(new Item.Properties()) {
+                @Override
+                public void appendHoverText(ItemStack stack, @Nullable Level level, List<Component> tooltip, TooltipFlag flag) {
+                    tooltip.add(Component.translatable("tooltip.tunisiandelight.boiled_red_pepper").withStyle(ChatFormatting.GRAY));
+                }
+            });
+
+    // Red peppers dried in the sun on the Drying Rack; pounded in the Mehres into Harissa Arbi
+    public static final RegistryObject<Item> DRIED_RED_PEPPER = ITEMS.register("dried_red_pepper",
+            () -> new Item(new Item.Properties()) {
+                @Override
+                public void appendHoverText(ItemStack stack, @Nullable Level level, List<Component> tooltip, TooltipFlag flag) {
+                    tooltip.add(Component.translatable("tooltip.tunisiandelight.dried_red_pepper").withStyle(ChatFormatting.GRAY));
+                }
+            });
+
+    public static final RegistryObject<Item> HARISSA = ITEMS.register("harissa",
+            () -> new Item(new Item.Properties()));
+
+    public static final RegistryObject<Item> HARISSA_ARBI = ITEMS.register("harissa_arbi",
+            () -> new Item(new Item.Properties()));
 
     public static final RegistryObject<Item> SORGHUM_SEEDS = ITEMS.register("sorghum_seeds",
             () -> new ItemNameBlockItem(ModBlocks.SORGHUM_CROP.get(), new Item.Properties()));
@@ -182,7 +218,17 @@ public class ModItems {
     public static final RegistryObject<Item> RAW_MHAMMES = ITEMS.register("raw_mhammes",
             () -> new Item(new Item.Properties()));
 
+    // Thin sheet dabbed on a hot, dry skillet: hit it 4 times with Wheat Dough (see MalsoukaDabEvents)
     public static final RegistryObject<Item> MALSOUKA = ITEMS.register("malsouka",
+            () -> new Item(new Item.Properties()) {
+                @Override
+                public void appendHoverText(ItemStack stack, @Nullable Level level, List<Component> tooltip, TooltipFlag flag) {
+                    tooltip.add(Component.translatable("tooltip.tunisiandelight.malsouka").withStyle(ChatFormatting.GRAY));
+                }
+            });
+
+    // Malsouka folded around egg, meat or fish, potato and greens; fry it in the Oiled Skillet
+    public static final RegistryObject<Item> RAW_BRIK = ITEMS.register("raw_brik",
             () -> new Item(new Item.Properties()));
 
     public static final RegistryObject<Item> RAW_MAKROUDH = ITEMS.register("raw_makroudh",
@@ -216,11 +262,15 @@ public class ModItems {
     public static final RegistryObject<Item> KHOBZ_TABOUNA = ITEMS.register("khobz_tabouna",
             () -> plateableFood(6, 0.65F, false, false));
 
+    // Bread spread with either harissa and olive oil
+    public static final RegistryObject<Item> HARISSA_BREAD = ITEMS.register("harissa_bread",
+            () -> plateableFood(7, 0.7F, false, false));
+
     public static final RegistryObject<Item> MLAWI = ITEMS.register("mlawi",
             () -> plateableFood(6, 0.6F, false, false));
 
     public static final RegistryObject<Item> EGG_BRIK = ITEMS.register("egg_brik",
-            () -> plateableFood(8, 0.7F, false, false));
+            () -> plateableFood(10, 0.75F, false, false));
 
     public static final RegistryObject<Item> TUNISIAN_TAJINE_SLICE = ITEMS.register("tunisian_tajine_slice",
             () -> plateableFood(4, 0.6F, false, false));
@@ -269,6 +319,18 @@ public class ModItems {
     public static final RegistryObject<Item> SLATA_MECHOUIA = ITEMS.register("slata_mechouia",
             () -> plateableFood(7, 0.65F, true, false));
 
+    // Potato chunks with onion, greens and olive oil
+    public static final RegistryObject<Item> POTATO_SALAD = ITEMS.register("potato_salad",
+            () -> plateableFood(7, 0.65F, true, false));
+
+    // Cold rice with fish or egg, tomato, greens and olives
+    public static final RegistryObject<Item> RICE_SALAD = ITEMS.register("rice_salad",
+            () -> plateableFood(8, 0.7F, true, false));
+
+    // One toast with harissa, fish, egg and olive (2 per craft); 4 of them make a Blankit Salad
+    public static final RegistryObject<Item> BLANKIT_SALAD_PIECE = ITEMS.register("blankit_salad_piece",
+            () -> plateableFood(5, 0.6F, false, false));
+
     // Chickpea soup over torn bread; placed, it sits in its own deep clay bowl (no plate)
     public static final RegistryObject<Item> LABLEBI = ITEMS.register("lablebi",
             () -> plateableFood(10, 0.75F, true, false));
@@ -292,6 +354,14 @@ public class ModItems {
 
     public static final RegistryObject<Item> KEFTA_TRAY = ITEMS.register("kefta_tray",
             () -> new BlockItem(ModBlocks.KEFTA_TRAY.get(), new Item.Properties().stacksTo(16)));
+
+    // 4 Blankit Salad Pieces on a plate (no bowl needed or returned)
+    public static final RegistryObject<Item> BLANKIT_SALAD = ITEMS.register("blankit_salad",
+            () -> new BlockItem(ModBlocks.BLANKIT_SALAD.get(), new Item.Properties().stacksTo(16)));
+
+    // Big platter of salads to share: place it, then 4 servings are eaten straight from it
+    public static final RegistryObject<Item> TUNISIAN_PLATE = ITEMS.register("tunisian_plate",
+            () -> new BlockItem(ModBlocks.TUNISIAN_PLATE.get(), new Item.Properties().stacksTo(1)));
 
     private static Item plateableFood(int nutrition, float saturation, boolean returnsBowl, boolean fast) {
         return plateableFood(nutrition, saturation, returnsBowl, fast, false);

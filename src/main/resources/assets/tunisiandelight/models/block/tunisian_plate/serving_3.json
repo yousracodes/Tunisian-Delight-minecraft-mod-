@@ -1,0 +1,189 @@
+{
+  "parent": "minecraft:block/block",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "ommek": "tunisiandelight:block/plated/ommek",
+    "egg_white": "tunisiandelight:block/plated/egg_white",
+    "egg_top": "tunisiandelight:block/plated/egg_top",
+    "particle": "tunisiandelight:block/plated/ommek"
+  },
+  "elements": [
+    {
+      "from": [
+        1.2000000000000002,
+        1.5,
+        8.8
+      ],
+      "to": [
+        7.2,
+        2.7,
+        14.8
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            1.2,
+            13.3,
+            7.2,
+            14.5
+          ],
+          "texture": "#ommek"
+        },
+        "south": {
+          "uv": [
+            1.2,
+            13.3,
+            7.2,
+            14.5
+          ],
+          "texture": "#ommek"
+        },
+        "east": {
+          "uv": [
+            8.8,
+            13.3,
+            14.8,
+            14.5
+          ],
+          "texture": "#ommek"
+        },
+        "west": {
+          "uv": [
+            8.8,
+            13.3,
+            14.8,
+            14.5
+          ],
+          "texture": "#ommek"
+        },
+        "up": {
+          "uv": [
+            1.2,
+            8.8,
+            7.2,
+            14.8
+          ],
+          "texture": "#ommek"
+        }
+      }
+    },
+    {
+      "from": [
+        2.1,
+        2.7,
+        9.700000000000001
+      ],
+      "to": [
+        6.300000000000001,
+        3.4000000000000004,
+        13.9
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            2.1,
+            12.6,
+            6.3,
+            13.3
+          ],
+          "texture": "#ommek"
+        },
+        "south": {
+          "uv": [
+            2.1,
+            12.6,
+            6.3,
+            13.3
+          ],
+          "texture": "#ommek"
+        },
+        "east": {
+          "uv": [
+            9.7,
+            12.6,
+            13.9,
+            13.3
+          ],
+          "texture": "#ommek"
+        },
+        "west": {
+          "uv": [
+            9.7,
+            12.6,
+            13.9,
+            13.3
+          ],
+          "texture": "#ommek"
+        },
+        "up": {
+          "uv": [
+            2.1,
+            9.7,
+            6.3,
+            13.9
+          ],
+          "texture": "#ommek"
+        }
+      }
+    },
+    {
+      "from": [
+        3.0,
+        3.4,
+        10.600000000000001
+      ],
+      "to": [
+        5.4,
+        4.4,
+        13.0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            3.0,
+            11.6,
+            5.4,
+            12.6
+          ],
+          "texture": "#egg_white"
+        },
+        "south": {
+          "uv": [
+            3.0,
+            11.6,
+            5.4,
+            12.6
+          ],
+          "texture": "#egg_white"
+        },
+        "east": {
+          "uv": [
+            10.6,
+            11.6,
+            13.0,
+            12.6
+          ],
+          "texture": "#egg_white"
+        },
+        "west": {
+          "uv": [
+            10.6,
+            11.6,
+            13.0,
+            12.6
+          ],
+          "texture": "#egg_white"
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#egg_top"
+        }
+      }
+    }
+  ]
+}

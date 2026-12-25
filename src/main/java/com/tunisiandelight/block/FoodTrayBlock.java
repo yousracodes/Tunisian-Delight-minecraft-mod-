@@ -39,6 +39,7 @@ import java.util.function.Supplier;
  *   <li>Right-click the empty plate to take the bowl back.</li>
  * </ul>
  * Breaking it drops the servings left on it and the bowl (see its loot table).
+ * A tray crafted without a bowl simply disappears when its last serving is taken.
  */
 public class FoodTrayBlock extends Block {
     public static final int MAX_SERVINGS = 4;
@@ -50,11 +51,14 @@ public class FoodTrayBlock extends Block {
 
     private final Supplier<? extends Item> serving;
     private final Supplier<? extends Item> trayItem;
+    private final boolean returnsBowl;
 
-    public FoodTrayBlock(Properties properties, Supplier<? extends Item> serving, Supplier<? extends Item> trayItem) {
+    public FoodTrayBlock(Properties properties, Supplier<? extends Item> serving, Supplier<? extends Item> trayItem,
+                         boolean returnsBowl) {
         super(properties);
         this.serving = serving;
         this.trayItem = trayItem;
+        this.returnsBowl = returnsBowl;
         registerDefaultState(stateDefinition.any().setValue(FACING, Direction.NORTH).setValue(SERVINGS, MAX_SERVINGS));
     }
 
@@ -113,7 +117,11 @@ public class FoodTrayBlock extends Block {
                 level.playSound(null, pos, SoundEvents.ITEM_PICKUP, SoundSource.PLAYERS, 0.6F, 1.0F);
             } else {
                 give(player, new ItemStack(serving.get()));
-                level.setBlock(pos, state.setValue(SERVINGS, servings - 1), Block.UPDATE_ALL);
+                if (servings == 1 && !returnsBowl) {
+                    level.removeBlock(pos, false);
+                } else {
+                    level.setBlock(pos, state.setValue(SERVINGS, servings - 1), Block.UPDATE_ALL);
+                }
                 level.playSound(null, pos, SoundEvents.ITEM_PICKUP, SoundSource.PLAYERS, 0.6F, 1.1F);
             }
         }

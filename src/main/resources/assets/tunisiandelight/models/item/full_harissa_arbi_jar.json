@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "tunisiandelight:item/full_harissa_arbi_jar"
+  }
+}

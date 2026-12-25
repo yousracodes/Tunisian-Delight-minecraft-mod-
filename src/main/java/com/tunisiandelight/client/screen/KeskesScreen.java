@@ -57,7 +57,9 @@ public class KeskesScreen extends AbstractContainerScreen<KeskesMenu> {
 
     public KeskesScreen(KeskesMenu menu, Inventory playerInventory, Component title) {
         super(menu, playerInventory, title);
-        inventoryLabelY = imageHeight - 93;
+        // Clear of the lower pot's frame (rows 12-73 of the panel)
+        titleLabelY = 4;
+        inventoryLabelY = 75;
     }
 
     @Override

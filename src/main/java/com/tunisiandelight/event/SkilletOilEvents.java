@@ -26,6 +26,14 @@ import vectorwing.farmersdelight.common.block.entity.SkilletBlockEntity;
 @Mod.EventBusSubscriber(modid = TunisianDelight.MOD_ID, bus = Mod.EventBusSubscriber.Bus.FORGE)
 public class SkilletOilEvents {
 
+    /** The skillet item (with its enchantments and damage) behind a placed Farmer's Delight skillet. */
+    static ItemStack copySkilletItem(SkilletBlockEntity skillet) {
+        CompoundTag tag = skillet.writeSkilletItem(new CompoundTag());
+        return tag.contains("Skillet")
+                ? ItemStack.of(tag.getCompound("Skillet"))
+                : new ItemStack(vectorwing.farmersdelight.common.registry.ModItems.SKILLET.get());
+    }
+
     @SubscribeEvent
     public static void onRightClickSkillet(PlayerInteractEvent.RightClickBlock event) {
         Level level = event.getLevel();
@@ -47,13 +55,9 @@ public class SkilletOilEvents {
         }
 
         if (!level.isClientSide) {
-            ItemStack savedSkillet = new ItemStack(vectorwing.farmersdelight.common.registry.ModItems.SKILLET.get());
-            if (level.getBlockEntity(pos) instanceof SkilletBlockEntity fdSkillet) {
-                CompoundTag tag = fdSkillet.writeSkilletItem(new CompoundTag());
-                if (tag.contains("Skillet")) {
-                    savedSkillet = ItemStack.of(tag.getCompound("Skillet"));
-                }
-            }
+            ItemStack savedSkillet = level.getBlockEntity(pos) instanceof SkilletBlockEntity fdSkillet
+                    ? copySkilletItem(fdSkillet)
+                    : ItemStack.EMPTY;
 
             BlockState oiledState = ModBlocks.OILED_SKILLET.get().defaultBlockState()
                     .setValue(OiledSkilletBlock.FACING, state.getValue(SkilletBlock.FACING))

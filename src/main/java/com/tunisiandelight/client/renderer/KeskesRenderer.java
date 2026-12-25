@@ -42,7 +42,7 @@ public class KeskesRenderer implements BlockEntityRenderer<KeskesBlockEntity> {
         double moundTop = 0.54D;
         if (!grain.isEmpty() && (keskes.getRawGrainCount() > 0 || keskes.getReadyServings() > 0)) {
             float fullness = keskes.getReadyServings() > 0
-                    ? (keskes.getReadyServings() / 4.0F)
+                    ? Math.min(1.0F, (float) keskes.getReadyServings() / KeskesBlockEntity.MAX_SERVINGS)
                     : (0.45F + 0.55F * keskes.getProgressRatio());
             float bounce = keskes.getFluffBounceAnim() * 0.10F;
             moundTop = 0.56D + fullness * 0.16D + bounce;

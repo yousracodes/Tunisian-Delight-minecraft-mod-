@@ -5,6 +5,7 @@ import com.tunisiandelight.blockentity.DryingRackBlockEntity;
 import com.tunisiandelight.blockentity.KanounBlockEntity;
 import com.tunisiandelight.blockentity.KeskesBlockEntity;
 import com.tunisiandelight.blockentity.MortarBlockEntity;
+import com.tunisiandelight.blockentity.MalsoukaSkilletBlockEntity;
 import com.tunisiandelight.blockentity.OiledSkilletBlockEntity;
 import com.tunisiandelight.blockentity.OlivePressBlockEntity;
 import com.tunisiandelight.blockentity.PlatedFoodBlockEntity;
@@ -35,6 +36,10 @@ public class ModBlockEntities {
     public static final RegistryObject<BlockEntityType<OiledSkilletBlockEntity>> OILED_SKILLET =
             BLOCK_ENTITIES.register("oiled_skillet",
                     () -> BlockEntityType.Builder.of(OiledSkilletBlockEntity::new, ModBlocks.OILED_SKILLET.get()).build(null));
+
+    public static final RegistryObject<BlockEntityType<MalsoukaSkilletBlockEntity>> MALSOUKA_SKILLET =
+            BLOCK_ENTITIES.register("malsouka_skillet",
+                    () -> BlockEntityType.Builder.of(MalsoukaSkilletBlockEntity::new, ModBlocks.MALSOUKA_SKILLET.get()).build(null));
 
     public static final RegistryObject<BlockEntityType<KanounBlockEntity>> KANOUN =
             BLOCK_ENTITIES.register("kanoun",

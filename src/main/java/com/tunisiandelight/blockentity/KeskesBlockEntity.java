@@ -46,7 +46,7 @@ import vectorwing.farmersdelight.common.tag.ForgeTags;
 /**
  * Keskes (couscoussier). The lower pot (Makfoul) holds six stew ingredients and a broth
  * of water, or tomato sauce once a bowl of sauce is stirred into the water. The upper
- * basket steams two portions of raw couscous, rice, raw Nwasser or raw Mhammes. The broth
+ * basket steams one portion of raw couscous, rice, raw Nwasser or raw Mhammes. The broth
  * and the ingredients decide the dish,
  * like the Farmer's Delight Cooking Pot. Everything can be done in the world or through
  * the screen (sneak + empty hand).
@@ -54,8 +54,10 @@ import vectorwing.farmersdelight.common.tag.ForgeTags;
 public class KeskesBlockEntity extends BlockEntity implements MenuProvider {
     public static final int MAX_WATER = 4;
     public static final int INGREDIENT_SLOTS = 6;
-    public static final int MAX_GRAIN_PORTIONS = 2;
-    public static final int SERVINGS_PER_GRAIN = 2;
+    public static final int MAX_GRAIN_PORTIONS = 1;
+    public static final int SERVINGS_PER_GRAIN = 1;
+    /** Bowls in a full batch. */
+    public static final int MAX_SERVINGS = MAX_GRAIN_PORTIONS * SERVINGS_PER_GRAIN;
     public static final int STEAM_TIME_TICKS = 500; // 25 seconds (shorter with wooden spoon fluff!)
 
     // Inventory layout
@@ -451,7 +453,7 @@ public class KeskesBlockEntity extends BlockEntity implements MenuProvider {
     }
 
     private void finishBatch(Item output, ItemStack grain) {
-        int servings = grain.getCount() * SERVINGS_PER_GRAIN; // 2 bowls per grain portion (up to 4)
+        int servings = grain.getCount() * SERVINGS_PER_GRAIN;
         readyGrain = grain.copyWithCount(1);
         for (int i = 0; i < INGREDIENT_SLOTS; i++) {
             readyIngredients.set(i, inventory.getStackInSlot(i).copy());
@@ -818,7 +820,7 @@ public class KeskesBlockEntity extends BlockEntity implements MenuProvider {
 
     public int getComparatorSignal() {
         if (servings() > 0) {
-            return (int) Math.ceil((servings() / 4.0F) * 15.0F);
+            return Math.min(15, servings() * 15 / MAX_SERVINGS);
         }
         if (!inventory.getStackInSlot(BASKET_SLOT).isEmpty()) {
             return 4;

@@ -1,0 +1,191 @@
+{
+  "parent": "minecraft:block/block",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "toast": "tunisiandelight:block/plated/toast",
+    "toast_crust": "tunisiandelight:block/plated/toast_crust",
+    "harissa_spread": "tunisiandelight:block/plated/harissa_spread",
+    "egg_white": "tunisiandelight:block/plated/egg_white",
+    "egg_top": "tunisiandelight:block/plated/egg_top",
+    "particle": "tunisiandelight:block/plated/toast"
+  },
+  "elements": [
+    {
+      "from": [
+        8.5,
+        2,
+        8.5
+      ],
+      "to": [
+        13.5,
+        3.4,
+        13.5
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            8.5,
+            12.6,
+            13.5,
+            14.0
+          ],
+          "texture": "#toast_crust"
+        },
+        "south": {
+          "uv": [
+            8.5,
+            12.6,
+            13.5,
+            14.0
+          ],
+          "texture": "#toast_crust"
+        },
+        "east": {
+          "uv": [
+            8.5,
+            12.6,
+            13.5,
+            14.0
+          ],
+          "texture": "#toast_crust"
+        },
+        "west": {
+          "uv": [
+            8.5,
+            12.6,
+            13.5,
+            14.0
+          ],
+          "texture": "#toast_crust"
+        },
+        "up": {
+          "uv": [
+            8.5,
+            8.5,
+            13.5,
+            13.5
+          ],
+          "texture": "#toast"
+        }
+      }
+    },
+    {
+      "from": [
+        9.0,
+        3.4,
+        9.0
+      ],
+      "to": [
+        13.0,
+        3.8,
+        13.0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            9.0,
+            12.2,
+            13.0,
+            12.6
+          ],
+          "texture": "#harissa_spread"
+        },
+        "south": {
+          "uv": [
+            9.0,
+            12.2,
+            13.0,
+            12.6
+          ],
+          "texture": "#harissa_spread"
+        },
+        "east": {
+          "uv": [
+            9.0,
+            12.2,
+            13.0,
+            12.6
+          ],
+          "texture": "#harissa_spread"
+        },
+        "west": {
+          "uv": [
+            9.0,
+            12.2,
+            13.0,
+            12.6
+          ],
+          "texture": "#harissa_spread"
+        },
+        "up": {
+          "uv": [
+            9.0,
+            9.0,
+            13.0,
+            13.0
+          ],
+          "texture": "#harissa_spread"
+        }
+      }
+    },
+    {
+      "from": [
+        9.7,
+        3.8,
+        9.7
+      ],
+      "to": [
+        12.3,
+        4.8,
+        12.3
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            9.7,
+            11.2,
+            12.3,
+            12.2
+          ],
+          "texture": "#egg_white"
+        },
+        "south": {
+          "uv": [
+            9.7,
+            11.2,
+            12.3,
+            12.2
+          ],
+          "texture": "#egg_white"
+        },
+        "east": {
+          "uv": [
+            9.7,
+            11.2,
+            12.3,
+            12.2
+          ],
+          "texture": "#egg_white"
+        },
+        "west": {
+          "uv": [
+            9.7,
+            11.2,
+            12.3,
+            12.2
+          ],
+          "texture": "#egg_white"
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#egg_top"
+        }
+      }
+    }
+  ]
+}

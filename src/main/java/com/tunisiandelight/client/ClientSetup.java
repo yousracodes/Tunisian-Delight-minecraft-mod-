@@ -3,6 +3,7 @@ package com.tunisiandelight.client;
 import com.tunisiandelight.TunisianDelight;
 import com.tunisiandelight.client.renderer.DryingRackRenderer;
 import com.tunisiandelight.client.renderer.KanounRenderer;
+import com.tunisiandelight.client.renderer.MalsoukaSkilletRenderer;
 import com.tunisiandelight.client.renderer.MortarRenderer;
 import com.tunisiandelight.client.renderer.KeskesRenderer;
 import com.tunisiandelight.client.screen.KanounScreen;
@@ -29,6 +30,7 @@ public class ClientSetup {
         event.registerBlockEntityRenderer(ModBlockEntities.TABOUNA_OVEN.get(), TabounaOvenRenderer::new);
         event.registerBlockEntityRenderer(ModBlockEntities.KESKES.get(), KeskesRenderer::new);
         event.registerBlockEntityRenderer(ModBlockEntities.OILED_SKILLET.get(), OiledSkilletRenderer::new);
+        event.registerBlockEntityRenderer(ModBlockEntities.MALSOUKA_SKILLET.get(), MalsoukaSkilletRenderer::new);
         event.registerBlockEntityRenderer(ModBlockEntities.KANOUN.get(), KanounRenderer::new);
         event.registerBlockEntityRenderer(ModBlockEntities.DRYING_RACK.get(), DryingRackRenderer::new);
         event.registerBlockEntityRenderer(ModBlockEntities.MORTAR.get(), MortarRenderer::new);

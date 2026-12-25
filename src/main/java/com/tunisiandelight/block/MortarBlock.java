@@ -107,7 +107,7 @@ public class MortarBlock extends BaseEntityBlock {
             } else if (!mortar.hasValidRecipe()) {
                 player.displayClientMessage(Component.translatable("message.tunisiandelight.mortar_no_recipe"), true);
             } else {
-                mortar.pound();
+                mortar.pound(player);
             }
         }
         return InteractionResult.sidedSuccess(level.isClientSide);

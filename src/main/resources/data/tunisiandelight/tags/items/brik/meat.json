@@ -1,0 +1,27 @@
+{
+  "replace": false,
+  "values": [
+    "farmersdelight:minced_beef",
+    "farmersdelight:beef_patty",
+    "farmersdelight:mutton_chops",
+    "farmersdelight:chicken_cuts",
+    "#forge:raw_beef",
+    "#forge:cooked_beef",
+    "#forge:raw_mutton",
+    "#forge:cooked_mutton",
+    "#forge:raw_chicken",
+    "#forge:cooked_chicken",
+    "#forge:raw_pork",
+    "#forge:cooked_pork",
+    "#forge:cooked_fishes",
+    "#forge:raw_fishes",
+    {
+      "id": "#c:raw_fishes",
+      "required": false
+    },
+    {
+      "id": "#c:cooked_fishes",
+      "required": false
+    }
+  ]
+}

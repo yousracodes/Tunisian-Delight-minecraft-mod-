@@ -39,8 +39,11 @@ public class MortarBlockEntity extends BlockEntity {
     public static final int POUND_TICKS = 7;
     private static final int EVENT_POUND = 1;
 
-    /** A mortar recipe: an exact set of ingredients (or a whole multiple of it) and a result per set. */
-    public record MortarRecipe(Map<Item, Integer> ingredients, Item result, int resultCount, int hits) {
+    /**
+     * A mortar recipe: an exact set of ingredients (or a whole multiple of it) and a result per set.
+     * A paste fills the bowl and sounds wetter as it comes together; a powder doesn't.
+     */
+    public record MortarRecipe(Map<Item, Integer> ingredients, Item result, int resultCount, int hits, boolean paste) {
     }
 
     private static List<MortarRecipe> recipes;
@@ -49,16 +52,26 @@ public class MortarBlockEntity extends BlockEntity {
     public static List<MortarRecipe> getRecipes() {
         if (recipes == null) {
             recipes = List.of(
-                    recipe(Map.of(ModItems.DRIED_MLOUKHIA_LEAVES, 1), ModItems.MLOUKHIA_POWDER, 1, 4)
+                    recipe(Map.of(ModItems.DRIED_MLOUKHIA_LEAVES, 1), ModItems.MLOUKHIA_POWDER, 1, 4, false),
+                    // Soft boiled peppers: quick to pound
+                    harissa(ModItems.BOILED_RED_PEPPER, ModItems.HARISSA, 2, 5),
+                    // Tough sun-dried peppers: more work, but a bigger batch
+                    harissa(ModItems.DRIED_RED_PEPPER, ModItems.HARISSA_ARBI, 3, 8)
             );
         }
         return recipes;
     }
 
-    private static MortarRecipe recipe(Map<Supplier<? extends Item>, Integer> in, Supplier<? extends Item> out, int count, int hits) {
+    private static MortarRecipe harissa(Supplier<? extends Item> pepper, Supplier<? extends Item> out, int count, int hits) {
+        return recipe(Map.of(pepper, 2, vectorwing.farmersdelight.common.registry.ModItems.ONION, 1, ModItems.OLIVE_OIL, 1),
+                out, count, hits, true);
+    }
+
+    private static MortarRecipe recipe(Map<Supplier<? extends Item>, Integer> in, Supplier<? extends Item> out,
+                                       int count, int hits, boolean paste) {
         Map<Item, Integer> ingredients = new HashMap<>();
         in.forEach((item, n) -> ingredients.put(item.get(), n));
-        return new MortarRecipe(Map.copyOf(ingredients), out.get(), count, hits);
+        return new MortarRecipe(Map.copyOf(ingredients), out.get(), count, hits, paste);
     }
 
     public static boolean isIngredient(ItemStack stack) {
@@ -153,7 +166,7 @@ public class MortarBlockEntity extends BlockEntity {
     }
 
     /** One stroke of the pestle. Returns false if still mid-stroke or there's nothing to grind. */
-    public boolean pound() {
+    public boolean pound(Player player) {
         if (level == null || level.getGameTime() - lastPoundTime < POUND_TICKS) {
             return false;
         }
@@ -167,7 +180,9 @@ public class MortarBlockEntity extends BlockEntity {
         ItemStack sample = firstIngredient();
         hits++;
         level.playSound(null, worldPosition, SoundEvents.ANVIL_LAND, SoundSource.BLOCKS, 0.12F, 1.7F + level.random.nextFloat() * 0.2F);
-        level.playSound(null, worldPosition, SoundEvents.GRAVEL_HIT, SoundSource.BLOCKS, 0.8F, 0.9F);
+        boolean wet = match.recipe().paste() && hits * 2 > match.recipe().hits();
+        level.playSound(null, worldPosition, wet ? SoundEvents.SLIME_BLOCK_HIT : SoundEvents.GRAVEL_HIT,
+                SoundSource.BLOCKS, 0.8F, 0.9F);
         if (level instanceof ServerLevel serverLevel && !sample.isEmpty()) {
             serverLevel.sendParticles(new ItemParticleOption(ParticleTypes.ITEM, sample),
                     worldPosition.getX() + 0.5D, worldPosition.getY() + 0.4D, worldPosition.getZ() + 0.5D,
@@ -176,11 +191,17 @@ public class MortarBlockEntity extends BlockEntity {
 
         if (hits >= match.recipe().hits()) {
             for (int i = 0; i < SLOTS; i++) {
+                // Hand back containers, like the empty olive oil bottle
+                ItemStack container = inventory.getStackInSlot(i).getCraftingRemainingItem();
                 inventory.setStackInSlot(i, ItemStack.EMPTY);
+                if (!container.isEmpty()) {
+                    giveTo(player, container);
+                }
             }
             output = new ItemStack(match.recipe().result(), match.recipe().resultCount() * match.batches());
             hits = 0;
-            level.playSound(null, worldPosition, SoundEvents.SAND_BREAK, SoundSource.BLOCKS, 0.9F, 1.2F);
+            level.playSound(null, worldPosition, match.recipe().paste() ? SoundEvents.SLIME_BLOCK_PLACE : SoundEvents.SAND_BREAK,
+                    SoundSource.BLOCKS, 0.9F, 1.2F);
         }
         sync();
         return true;
@@ -249,6 +270,16 @@ public class MortarBlockEntity extends BlockEntity {
     public float getGrindRatio() {
         Match match = findMatch();
         return match == null ? 0.0F : Math.min(1.0F, hits / (float) match.recipe().hits());
+    }
+
+    /** The paste being pounded or waiting to be collected, or null for powders and an empty bowl. */
+    @Nullable
+    public Item getPaste() {
+        if (!output.isEmpty()) {
+            return getRecipes().stream().anyMatch(r -> r.paste() && output.is(r.result())) ? output.getItem() : null;
+        }
+        Match match = findMatch();
+        return match != null && match.recipe().paste() ? match.recipe().result() : null;
     }
 
     /** Ticks (with partial) since the last pound, for the pestle animation. */

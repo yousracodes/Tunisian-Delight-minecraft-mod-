@@ -1,0 +1,18 @@
+{
+  "type": "farmersdelight:cooking",
+  "recipe_book_tab": "misc",
+  "ingredients": [
+    {
+      "tag": "tunisiandelight:crops/red_pepper"
+    },
+    {
+      "tag": "tunisiandelight:crops/red_pepper"
+    }
+  ],
+  "result": {
+    "item": "tunisiandelight:boiled_red_pepper",
+    "count": 2
+  },
+  "experience": 0.35,
+  "cookingtime": 100
+}

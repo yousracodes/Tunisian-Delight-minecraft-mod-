@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "food",
+  "ingredients": [
+    {
+      "item": "tunisiandelight:harissa"
+    },
+    {
+      "item": "tunisiandelight:harissa"
+    },
+    {
+      "item": "tunisiandelight:harissa"
+    },
+    {
+      "item": "tunisiandelight:harissa"
+    },
+    {
+      "item": "tunisiandelight:harissa_jar"
+    }
+  ],
+  "result": {
+    "item": "tunisiandelight:full_harissa_jar"
+  }
+}

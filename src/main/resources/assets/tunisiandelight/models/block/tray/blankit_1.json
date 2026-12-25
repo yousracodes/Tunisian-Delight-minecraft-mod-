@@ -1,0 +1,260 @@
+{
+  "parent": "minecraft:block/block",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "toast": "tunisiandelight:block/plated/toast",
+    "toast_crust": "tunisiandelight:block/plated/toast_crust",
+    "harissa_spread": "tunisiandelight:block/plated/harissa_spread",
+    "egg_white": "tunisiandelight:block/plated/egg_white",
+    "egg_top": "tunisiandelight:block/plated/egg_top",
+    "parsley": "tunisiandelight:block/plated/parsley",
+    "particle": "tunisiandelight:block/plated/toast"
+  },
+  "elements": [
+    {
+      "from": [
+        2.5,
+        2,
+        2.5
+      ],
+      "to": [
+        7.5,
+        3.4,
+        7.5
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            2.5,
+            12.6,
+            7.5,
+            14.0
+          ],
+          "texture": "#toast_crust"
+        },
+        "south": {
+          "uv": [
+            2.5,
+            12.6,
+            7.5,
+            14.0
+          ],
+          "texture": "#toast_crust"
+        },
+        "east": {
+          "uv": [
+            2.5,
+            12.6,
+            7.5,
+            14.0
+          ],
+          "texture": "#toast_crust"
+        },
+        "west": {
+          "uv": [
+            2.5,
+            12.6,
+            7.5,
+            14.0
+          ],
+          "texture": "#toast_crust"
+        },
+        "up": {
+          "uv": [
+            2.5,
+            2.5,
+            7.5,
+            7.5
+          ],
+          "texture": "#toast"
+        }
+      }
+    },
+    {
+      "from": [
+        3.0,
+        3.4,
+        3.0
+      ],
+      "to": [
+        7.0,
+        3.8,
+        7.0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            3.0,
+            12.2,
+            7.0,
+            12.6
+          ],
+          "texture": "#harissa_spread"
+        },
+        "south": {
+          "uv": [
+            3.0,
+            12.2,
+            7.0,
+            12.6
+          ],
+          "texture": "#harissa_spread"
+        },
+        "east": {
+          "uv": [
+            3.0,
+            12.2,
+            7.0,
+            12.6
+          ],
+          "texture": "#harissa_spread"
+        },
+        "west": {
+          "uv": [
+            3.0,
+            12.2,
+            7.0,
+            12.6
+          ],
+          "texture": "#harissa_spread"
+        },
+        "up": {
+          "uv": [
+            3.0,
+            3.0,
+            7.0,
+            7.0
+          ],
+          "texture": "#harissa_spread"
+        }
+      }
+    },
+    {
+      "from": [
+        3.7,
+        3.8,
+        3.7
+      ],
+      "to": [
+        6.3,
+        4.8,
+        6.3
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            3.7,
+            11.2,
+            6.3,
+            12.2
+          ],
+          "texture": "#egg_white"
+        },
+        "south": {
+          "uv": [
+            3.7,
+            11.2,
+            6.3,
+            12.2
+          ],
+          "texture": "#egg_white"
+        },
+        "east": {
+          "uv": [
+            3.7,
+            11.2,
+            6.3,
+            12.2
+          ],
+          "texture": "#egg_white"
+        },
+        "west": {
+          "uv": [
+            3.7,
+            11.2,
+            6.3,
+            12.2
+          ],
+          "texture": "#egg_white"
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#egg_top"
+        }
+      }
+    },
+    {
+      "from": [
+        7.3,
+        2,
+        7.3
+      ],
+      "to": [
+        8.7,
+        3,
+        8.7
+      ],
+      "rotation": {
+        "angle": 45,
+        "axis": "y",
+        "origin": [
+          8.0,
+          2,
+          8.0
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            7.3,
+            13,
+            8.7,
+            14
+          ],
+          "texture": "#parsley"
+        },
+        "south": {
+          "uv": [
+            7.3,
+            13,
+            8.7,
+            14
+          ],
+          "texture": "#parsley"
+        },
+        "east": {
+          "uv": [
+            7.3,
+            13,
+            8.7,
+            14
+          ],
+          "texture": "#parsley"
+        },
+        "west": {
+          "uv": [
+            7.3,
+            13,
+            8.7,
+            14
+          ],
+          "texture": "#parsley"
+        },
+        "up": {
+          "uv": [
+            7.3,
+            7.3,
+            8.7,
+            8.7
+          ],
+          "texture": "#parsley"
+        }
+      }
+    }
+  ]
+}
