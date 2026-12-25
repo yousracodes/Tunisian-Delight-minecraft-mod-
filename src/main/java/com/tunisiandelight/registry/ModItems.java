@@ -195,10 +195,9 @@ public class ModItems {
     public static final RegistryObject<Item> RAW_KEFTA = ITEMS.register("raw_kefta",
             () -> new Item(new Item.Properties()));
 
-    // Fried Kefta balls
+    // Fried Kefta balls (Shift + Right-click to serve them on a plate)
     public static final RegistryObject<Item> KEFTA = ITEMS.register("kefta",
-            () -> new Item(new Item.Properties().food(new FoodProperties.Builder()
-                    .nutrition(5).saturationMod(0.6F).meat().build())));
+            () -> plateableFood(5, 0.6F, false, false, true));
 
     // Soft egg-and-oil dough bun; fry it in the Oiled Skillet to get a Fricassé Bun
     public static final RegistryObject<Item> RAW_FRICASSE = ITEMS.register("raw_fricasse",
@@ -243,6 +242,24 @@ public class ModItems {
     public static final RegistryObject<Item> VEGETABLE_COUSCOUS = ITEMS.register("vegetable_couscous",
             () -> plateableFood(10, 0.7F, true, false));
 
+    // Djerba-style rice steamed in the Keskes basket with meat and tomato (or a Cooking Pot fallback)
+    public static final RegistryObject<Item> ROUZ_JERBI = ITEMS.register("rouz_jerbi",
+            () -> plateableFood(12, 0.8F, true, false));
+
+    public static final RegistryObject<Item> ROUZ_JERBI_CHICKEN = ITEMS.register("rouz_jerbi_chicken",
+            () -> plateableFood(12, 0.75F, true, false));
+
+    // White couscous over plain water: sweet date Mesfouf
+    public static final RegistryObject<Item> MESFOUF = ITEMS.register("mesfouf",
+            () -> plateableFood(8, 0.6F, true, false));
+
+    // Semolina pasta steamed over a red sauce
+    public static final RegistryObject<Item> CHICKEN_NWASSER = ITEMS.register("chicken_nwasser",
+            () -> plateableFood(12, 0.75F, true, false));
+
+    public static final RegistryObject<Item> MHAMMES = ITEMS.register("mhammes",
+            () -> plateableFood(10, 0.7F, true, false));
+
     public static final RegistryObject<Item> MLOUKHIA = ITEMS.register("mloukhia",
             () -> plateableFood(12, 0.8F, true, false));
 
@@ -277,11 +294,18 @@ public class ModItems {
             () -> new BlockItem(ModBlocks.KEFTA_TRAY.get(), new Item.Properties().stacksTo(16)));
 
     private static Item plateableFood(int nutrition, float saturation, boolean returnsBowl, boolean fast) {
+        return plateableFood(nutrition, saturation, returnsBowl, fast, false);
+    }
+
+    private static Item plateableFood(int nutrition, float saturation, boolean returnsBowl, boolean fast, boolean meat) {
         FoodProperties.Builder foodBuilder = new FoodProperties.Builder()
                 .nutrition(nutrition)
                 .saturationMod(saturation);
         if (fast) {
             foodBuilder.fast();
+        }
+        if (meat) {
+            foodBuilder.meat();
         }
         Item.Properties props = new Item.Properties().food(foodBuilder.build());
         if (returnsBowl) {

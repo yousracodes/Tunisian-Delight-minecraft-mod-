@@ -6,6 +6,7 @@ import com.tunisiandelight.client.renderer.KanounRenderer;
 import com.tunisiandelight.client.renderer.MortarRenderer;
 import com.tunisiandelight.client.renderer.KeskesRenderer;
 import com.tunisiandelight.client.screen.KanounScreen;
+import com.tunisiandelight.client.screen.KeskesScreen;
 import com.tunisiandelight.registry.ModMenuTypes;
 import net.minecraft.client.gui.screens.MenuScreens;
 import net.minecraftforge.fml.event.lifecycle.FMLClientSetupEvent;
@@ -37,7 +38,10 @@ public class ClientSetup {
 
     @SubscribeEvent
     public static void onClientSetup(FMLClientSetupEvent event) {
-        event.enqueueWork(() -> MenuScreens.register(ModMenuTypes.KANOUN.get(), KanounScreen::new));
+        event.enqueueWork(() -> {
+            MenuScreens.register(ModMenuTypes.KANOUN.get(), KanounScreen::new);
+            MenuScreens.register(ModMenuTypes.KESKES.get(), KeskesScreen::new);
+        });
     }
 
     @SubscribeEvent

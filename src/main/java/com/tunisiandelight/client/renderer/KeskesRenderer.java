@@ -5,7 +5,6 @@ import com.mojang.math.Axis;
 import com.tunisiandelight.TunisianDelight;
 import com.tunisiandelight.block.KeskesBlock;
 import com.tunisiandelight.blockentity.KeskesBlockEntity;
-import com.tunisiandelight.registry.ModItems;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.renderer.MultiBufferSource;
 import net.minecraft.client.renderer.RenderType;
@@ -38,46 +37,55 @@ public class KeskesRenderer implements BlockEntityRenderer<KeskesBlockEntity> {
         Minecraft mc = Minecraft.getInstance();
         ItemRenderer itemRenderer = mc.getItemRenderer();
 
-        // 1. Render couscous mound inside the upper steamer basket (grows & puffs as it steams!)
-        if (keskes.getRawGrainCount() > 0 || keskes.getReadyServings() > 0) {
+        // 1. Render the grain mound inside the upper steamer basket (grows & puffs as it steams!)
+        ItemStack grain = keskes.getShownGrain();
+        double moundTop = 0.54D;
+        if (!grain.isEmpty() && (keskes.getRawGrainCount() > 0 || keskes.getReadyServings() > 0)) {
             float fullness = keskes.getReadyServings() > 0
                     ? (keskes.getReadyServings() / 4.0F)
                     : (0.45F + 0.55F * keskes.getProgressRatio());
             float bounce = keskes.getFluffBounceAnim() * 0.10F;
+            moundTop = 0.56D + fullness * 0.16D + bounce;
 
             poseStack.pushPose();
-            poseStack.translate(0.5D, 0.56D + fullness * 0.16D + bounce, 0.5D);
+            poseStack.translate(0.5D, moundTop, 0.5D);
             poseStack.mulPose(Axis.XP.rotationDegrees(90.0F));
             float scale = 0.46F + fullness * 0.20F;
             poseStack.scale(scale, scale, 0.80F + fullness * 0.45F);
-            itemRenderer.renderStatic(new ItemStack(ModItems.RAW_COUSCOUS.get()),
+            itemRenderer.renderStatic(grain.copyWithCount(1),
                     ItemDisplayContext.FIXED, packedLight, packedOverlay,
                     poseStack, buffer, keskes.getLevel(), 0);
             poseStack.popPose();
-        } else if (keskes.hasIngredients()) {
-            // Show added stew flavor ingredients neatly on the grate when no grain is added yet
+        }
+
+        // 2. Show every stew ingredient in a ring, laid on the grain (or on the grate with no grain yet)
+        if (keskes.hasShownIngredients()) {
+            boolean onGrain = keskes.getRawGrainCount() > 0 || keskes.getReadyServings() > 0;
+            double ringY = onGrain ? moundTop + 0.035D : 0.54D;
+            double radius = onGrain ? 0.20D : 0.16D;
+            float spin = keskes.isBoiling() ? (gameTime + partialTick) * 0.5F : 0.0F;
             for (int i = 0; i < KeskesBlockEntity.INGREDIENT_SLOTS; i++) {
-                ItemStack stack = keskes.getIngredients().get(i);
+                ItemStack stack = keskes.getShownIngredient(i);
                 if (stack.isEmpty()) {
                     continue;
                 }
-                float angle = (i * 90.0F) + (keskes.isBoiling() ? (gameTime + partialTick) * 0.5F : 0.0F);
+                float angle = i * (360.0F / KeskesBlockEntity.INGREDIENT_SLOTS) + spin;
                 double rad = Math.toRadians(angle);
-                double ox = 0.5D + Math.cos(rad) * 0.14D;
-                double oz = 0.5D + Math.sin(rad) * 0.14D;
+                double ox = 0.5D + Math.cos(rad) * radius;
+                double oz = 0.5D + Math.sin(rad) * radius;
 
                 poseStack.pushPose();
-                poseStack.translate(ox, 0.54D, oz);
+                poseStack.translate(ox, ringY + (i % 2) * 0.004D, oz);
                 poseStack.mulPose(Axis.XP.rotationDegrees(90.0F));
                 poseStack.mulPose(Axis.ZP.rotationDegrees(angle));
-                poseStack.scale(0.28F, 0.28F, 0.28F);
+                poseStack.scale(0.24F, 0.24F, 0.24F);
                 itemRenderer.renderStatic(stack, ItemDisplayContext.FIXED,
-                        packedLight, packedOverlay, poseStack, buffer, keskes.getLevel(), i);
+                        packedLight, packedOverlay, poseStack, buffer, keskes.getLevel(), i + 1);
                 poseStack.popPose();
             }
         }
 
-        // 2. Render cubic cast-iron lid (rattles when steaming, hinges open at back rim!)
+        // 3. Render cubic cast-iron lid (rattles when steaming, hinges open at back rim!)
         float openFactor = keskes.getLidOpenAnim();
         float rattleTilt = 0.0F;
         float rattleLift = 0.0F;

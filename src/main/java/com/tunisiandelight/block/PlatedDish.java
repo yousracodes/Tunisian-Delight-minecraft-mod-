@@ -22,10 +22,16 @@ public enum PlatedDish implements StringRepresentable {
     CHICKEN_COUSCOUS("chicken_couscous", ModItems.CHICKEN_COUSCOUS),
     FISH_COUSCOUS("fish_couscous", ModItems.FISH_COUSCOUS),
     VEGETABLE_COUSCOUS("vegetable_couscous", ModItems.VEGETABLE_COUSCOUS),
-    MLOUKHIA("mloukhia", ModItems.MLOUKHIA),
+    MLOUKHIA("mloukhia", ModItems.MLOUKHIA, true),
     OMMEK_HOURIA("ommek_houria", ModItems.OMMEK_HOURIA),
     SLATA_MECHOUIA("slata_mechouia", ModItems.SLATA_MECHOUIA),
     LABLEBI("lablebi", ModItems.LABLEBI, true),
+    ROUZ_JERBI("rouz_jerbi", ModItems.ROUZ_JERBI),
+    ROUZ_JERBI_CHICKEN("rouz_jerbi_chicken", ModItems.ROUZ_JERBI_CHICKEN),
+    CHICKEN_NWASSER("chicken_nwasser", ModItems.CHICKEN_NWASSER),
+    MESFOUF("mesfouf", ModItems.MESFOUF, true),
+    MHAMMES("mhammes", ModItems.MHAMMES, true),
+    KEFTA("kefta", ModItems.KEFTA),
     MAKROUDH("makroudh", ModItems.MAKROUDH),
     YOYO("yoyo", ModItems.YOYO);
 
